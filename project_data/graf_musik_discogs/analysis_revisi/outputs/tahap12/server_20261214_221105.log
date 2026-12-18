@@ -1,0 +1,32 @@
+ * Serving Flask app 'app'
+ * Debug mode: off
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8050
+[33mPress CTRL+C to quit[0m
+127.0.0.1 - - [14/Dec/2026 15:24:30] "GET /api/overview HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 15:24:34] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 15:24:35] "GET /static/plotly.min.js HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 15:24:35] "GET /static/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 15:24:36] "GET /static/app.js HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 15:24:40] "GET /api/overview HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 15:24:44] "GET /api/table/0 HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 15:26:32] "GET /api/search?q=ariana HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 15:26:58] "POST /api/recommend HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 15:28:17] "POST /api/recommend HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 15:28:54] "GET /api/search?q=taylor%20swift HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 15:29:05] "POST /api/recommend HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 15:29:24] "POST /api/recommend HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 15:29:40] "POST /api/recommend HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 15:30:09] "POST /api/recommend HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 15:30:29] "POST /api/recommend HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 15:31:03] "POST /api/recommend HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 15:31:25] "GET /api/search?q=ariana HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 15:31:32] "POST /api/recommend HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 15:31:45] "POST /api/recommend HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 15:32:50] "GET /api/search?q=OneOk HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 15:33:01] "GET /api/search?q=alan%20walker HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 15:33:07] "POST /api/recommend HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 15:33:39] "POST /api/recommend HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 15:33:55] "POST /api/recommend HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 15:34:14] "POST /api/recommend HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 15:34:47] "POST /api/recommend HTTP/1.1" 200 -

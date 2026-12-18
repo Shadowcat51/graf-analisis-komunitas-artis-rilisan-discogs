@@ -1,0 +1,1218 @@
+{
+  "run_id": "20261216_135314",
+  "created_at": "2026-12-16T13:55:49.672908+07:00",
+  "selected_method": "ItemCF",
+  "evaluation": {
+    "validation_queries": 200,
+    "test_queries": 500,
+    "selection_metric": "ndcg@10",
+    "split": "group_split",
+    "scope": "train_only"
+  },
+  "packages": {
+    "flask": "3.1.3",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "networkx": "3.7",
+    "plotly": "5.24.1"
+  },
+  "source_checkpoints": {
+    "stage3": {
+      "path": "/content/drive/MyDrive/graf_musik_discogs/analysis_revisi/processed/tahap3/stage3_checkpoint.pkl",
+      "sha256": "926be10158b92af165fd96c13688960d3379892d498230baedbe471550a85836"
+    },
+    "stage7": {
+      "path": "/content/drive/MyDrive/graf_musik_discogs/analysis_revisi/processed/tahap7/stage7_checkpoint.pkl",
+      "sha256": "bbd326f851b9195baf91afd987e1a0b59e7d777fdfc79558662f4671e2ddbec8"
+    },
+    "stage8": {
+      "path": "/content/drive/MyDrive/graf_musik_discogs/analysis_revisi/processed/tahap8/stage8_checkpoint.pkl",
+      "sha256": "67c3b0c4cf83c9f99a53d93b9df38d2d00854024bc7cff0d62deae96099a4b94"
+    },
+    "stage9": {
+      "path": "/content/drive/MyDrive/graf_musik_discogs/analysis_revisi/processed/tahap9/stage9_checkpoint.pkl",
+      "sha256": "c7b1807d153859ca5b5b47d8995630dd6cd8ceab962ba29c2f8e3bb770d61b7c"
+    },
+    "stage11": {
+      "path": "/content/drive/MyDrive/graf_musik_discogs/analysis_revisi/experiments/tahap11/review_v2/extended_evaluation_checkpoint.pkl",
+      "sha256": "1dc3d5798e9ae9801002dd4fe3fc31f886285b4097504f04d41c30a9be5a8555"
+    },
+    "model11": {
+      "path": "/content/drive/MyDrive/graf_musik_discogs/analysis_revisi/models/tahap11/recommendation_model.pkl",
+      "sha256": "996adb8911b0e12027839b3d88716d3716e36ed00e5128110acbb3c11c24211c"
+    }
+  },
+  "files": [
+    {
+      "path": "README.txt",
+      "bytes": 831,
+      "sha256": "824cec0cfb1b84e43d14ad3faef6e3ea79f939c156082128e03eb131d371ad18"
+    },
+    {
+      "path": "data/artist_genre_profile.csv",
+      "bytes": 19321354,
+      "sha256": "8d1e82d6b2ac04906eb1239c88ad96f9de0f2dcf89b5755a547ef4963d660e50"
+    },
+    {
+      "path": "data/artist_snapshot_genre_profile.csv",
+      "bytes": 33742653,
+      "sha256": "862cf6958ce306f5e82cdfab031e6df9716bf390a6bcea5217300e7b26ead1fc"
+    },
+    {
+      "path": "data/artist_snapshot_profile.csv",
+      "bytes": 29837984,
+      "sha256": "b34d40bfd6c27e492c9d6188dc2191dd851b767ebcee84464e0b89168b8a09e1"
+    },
+    {
+      "path": "data/artists_final.csv",
+      "bytes": 39095236,
+      "sha256": "6132a933b3d82847fb329a3d4c1549e46272124233f03ff8d97c8f1c22d46d79"
+    },
+    {
+      "path": "data/data_dictionary.csv",
+      "bytes": 902,
+      "sha256": "1a108dcc44cb967f466087aee32d9b242b9948c4c87803ec3ab3b1dcadc26f77"
+    },
+    {
+      "path": "data/edges_global.csv",
+      "bytes": 49653350,
+      "sha256": "76e83dc01cee3ad94c1f3a6c3a5566c42098de0ca0f6ab42ef51efc67749cdd4"
+    },
+    {
+      "path": "data/edges_snapshot.csv",
+      "bytes": 39112362,
+      "sha256": "fd264b181d4b84408fca1192904b08781223af75933016f3f1d3a906e20a748e"
+    },
+    {
+      "path": "data/embedding_analysis.npz",
+      "bytes": 19822901,
+      "sha256": "80b1278345b29e43235fab711a9567ac303a491f9c53ea86603a8d7e7fb350f2"
+    },
+    {
+      "path": "data/evaluation_final.pkl",
+      "bytes": 2055089,
+      "sha256": "0417d87111b3915f8f4aa430bbb46c09ce524b14f175bf785413fa615e1996ef"
+    },
+    {
+      "path": "data/recommendation_model.pkl",
+      "bytes": 221331135,
+      "sha256": "4474f15c6b25ce8b1af1079033b9f50aaf7281568874f8d6722e84035de543fa"
+    },
+    {
+      "path": "data/release_artists_clean.csv",
+      "bytes": 22541261,
+      "sha256": "4b9fc4a2646da98c63b941aab1b4a3dbf1519257c10c7af738333a2721dbb7d1"
+    },
+    {
+      "path": "data/releases_clean.csv",
+      "bytes": 9909617,
+      "sha256": "5c40229e1e490fbaf33a326ff482a576b08a46b6a7ee1386755126c1afa4f650"
+    },
+    {
+      "path": "data/temporal_community_profiles.csv",
+      "bytes": 40528,
+      "sha256": "ed641ee963f90ea751c8b58535fe5ef8790436e7e177ce9aaccc6e26ece20770"
+    },
+    {
+      "path": "data/temporal_events.csv",
+      "bytes": 6216,
+      "sha256": "7e50b70ae2ebc27d1abea27bfa31a8421dc4bae56cdf3d23abdd39e6a0e0e1ff"
+    },
+    {
+      "path": "data/temporal_lineages.csv",
+      "bytes": 2762,
+      "sha256": "fa6897e8347f1a1b1da25d569d99cbe0df71c5d73b8cfa68bc66f831fde5d755"
+    },
+    {
+      "path": "data/temporal_membership.csv",
+      "bytes": 603764,
+      "sha256": "8bc2d597ccca4bf116948621a17ebb0213da58b3ceaa927937b8fde853e4604e"
+    },
+    {
+      "path": "data/temporal_transitions.csv",
+      "bytes": 79611,
+      "sha256": "8b58cd5dc21d802295a83b30277bfebf45ce3158e8d848157412b4cac8544083"
+    },
+    {
+      "path": "data/tsne_coordinates.csv",
+      "bytes": 268930,
+      "sha256": "90be9ad0ce5fe4547b9d35e32baa9986944e5f1aae145f7a6db2a682b2ec4207"
+    },
+    {
+      "path": "figures/tahap10/sensitivitas.png",
+      "bytes": 116257,
+      "sha256": "4c853f3e471fa7d4bfbc8476390b88bc891b9f68e32d5f8bb54437388005866c"
+    },
+    {
+      "path": "figures/tahap5/degree_dan_komponen_global.png",
+      "bytes": 75040,
+      "sha256": "2aaec8b44a96261b0a54215420e19a7cd595cd44f2531d04ca4a557090e6e4fd"
+    },
+    {
+      "path": "figures/tahap6/perbandingan_metode.png",
+      "bytes": 81966,
+      "sha256": "04dd29085107d7c5d58be76232ce38e7555c4ba7cc8fd4653552b9ef34c2444e"
+    },
+    {
+      "path": "figures/tahap7/penghubung.png",
+      "bytes": 585251,
+      "sha256": "05f083fb0337e45a5d0cdcb7635147743e2f5f31318d8a1bda1513169dcfaf83"
+    },
+    {
+      "path": "figures/tahap8/dmon_dan_perbandingan.png",
+      "bytes": 84958,
+      "sha256": "b7f64e946003042af1f095bf1641c9271f5d361dd276c14097714f03704dce69"
+    },
+    {
+      "path": "figures/tahap8/embedding_tsne.png",
+      "bytes": 645292,
+      "sha256": "84e318f53c778e4534d156ffd799e3f18ff8b5e7d45970c2eb5c6a2f4c8b05b8"
+    },
+    {
+      "path": "figures/tahap9/sankey_komunitas.html",
+      "bytes": 10856,
+      "sha256": "d3a9e8c0ea20189fed026d56c1629513b05abfa939eb08b2798fcd0ff578fb28"
+    },
+    {
+      "path": "figures/tahap9/temporal_ringkasan.png",
+      "bytes": 273346,
+      "sha256": "e5bb6293aca8f9ae4c1fe868d82895c6aee6c6174fc3dd4b3661206e0a4ee6c5"
+    },
+    {
+      "path": "report/laporan.html",
+      "bytes": 33677,
+      "sha256": "c8f34ee7c0b30633249154d28653a8f035ced0a6dce31cde69a6fd38685c488a"
+    },
+    {
+      "path": "research_configuration.json",
+      "bytes": 2415,
+      "sha256": "a39364358a98f2d2340dc7f7cb91f44c130f769e0c57342a7276ece6812969ba"
+    },
+    {
+      "path": "tables/archive/tahap1/file_inventory (1).csv",
+      "bytes": 464,
+      "sha256": "f90049325faa8c1af30b3971fd99ff509417fad88a338e29dca0f6e8b10a4f51"
+    },
+    {
+      "path": "tables/archive/tahap1/file_inventory.csv",
+      "bytes": 464,
+      "sha256": "f90049325faa8c1af30b3971fd99ff509417fad88a338e29dca0f6e8b10a4f51"
+    },
+    {
+      "path": "tables/archive/tahap1/input_summary (1).csv",
+      "bytes": 123,
+      "sha256": "d0b2e1f91a4ccfd321680dc358ec287061a0d60d1e922dfd2b886549e4d8e1c4"
+    },
+    {
+      "path": "tables/archive/tahap1/input_summary.csv",
+      "bytes": 123,
+      "sha256": "d0b2e1f91a4ccfd321680dc358ec287061a0d60d1e922dfd2b886549e4d8e1c4"
+    },
+    {
+      "path": "tables/archive/tahap10/ringkasan_kestabilan.csv",
+      "bytes": 1381,
+      "sha256": "601ae0b3fede61f91b92df2efb1a09d39118eab5266e04a3dc0f77da31d90896"
+    },
+    {
+      "path": "tables/archive/tahap10/sensitivitas_centrality.csv",
+      "bytes": 147,
+      "sha256": "ea24f3627180831d8772b7380aa954ffac0b3f29513320ddbd44915c474cec47"
+    },
+    {
+      "path": "tables/archive/tahap10/sensitivitas_partisi.csv",
+      "bytes": 1306,
+      "sha256": "36db80d23b7c9d4aafd4b785833ed57f18c96ebc9320c825273690fbf0b46791"
+    },
+    {
+      "path": "tables/archive/tahap10/sensitivitas_penghubung.csv",
+      "bytes": 364,
+      "sha256": "81920b66f66df2de71cc397b59e70bda77b36e9f26903d8a6eae5e5d34ed4f05"
+    },
+    {
+      "path": "tables/archive/tahap10/sensitivitas_theta_temporal.csv",
+      "bytes": 367,
+      "sha256": "021c594e3a698e8692859d240c147bf8e2d54516778033f7e561bc20f748c84a"
+    },
+    {
+      "path": "tables/archive/tahap10/sensitivitas_tren_genre.csv",
+      "bytes": 414,
+      "sha256": "9c1978ee86be6ccb868396801e77b8f346eb8450aee37ba612c9517fe1e99927"
+    },
+    {
+      "path": "tables/archive/tahap10/stage10_validation.csv",
+      "bytes": 356,
+      "sha256": "c89b8cc67b66822913067c10aac0d824401db7de4e9712e482242094dc451310"
+    },
+    {
+      "path": "tables/archive/tahap10/uji_tren_genre.csv",
+      "bytes": 140,
+      "sha256": "1a20483c664682058423eb86aa14c7d7651fd7bee300e16d90ba162cf335f1e5"
+    },
+    {
+      "path": "tables/archive/tahap11/example_recommendations.csv",
+      "bytes": 444,
+      "sha256": "3e631ddd8d684af09561d3ac15b82da98fd479bc404a93c6b2824358daf9a637"
+    },
+    {
+      "path": "tables/archive/tahap11/review_v2/confidence_intervals_extended.csv",
+      "bytes": 613,
+      "sha256": "cc2b346b3c5ce24766fa1209d3a06abb687387f0e28448ae189ce7cf2904aaf8"
+    },
+    {
+      "path": "tables/archive/tahap11/review_v2/coverage_extended.csv",
+      "bytes": 217,
+      "sha256": "dbe49b41eddcd8635ff8545f46c3a1e64033526d58dbea6dc49146196df52aa3"
+    },
+    {
+      "path": "tables/archive/tahap11/review_v2/example_observed_artists.csv",
+      "bytes": 436,
+      "sha256": "971e15f3c59e08a8b5b79e009562e3bc086122b2fd99a3ca0c5225d1e77a9aee"
+    },
+    {
+      "path": "tables/archive/tahap11/review_v2/example_recommendations_with_target.csv",
+      "bytes": 980,
+      "sha256": "701adfcdc9025dea52ecead3e035816ef4b9807da47908d5a18a30d70b0fe4ca"
+    },
+    {
+      "path": "tables/archive/tahap11/review_v2/metric_confidence_intervals.csv",
+      "bytes": 468,
+      "sha256": "f1c8dd5db07d62777eba6afc2238a9a6949226e6629f331b142835b5d5e6e1c5"
+    },
+    {
+      "path": "tables/archive/tahap11/review_v2/paired_itemcf_vs_ppr.csv",
+      "bytes": 258,
+      "sha256": "669aa33d0b5ff9d38ac099e8bd0616a4eda34daf388991ebdc76abc197c41207"
+    },
+    {
+      "path": "tables/archive/tahap11/review_v2/performance_by_query_category.csv",
+      "bytes": 1013,
+      "sha256": "58df7960a98f8a06acaeaeb5cba7cd15f5502c970524010eb28f0f3b49d96302"
+    },
+    {
+      "path": "tables/archive/tahap11/review_v2/query_diagnosis.csv",
+      "bytes": 6909,
+      "sha256": "0128893bc9fa9567e990f4a71cd40b31552337fb921fd6daaa6f31d8ec4846f1"
+    },
+    {
+      "path": "tables/archive/tahap11/review_v2/test_summary_extended.csv",
+      "bytes": 408,
+      "sha256": "7b52af8919cd6a475a6a5c37e4760bd4980ca92504711078b8fca6fedad5bb8a"
+    },
+    {
+      "path": "tables/archive/tahap11/review_v2/training_support.csv",
+      "bytes": 166,
+      "sha256": "bac281cb18db5e734d27ce2b4f1c6638fc727c28e97afc2f981c4290306f11af"
+    },
+    {
+      "path": "tables/archive/tahap11/review_v2/validation_summary_extended.csv",
+      "bytes": 400,
+      "sha256": "545a8a31f3363e2cf0df975feefd6c705279cb514a3effd01837284361645530"
+    },
+    {
+      "path": "tables/archive/tahap11/review_v2/warm_summary_extended.csv",
+      "bytes": 560,
+      "sha256": "56558ae1a5c30ec403b7d5b3e37fbad56afba69ba7cef8a9365715f84698b50c"
+    },
+    {
+      "path": "tables/archive/tahap11/stage11_validation.csv",
+      "bytes": 432,
+      "sha256": "314e28dbebf34eb70fc6184b67f06605321e6127b103d560b02d69a7293ce70d"
+    },
+    {
+      "path": "tables/archive/tahap11/test_coverage_and_fallback.csv",
+      "bytes": 215,
+      "sha256": "9e255f3adf3bec4dd3cd797bce5be1abf56e632ec9bf20b29088f68271e16372"
+    },
+    {
+      "path": "tables/archive/tahap11/test_summary_all_queries.csv",
+      "bytes": 360,
+      "sha256": "8901db3bebe246a95061e76723ec5350d36d786bc423f516aa0daaa41505bddd"
+    },
+    {
+      "path": "tables/archive/tahap11/test_summary_warm_queries.csv",
+      "bytes": 494,
+      "sha256": "6fdffcceb04803679586ca5236378a0731c690440f8fdce39342f7d347a05c96"
+    },
+    {
+      "path": "tables/archive/tahap11/validation_summary.csv",
+      "bytes": 351,
+      "sha256": "6ad23a2d78eb605bad0a36b137193db15562fb00c4fe41edfa447a7457eadea1"
+    },
+    {
+      "path": "tables/archive/tahap2/annual_coverage (1).csv",
+      "bytes": 407,
+      "sha256": "19ebda206c651a5abbb5cedb50a8513bdb8d173ba269f092d9d802576e97204f"
+    },
+    {
+      "path": "tables/archive/tahap2/annual_coverage.csv",
+      "bytes": 407,
+      "sha256": "19ebda206c651a5abbb5cedb50a8513bdb8d173ba269f092d9d802576e97204f"
+    },
+    {
+      "path": "tables/archive/tahap2/artist_coverage_size_filter (1).csv",
+      "bytes": 122,
+      "sha256": "c75e19a1be148db27f78af8acb00b737c0bee698db67173a1b93de71fbf43c1b"
+    },
+    {
+      "path": "tables/archive/tahap2/artist_coverage_size_filter.csv",
+      "bytes": 122,
+      "sha256": "c75e19a1be148db27f78af8acb00b737c0bee698db67173a1b93de71fbf43c1b"
+    },
+    {
+      "path": "tables/archive/tahap2/artist_genre_evidence (1).csv",
+      "bytes": 11947627,
+      "sha256": "61328894b9fcb768b70127444da5c9b790e7bc2e2bc9ff8ae3aaac07ec5bb4c5"
+    },
+    {
+      "path": "tables/archive/tahap2/artist_genre_evidence.csv",
+      "bytes": 11947627,
+      "sha256": "61328894b9fcb768b70127444da5c9b790e7bc2e2bc9ff8ae3aaac07ec5bb4c5"
+    },
+    {
+      "path": "tables/archive/tahap2/audit_summary (1).csv",
+      "bytes": 4853,
+      "sha256": "e44e653ea849334daadda23aefdcb9a436ed50dae5997377e982c706d7b596a7"
+    },
+    {
+      "path": "tables/archive/tahap2/audit_summary.csv",
+      "bytes": 4853,
+      "sha256": "e44e653ea849334daadda23aefdcb9a436ed50dae5997377e982c706d7b596a7"
+    },
+    {
+      "path": "tables/archive/tahap2/cleaning_plan (1).csv",
+      "bytes": 1092,
+      "sha256": "3b97029d9bc3eff060b74c203a936767e669762bf1e6a56d4804e0d7d6bc096a"
+    },
+    {
+      "path": "tables/archive/tahap2/cleaning_plan.csv",
+      "bytes": 1092,
+      "sha256": "3b97029d9bc3eff060b74c203a936767e669762bf1e6a56d4804e0d7d6bc096a"
+    },
+    {
+      "path": "tables/archive/tahap2/csv_vs_json_year (1).csv",
+      "bytes": 46,
+      "sha256": "dc06593521081b063cd36401c81710cd72079a0c03890471ca0dc9ec0c85bdd1"
+    },
+    {
+      "path": "tables/archive/tahap2/csv_vs_json_year.csv",
+      "bytes": 46,
+      "sha256": "dc06593521081b063cd36401c81710cd72079a0c03890471ca0dc9ec0c85bdd1"
+    },
+    {
+      "path": "tables/archive/tahap2/generic_artists (1).csv",
+      "bytes": 89,
+      "sha256": "7c5296a9b5c52ff52aff607516dfd8bbf61c46983b26162a6a8e1e6bbd78265f"
+    },
+    {
+      "path": "tables/archive/tahap2/generic_artists.csv",
+      "bytes": 89,
+      "sha256": "7c5296a9b5c52ff52aff607516dfd8bbf61c46983b26162a6a8e1e6bbd78265f"
+    },
+    {
+      "path": "tables/archive/tahap2/genre_evidence_summary (1).csv",
+      "bytes": 161,
+      "sha256": "ce497ca9eefec8ca3d95aa6443df92f5056e46fb6ff2a4f466953c01a4d37394"
+    },
+    {
+      "path": "tables/archive/tahap2/genre_evidence_summary.csv",
+      "bytes": 161,
+      "sha256": "ce497ca9eefec8ca3d95aa6443df92f5056e46fb6ff2a4f466953c01a4d37394"
+    },
+    {
+      "path": "tables/archive/tahap2/genre_tie_examples (1).csv",
+      "bytes": 5975500,
+      "sha256": "e8442c2f1f803b070606d0113e33ebf27d0073297bc10900507fb7b052cf7f8f"
+    },
+    {
+      "path": "tables/archive/tahap2/genre_tie_examples.csv",
+      "bytes": 5975500,
+      "sha256": "e8442c2f1f803b070606d0113e33ebf27d0073297bc10900507fb7b052cf7f8f"
+    },
+    {
+      "path": "tables/archive/tahap2/id_formats (1).csv",
+      "bytes": 146,
+      "sha256": "38719d4ea47c5881d42d20966a8cebed2a6b55535603b41a387a329a092d4fde"
+    },
+    {
+      "path": "tables/archive/tahap2/id_formats.csv",
+      "bytes": 146,
+      "sha256": "38719d4ea47c5881d42d20966a8cebed2a6b55535603b41a387a329a092d4fde"
+    },
+    {
+      "path": "tables/archive/tahap2/label_parse_status (1).csv",
+      "bytes": 154,
+      "sha256": "efaa4f6cfd1fcd7a7c7c9a9c8deab831a480d2c27344d17ee4c82c69301d0de0"
+    },
+    {
+      "path": "tables/archive/tahap2/label_parse_status.csv",
+      "bytes": 154,
+      "sha256": "efaa4f6cfd1fcd7a7c7c9a9c8deab831a480d2c27344d17ee4c82c69301d0de0"
+    },
+    {
+      "path": "tables/archive/tahap2/largest_releases (1).csv",
+      "bytes": 770,
+      "sha256": "7b989361477300a1f0dc8e3a89df8a941cbc7c265b7c4e816307ae52778cd1f7"
+    },
+    {
+      "path": "tables/archive/tahap2/largest_releases.csv",
+      "bytes": 770,
+      "sha256": "7b989361477300a1f0dc8e3a89df8a941cbc7c265b7c4e816307ae52778cd1f7"
+    },
+    {
+      "path": "tables/archive/tahap2/missing_values (1).csv",
+      "bytes": 55,
+      "sha256": "6675b9fcc59bf8ba56420132b70d003d37c7e245daa6ec4b0607ac189b4c79ed"
+    },
+    {
+      "path": "tables/archive/tahap2/missing_values.csv",
+      "bytes": 55,
+      "sha256": "6675b9fcc59bf8ba56420132b70d003d37c7e245daa6ec4b0607ac189b4c79ed"
+    },
+    {
+      "path": "tables/archive/tahap2/nodes_duplicate_keys (1).csv",
+      "bytes": 42,
+      "sha256": "b3641f88c15726ad60b0c8f3636e5a61a14c1a939081889d30a094b8540c0f34"
+    },
+    {
+      "path": "tables/archive/tahap2/nodes_duplicate_keys.csv",
+      "bytes": 42,
+      "sha256": "b3641f88c15726ad60b0c8f3636e5a61a14c1a939081889d30a094b8540c0f34"
+    },
+    {
+      "path": "tables/archive/tahap2/old_artist_genres (1).csv",
+      "bytes": 240,
+      "sha256": "dfbdbc50122a7ca3cac5d8f7bcc9282e5404b1e489cb146520d8e8b0ab381098"
+    },
+    {
+      "path": "tables/archive/tahap2/old_artist_genres.csv",
+      "bytes": 240,
+      "sha256": "dfbdbc50122a7ca3cac5d8f7bcc9282e5404b1e489cb146520d8e8b0ab381098"
+    },
+    {
+      "path": "tables/archive/tahap2/old_genre_not_modal (1).csv",
+      "bytes": 96,
+      "sha256": "8127e5fbd8f058ad346d87bcb2dad6d8eb8a3d3c1397c21c1dae572268e1ad6e"
+    },
+    {
+      "path": "tables/archive/tahap2/old_genre_not_modal.csv",
+      "bytes": 96,
+      "sha256": "8127e5fbd8f058ad346d87bcb2dad6d8eb8a3d3c1397c21c1dae572268e1ad6e"
+    },
+    {
+      "path": "tables/archive/tahap2/old_genre_without_release_support (1).csv",
+      "bytes": 96,
+      "sha256": "8127e5fbd8f058ad346d87bcb2dad6d8eb8a3d3c1397c21c1dae572268e1ad6e"
+    },
+    {
+      "path": "tables/archive/tahap2/old_genre_without_release_support.csv",
+      "bytes": 96,
+      "sha256": "8127e5fbd8f058ad346d87bcb2dad6d8eb8a3d3c1397c21c1dae572268e1ad6e"
+    },
+    {
+      "path": "tables/archive/tahap2/old_snapshot_disagreements (1).csv",
+      "bytes": 585317,
+      "sha256": "6d3d857140fc97fc01d2f05b609694b239f44a84db21c11466a1a19942f46338"
+    },
+    {
+      "path": "tables/archive/tahap2/old_snapshot_disagreements.csv",
+      "bytes": 585317,
+      "sha256": "6d3d857140fc97fc01d2f05b609694b239f44a84db21c11466a1a19942f46338"
+    },
+    {
+      "path": "tables/archive/tahap2/raw_csv_reconciliation (1).csv",
+      "bytes": 177,
+      "sha256": "25a7e1b08b526d7cf3e0eb4bf4f6307e53fa94c3bec7eb136b1cbe8b14006037"
+    },
+    {
+      "path": "tables/archive/tahap2/raw_csv_reconciliation.csv",
+      "bytes": 177,
+      "sha256": "25a7e1b08b526d7cf3e0eb4bf4f6307e53fa94c3bec7eb136b1cbe8b14006037"
+    },
+    {
+      "path": "tables/archive/tahap2/raw_json_errors (1).csv",
+      "bytes": 4,
+      "sha256": "b42f2099187886def637d6aa840022266e05cb6c987a9394e708e23cd505eb46"
+    },
+    {
+      "path": "tables/archive/tahap2/raw_json_errors.csv",
+      "bytes": 4,
+      "sha256": "b42f2099187886def637d6aa840022266e05cb6c987a9394e708e23cd505eb46"
+    },
+    {
+      "path": "tables/archive/tahap2/raw_releases_not_in_csv (1).csv",
+      "bytes": 55200,
+      "sha256": "27758c031ddc821a9de18db1713a4c7e230d24de60cfb98f38124aa4dd612189"
+    },
+    {
+      "path": "tables/archive/tahap2/raw_releases_not_in_csv.csv",
+      "bytes": 55200,
+      "sha256": "27758c031ddc821a9de18db1713a4c7e230d24de60cfb98f38124aa4dd612189"
+    },
+    {
+      "path": "tables/archive/tahap2/relation_year_disagreements (1).csv",
+      "bytes": 80,
+      "sha256": "b46cf90fe080addaee691af88c76134f5473f441a8c778e0f2711b8bae565b0a"
+    },
+    {
+      "path": "tables/archive/tahap2/relation_year_disagreements.csv",
+      "bytes": 80,
+      "sha256": "b46cf90fe080addaee691af88c76134f5473f441a8c778e0f2711b8bae565b0a"
+    },
+    {
+      "path": "tables/archive/tahap2/relations_duplicate_keys (1).csv",
+      "bytes": 80,
+      "sha256": "b46cf90fe080addaee691af88c76134f5473f441a8c778e0f2711b8bae565b0a"
+    },
+    {
+      "path": "tables/archive/tahap2/relations_duplicate_keys.csv",
+      "bytes": 80,
+      "sha256": "b46cf90fe080addaee691af88c76134f5473f441a8c778e0f2711b8bae565b0a"
+    },
+    {
+      "path": "tables/archive/tahap2/relations_unknown_artist (1).csv",
+      "bytes": 80,
+      "sha256": "b46cf90fe080addaee691af88c76134f5473f441a8c778e0f2711b8bae565b0a"
+    },
+    {
+      "path": "tables/archive/tahap2/relations_unknown_artist.csv",
+      "bytes": 80,
+      "sha256": "b46cf90fe080addaee691af88c76134f5473f441a8c778e0f2711b8bae565b0a"
+    },
+    {
+      "path": "tables/archive/tahap2/relations_unknown_release (1).csv",
+      "bytes": 80,
+      "sha256": "b46cf90fe080addaee691af88c76134f5473f441a8c778e0f2711b8bae565b0a"
+    },
+    {
+      "path": "tables/archive/tahap2/relations_unknown_release.csv",
+      "bytes": 80,
+      "sha256": "b46cf90fe080addaee691af88c76134f5473f441a8c778e0f2711b8bae565b0a"
+    },
+    {
+      "path": "tables/archive/tahap2/release_genre_counts (1).csv",
+      "bytes": 237,
+      "sha256": "dc04e2461c4128d303a6389446c1823cc369ddcf44d3da32fa937dbf6888db61"
+    },
+    {
+      "path": "tables/archive/tahap2/release_genre_counts.csv",
+      "bytes": 237,
+      "sha256": "dc04e2461c4128d303a6389446c1823cc369ddcf44d3da32fa937dbf6888db61"
+    },
+    {
+      "path": "tables/archive/tahap2/release_size_impact (1).csv",
+      "bytes": 192,
+      "sha256": "d7bea9f9da7ebd3c496833e0e7d4db4b3f83b8725968979d0d6d84fc8f70349c"
+    },
+    {
+      "path": "tables/archive/tahap2/release_size_impact.csv",
+      "bytes": 192,
+      "sha256": "d7bea9f9da7ebd3c496833e0e7d4db4b3f83b8725968979d0d6d84fc8f70349c"
+    },
+    {
+      "path": "tables/archive/tahap2/release_size_mismatch (1).csv",
+      "bytes": 146,
+      "sha256": "e6e66195f8138304a342f8bec738509bb3dbcf0e945a5f63a255a1468304cc7a"
+    },
+    {
+      "path": "tables/archive/tahap2/release_size_mismatch.csv",
+      "bytes": 146,
+      "sha256": "e6e66195f8138304a342f8bec738509bb3dbcf0e945a5f63a255a1468304cc7a"
+    },
+    {
+      "path": "tables/archive/tahap2/release_size_summary (1).csv",
+      "bytes": 115,
+      "sha256": "688ad9199b0b005719456679c29d2cf80cec0a8cf36b3b1baa895055c7e1706a"
+    },
+    {
+      "path": "tables/archive/tahap2/release_size_summary.csv",
+      "bytes": 115,
+      "sha256": "688ad9199b0b005719456679c29d2cf80cec0a8cf36b3b1baa895055c7e1706a"
+    },
+    {
+      "path": "tables/archive/tahap2/release_version_summary (1).csv",
+      "bytes": 309,
+      "sha256": "c97e44d2a9e1b2420e567c24e4cc64144acf2d6575e56d5d27beac3ed1e0d950"
+    },
+    {
+      "path": "tables/archive/tahap2/release_version_summary.csv",
+      "bytes": 309,
+      "sha256": "c97e44d2a9e1b2420e567c24e4cc64144acf2d6575e56d5d27beac3ed1e0d950"
+    },
+    {
+      "path": "tables/archive/tahap2/releases_duplicate_keys (1).csv",
+      "bytes": 127,
+      "sha256": "70280652a986b38ad8bd407c7527495dce0d67ef875c2d2dfc69e5deadc63560"
+    },
+    {
+      "path": "tables/archive/tahap2/releases_duplicate_keys.csv",
+      "bytes": 127,
+      "sha256": "70280652a986b38ad8bd407c7527495dce0d67ef875c2d2dfc69e5deadc63560"
+    },
+    {
+      "path": "tables/archive/tahap2/repeated_master_groups (1).csv",
+      "bytes": 13194,
+      "sha256": "3628d1a2da8f77fcac8051416cdd320a32119ea1ddd3a5e061ea2af53831b7cf"
+    },
+    {
+      "path": "tables/archive/tahap2/repeated_master_groups.csv",
+      "bytes": 13194,
+      "sha256": "3628d1a2da8f77fcac8051416cdd320a32119ea1ddd3a5e061ea2af53831b7cf"
+    },
+    {
+      "path": "tables/archive/tahap2/same_master_artistset_groups (1).csv",
+      "bytes": 89016,
+      "sha256": "5af26b87d1b7ef9de53c5fa4a000d3d75804743d1ca561ec5c2aa07f3e459059"
+    },
+    {
+      "path": "tables/archive/tahap2/same_master_artistset_groups.csv",
+      "bytes": 89016,
+      "sha256": "5af26b87d1b7ef9de53c5fa4a000d3d75804743d1ca561ec5c2aa07f3e459059"
+    },
+    {
+      "path": "tables/archive/tahap2/same_master_same_artists (1).csv",
+      "bytes": 255415,
+      "sha256": "f7fe6f47c4faf25e0ef50db8974e6f4c55e2bb343cfdb6953f05b21b8a5709fb"
+    },
+    {
+      "path": "tables/archive/tahap2/same_master_same_artists.csv",
+      "bytes": 255415,
+      "sha256": "f7fe6f47c4faf25e0ef50db8974e6f4c55e2bb343cfdb6953f05b21b8a5709fb"
+    },
+    {
+      "path": "tables/archive/tahap2/same_title_same_artists (1).csv",
+      "bytes": 280684,
+      "sha256": "561712549b6f01ce65770240ac1f1e36676bd302c7a19e13ddc42dc29f29c8e2"
+    },
+    {
+      "path": "tables/archive/tahap2/same_title_same_artists.csv",
+      "bytes": 280684,
+      "sha256": "561712549b6f01ce65770240ac1f1e36676bd302c7a19e13ddc42dc29f29c8e2"
+    },
+    {
+      "path": "tables/archive/tahap2/search_index_membership (1).csv",
+      "bytes": 55,
+      "sha256": "900358bd3a84f7f8c73f3d44aeb4dad1756fbeb72f2b56cb1999eb38421e021f"
+    },
+    {
+      "path": "tables/archive/tahap2/search_index_membership.csv",
+      "bytes": 55,
+      "sha256": "900358bd3a84f7f8c73f3d44aeb4dad1756fbeb72f2b56cb1999eb38421e021f"
+    },
+    {
+      "path": "tables/archive/tahap2/search_progress_errors (1).csv",
+      "bytes": 4,
+      "sha256": "b42f2099187886def637d6aa840022266e05cb6c987a9394e708e23cd505eb46"
+    },
+    {
+      "path": "tables/archive/tahap2/search_progress_errors.csv",
+      "bytes": 4,
+      "sha256": "b42f2099187886def637d6aa840022266e05cb6c987a9394e708e23cd505eb46"
+    },
+    {
+      "path": "tables/archive/tahap2/search_progress_summary (1).csv",
+      "bytes": 152,
+      "sha256": "49e905767b293085197eb0eb4abbc7e7ce57efe638819f50653c28a502274fd5"
+    },
+    {
+      "path": "tables/archive/tahap2/search_progress_summary.csv",
+      "bytes": 152,
+      "sha256": "49e905767b293085197eb0eb4abbc7e7ce57efe638819f50653c28a502274fd5"
+    },
+    {
+      "path": "tables/archive/tahap2/snapshot_coverage (1).csv",
+      "bytes": 415,
+      "sha256": "54ee95f041819eb274063db56bfe9de9fc5bb872ef9c46198b012e1a539e48dd"
+    },
+    {
+      "path": "tables/archive/tahap2/snapshot_coverage.csv",
+      "bytes": 415,
+      "sha256": "54ee95f041819eb274063db56bfe9de9fc5bb872ef9c46198b012e1a539e48dd"
+    },
+    {
+      "path": "tables/archive/tahap2/v2_bucket_coverage_after_dedup (1).csv",
+      "bytes": 8007,
+      "sha256": "5403166b0990f0011e9711fb9ab6807a66bf74263af8ef1b0d0a803f6a3fdef0"
+    },
+    {
+      "path": "tables/archive/tahap2/v2_bucket_coverage_after_dedup.csv",
+      "bytes": 8007,
+      "sha256": "5403166b0990f0011e9711fb9ab6807a66bf74263af8ef1b0d0a803f6a3fdef0"
+    },
+    {
+      "path": "tables/archive/tahap2/v2_bucket_coverage_before_dedup (1).csv",
+      "bytes": 8035,
+      "sha256": "d3ddeaa47d258d6f71d5596fc9a959812919b512951d86620411525ab19d0920"
+    },
+    {
+      "path": "tables/archive/tahap2/v2_bucket_coverage_before_dedup.csv",
+      "bytes": 8035,
+      "sha256": "d3ddeaa47d258d6f71d5596fc9a959812919b512951d86620411525ab19d0920"
+    },
+    {
+      "path": "tables/archive/tahap2/year_disagreements (1).csv",
+      "bytes": 37,
+      "sha256": "88c4f464dba1637a630ebcbcfdc0868caeb21a55329d0c29213a9021609660bf"
+    },
+    {
+      "path": "tables/archive/tahap2/year_disagreements.csv",
+      "bytes": 37,
+      "sha256": "88c4f464dba1637a630ebcbcfdc0868caeb21a55329d0c29213a9021609660bf"
+    },
+    {
+      "path": "tables/archive/tahap3/cleaning_log (1).csv",
+      "bytes": 534,
+      "sha256": "6477935633d261ecaa2ac03519e82036b3407b7e048512f11311f6d0ccdd9bd0"
+    },
+    {
+      "path": "tables/archive/tahap3/cleaning_log (2).csv",
+      "bytes": 534,
+      "sha256": "6477935633d261ecaa2ac03519e82036b3407b7e048512f11311f6d0ccdd9bd0"
+    },
+    {
+      "path": "tables/archive/tahap3/cleaning_log (3).csv",
+      "bytes": 534,
+      "sha256": "6477935633d261ecaa2ac03519e82036b3407b7e048512f11311f6d0ccdd9bd0"
+    },
+    {
+      "path": "tables/archive/tahap3/cleaning_log.csv",
+      "bytes": 534,
+      "sha256": "6477935633d261ecaa2ac03519e82036b3407b7e048512f11311f6d0ccdd9bd0"
+    },
+    {
+      "path": "tables/archive/tahap3/snapshot_summary (1).csv",
+      "bytes": 499,
+      "sha256": "25e6059a01d678ee88ea4f033db2b2d775eccf04420a099d84230867921d78a5"
+    },
+    {
+      "path": "tables/archive/tahap3/snapshot_summary (2).csv",
+      "bytes": 499,
+      "sha256": "25e6059a01d678ee88ea4f033db2b2d775eccf04420a099d84230867921d78a5"
+    },
+    {
+      "path": "tables/archive/tahap3/snapshot_summary (3).csv",
+      "bytes": 499,
+      "sha256": "25e6059a01d678ee88ea4f033db2b2d775eccf04420a099d84230867921d78a5"
+    },
+    {
+      "path": "tables/archive/tahap3/snapshot_summary.csv",
+      "bytes": 499,
+      "sha256": "25e6059a01d678ee88ea4f033db2b2d775eccf04420a099d84230867921d78a5"
+    },
+    {
+      "path": "tables/archive/tahap3/stage3_summary (1).csv",
+      "bytes": 239,
+      "sha256": "c58cea825c901935b0c00347773b96928d6629203ec721b60539a2a6bac13566"
+    },
+    {
+      "path": "tables/archive/tahap3/stage3_summary (2).csv",
+      "bytes": 239,
+      "sha256": "c58cea825c901935b0c00347773b96928d6629203ec721b60539a2a6bac13566"
+    },
+    {
+      "path": "tables/archive/tahap3/stage3_summary (3).csv",
+      "bytes": 239,
+      "sha256": "c58cea825c901935b0c00347773b96928d6629203ec721b60539a2a6bac13566"
+    },
+    {
+      "path": "tables/archive/tahap3/stage3_summary.csv",
+      "bytes": 239,
+      "sha256": "c58cea825c901935b0c00347773b96928d6629203ec721b60539a2a6bac13566"
+    },
+    {
+      "path": "tables/archive/tahap3/stage3_validation (1).csv",
+      "bytes": 561,
+      "sha256": "fd1904f614d1da2a4ea93d8fe6e4ff2048628847cdd9a74724719ee37cf3d142"
+    },
+    {
+      "path": "tables/archive/tahap3/stage3_validation (2).csv",
+      "bytes": 561,
+      "sha256": "fd1904f614d1da2a4ea93d8fe6e4ff2048628847cdd9a74724719ee37cf3d142"
+    },
+    {
+      "path": "tables/archive/tahap3/stage3_validation (3).csv",
+      "bytes": 561,
+      "sha256": "fd1904f614d1da2a4ea93d8fe6e4ff2048628847cdd9a74724719ee37cf3d142"
+    },
+    {
+      "path": "tables/archive/tahap3/stage3_validation.csv",
+      "bytes": 561,
+      "sha256": "fd1904f614d1da2a4ea93d8fe6e4ff2048628847cdd9a74724719ee37cf3d142"
+    },
+    {
+      "path": "tables/archive/tahap4/edge_stats_snapshot.csv",
+      "bytes": 434,
+      "sha256": "9bb0321b6b4b71a5a72f01637e2d7948d58bf745bf9150d2ad5275ae7332c8e9"
+    },
+    {
+      "path": "tables/archive/tahap4/graph_coverage.csv",
+      "bytes": 1310,
+      "sha256": "3c42bfb7ed28bb8181ba15058dc74be79ce5ac3be4e7dd5147a9955e7bc9349f"
+    },
+    {
+      "path": "tables/archive/tahap4/node_coverage_denominators.csv",
+      "bytes": 273,
+      "sha256": "2342f0821b19e0bdea9815279ffe96d22df843ecd01e15ef5520c16c125622b5"
+    },
+    {
+      "path": "tables/archive/tahap4/stage4_config.json",
+      "bytes": 766,
+      "sha256": "a10de1f337fd568ad3d6319becc4cdb08cc398a0b32eaae26a1dd348a0134e8d"
+    },
+    {
+      "path": "tables/archive/tahap4/stage4_validation.csv",
+      "bytes": 421,
+      "sha256": "5e4dc75bc58890ec50bf0dd426806a2a0041b3423ecd705ffaa040ef015811e3"
+    },
+    {
+      "path": "tables/archive/tahap5/centrality_correlation.csv",
+      "bytes": 1315,
+      "sha256": "5b4bbc841fd293699ec242570b5799fb9e81353d8f2e02eb5ee6e90d4f0ee201"
+    },
+    {
+      "path": "tables/archive/tahap5/genre_top1_vs_semua.csv",
+      "bytes": 812,
+      "sha256": "d09e228621fcf71326bcfd1aae42d11d540efe43a9c3709f0430c06bf0dd546f"
+    },
+    {
+      "path": "tables/archive/tahap5/stage5_validation.csv",
+      "bytes": 274,
+      "sha256": "14fbaddd031f6d4eb44802f318b5673b4b35fe75ed4db80b5f7cc5dbbeaae77e"
+    },
+    {
+      "path": "tables/archive/tahap5/structure_stats.csv",
+      "bytes": 2108,
+      "sha256": "38b40675b68fd75cf67fd6a23c1af960767e8848513ecf240d523808042aeb36"
+    },
+    {
+      "path": "tables/archive/tahap5/top5_per_snapshot.csv",
+      "bytes": 2186,
+      "sha256": "4dc8bf7cd9af6f24604d475c08526a3c6c643bf78dfc424d650cbdb976f693d4"
+    },
+    {
+      "path": "tables/archive/tahap6/ari_antarmetode.csv",
+      "bytes": 183,
+      "sha256": "a07f1a1de4c35c3e90876c4d1e7612add7ca2b0e1197a01cac3bb0f68a88839a"
+    },
+    {
+      "path": "tables/archive/tahap6/community_genre_matrix_infomap.csv",
+      "bytes": 30987,
+      "sha256": "a829ca1d5ddbe0f9439983e9d4273c091292be261e7632cfc5c7ce7444d73f19"
+    },
+    {
+      "path": "tables/archive/tahap6/community_genre_matrix_leiden.csv",
+      "bytes": 3419,
+      "sha256": "b545bdb7bc5419c3b28c2ffb929a608c523b818ef13aef548ab721db67f13281"
+    },
+    {
+      "path": "tables/archive/tahap6/community_genre_matrix_louvain.csv",
+      "bytes": 3104,
+      "sha256": "069ef60cccb98d355a6c16875cd81ed86ddc5e6711367e7ce803ff71f5edc203"
+    },
+    {
+      "path": "tables/archive/tahap6/conductance_per_community.csv",
+      "bytes": 521555,
+      "sha256": "3852c4b51231be965e7524cade7a097d5467dd6b4caa5cbd31aa09c1d7b55df4"
+    },
+    {
+      "path": "tables/archive/tahap6/evaluasi_per_run.csv",
+      "bytes": 3845,
+      "sha256": "719b9a108d59d7b0ea3122e6cd3bcbacce7c768004fc57ef6ad32cc7b9ee096e"
+    },
+    {
+      "path": "tables/archive/tahap6/evaluasi_tambahan.csv",
+      "bytes": 1532,
+      "sha256": "02a381f939abeac73413c2f7706b8994ba87baef778b2dff3079c526be56a2b6"
+    },
+    {
+      "path": "tables/archive/tahap6/kestabilan_seed.csv",
+      "bytes": 205,
+      "sha256": "d17cd3fa1056dc5e962e777828b19f8ead967645bec3c2e6d514edb4eab77803"
+    },
+    {
+      "path": "tables/archive/tahap6/nmi_antarmetode.csv",
+      "bytes": 180,
+      "sha256": "150e0bf48fe7225b5027ecc5d81c96fe8c2a3a495cdafb313465b3f19a4efd10"
+    },
+    {
+      "path": "tables/archive/tahap6/profil_komunitas.csv",
+      "bytes": 127884,
+      "sha256": "f65b00e0d77ddac52f23bceee305ace2f366f0a85b453dc2d29925bea8ba84b8"
+    },
+    {
+      "path": "tables/archive/tahap6/ringkasan_metode.csv",
+      "bytes": 619,
+      "sha256": "4114164669946975131f64d007131c338166b9e1f7393240840dc62c91396675"
+    },
+    {
+      "path": "tables/archive/tahap6/run_table.csv",
+      "bytes": 723,
+      "sha256": "867a61d1617b9b8c68ebbafa792ec436c094437004d13b60c580cdd681be5a86"
+    },
+    {
+      "path": "tables/archive/tahap6/stage6_validation.csv",
+      "bytes": 320,
+      "sha256": "b81bdeb533ff51355970cee8f6236acfc8db8a38d618e46073ac9d6520644ee7"
+    },
+    {
+      "path": "tables/archive/tahap7/analysis_definition.json",
+      "bytes": 843,
+      "sha256": "232dffe16385cf663ff023fa07a33ed5234166b02024451f6a92f92ce95d333f"
+    },
+    {
+      "path": "tables/archive/tahap7/genre_pair_edge_coverage.csv",
+      "bytes": 145,
+      "sha256": "222a58eb2730b9e1801dd92a1e6fdaa74aa9fbe95b4b7da6b8d704513151fa1d"
+    },
+    {
+      "path": "tables/archive/tahap7/ketahanan_metode.csv",
+      "bytes": 232,
+      "sha256": "d87d2697f038f92e1bee98827d32ca6722a3d9a13c010d6b0a3fe07d443c0829"
+    },
+    {
+      "path": "tables/archive/tahap7/pasangan_komunitas_semua.csv",
+      "bytes": 64274,
+      "sha256": "cdfad7f211f6a93955e364970251ef3bb2d08bf66ada4def31b1b7014a3b4430"
+    },
+    {
+      "path": "tables/archive/tahap7/pasangan_komunitas_teratas.csv",
+      "bytes": 1426,
+      "sha256": "51a60c3e91686c55600e1135bcbf7aed3a1305f2517823a48feb1db13bbb99b1"
+    },
+    {
+      "path": "tables/archive/tahap7/penghubung_per_pasangan.csv",
+      "bytes": 2794,
+      "sha256": "6599c1d8242f6df898cf21b8f9821d5fc2d1e6f3471480d35f4dfaabda712cc4"
+    },
+    {
+      "path": "tables/archive/tahap7/penghubung_stabil_tiga_metode.csv",
+      "bytes": 909,
+      "sha256": "6203c90c3fa11decd2390020265b33a974ffda227dfce485128d7966395c3cac"
+    },
+    {
+      "path": "tables/archive/tahap7/stage7_config.json",
+      "bytes": 190,
+      "sha256": "74735c683c85e8903b5df1e227409a93881c54aaab9bf054aa6bc3dd882f4548"
+    },
+    {
+      "path": "tables/archive/tahap7/stage7_extra_validation.csv",
+      "bytes": 260,
+      "sha256": "a27ce736f45199ff7ff3f39588a20a2dd701cb0ba1dc4aadffb24c37abc724f7"
+    },
+    {
+      "path": "tables/archive/tahap7/stage7_validation.csv",
+      "bytes": 439,
+      "sha256": "185f9bcd8476c38214e82a96ae85db5b86f79d5caf03a97d6a9eba2b166fde4b"
+    },
+    {
+      "path": "tables/archive/tahap7/top_artists_per_genre_pair.csv",
+      "bytes": 10822,
+      "sha256": "4904b20aa4b1c9a781887da2f7cf8be7a52dc33d4b0f8ea4b78ba6e5b70caed6"
+    },
+    {
+      "path": "tables/archive/tahap7/top_penghubung_genre.csv",
+      "bytes": 2991,
+      "sha256": "1820ea7707a17c9e395d6667bc3eb99b60a1724be53a026891954ea8e36efb6b"
+    },
+    {
+      "path": "tables/archive/tahap7/top_penghubung_komunitas.csv",
+      "bytes": 3173,
+      "sha256": "fa65a1310cd54fd042179158046079ae51784be6a64013c7340999f070fb93aa"
+    },
+    {
+      "path": "tables/archive/tahap7/top_penghubung_kuat.csv",
+      "bytes": 3218,
+      "sha256": "52572d2f85e431ea4416e4b9996ec243f6a1f444920fb80f9ad2fdc7de33b9aa"
+    },
+    {
+      "path": "tables/archive/tahap8/ari_4_metode.csv",
+      "bytes": 315,
+      "sha256": "78c9dd175a4d7310f09712665d828e05a0a6696d5ac57eb8d73f8d3d17fcd269"
+    },
+    {
+      "path": "tables/archive/tahap8/dmon_per_seed.csv",
+      "bytes": 464,
+      "sha256": "cecb176acf54b3e3c1e987dcafa47c275cc9f13c61d36e3a1d54bcd86989b284"
+    },
+    {
+      "path": "tables/archive/tahap8/dmon_riwayat_latih.csv",
+      "bytes": 2812,
+      "sha256": "e29db0cb59c5ef44be18b44119f71d0163712d036d46c3532f304b72aa7e484e"
+    },
+    {
+      "path": "tables/archive/tahap8/dmon_training_history.csv",
+      "bytes": 2820,
+      "sha256": "6ba7756d324ef5a72595d5b1d8bf63bc9a901f11502dfe62c29dd9fc944045c3"
+    },
+    {
+      "path": "tables/archive/tahap8/embedding_evaluation.csv",
+      "bytes": 196,
+      "sha256": "a5975b03a7174723b8cfcaf7556befab92915ff41a8da8367fec08c8b0249bad"
+    },
+    {
+      "path": "tables/archive/tahap8/evaluasi_embedding.csv",
+      "bytes": 196,
+      "sha256": "a5975b03a7174723b8cfcaf7556befab92915ff41a8da8367fec08c8b0249bad"
+    },
+    {
+      "path": "tables/archive/tahap8/four_methods_all_runs.csv",
+      "bytes": 2200,
+      "sha256": "48f57e33aed223adaf7ceed9055efb28b76d45b47e935925ced636198a1027de"
+    },
+    {
+      "path": "tables/archive/tahap8/four_methods_summary.csv",
+      "bytes": 940,
+      "sha256": "834deac4e89b64431ad4f1d2c7b5177180def62e3b9cb076c3f03de803431643"
+    },
+    {
+      "path": "tables/archive/tahap8/nmi_4_metode.csv",
+      "bytes": 309,
+      "sha256": "016a07404da460c883facef8cf48e5d3e583b9553898820fa68daa61169cefc3"
+    },
+    {
+      "path": "tables/archive/tahap8/perbandingan_4_metode.csv",
+      "bytes": 545,
+      "sha256": "8d470fbf0d01d23688397d154143b040b14c4de9e244e9baf099881f0d18af14"
+    },
+    {
+      "path": "tables/archive/tahap8/representative_partitions.csv",
+      "bytes": 545,
+      "sha256": "4fc9fcd57f63a5a2542225d0469a42b79e544a8f6dfb9b929f1ca5f540152b52"
+    },
+    {
+      "path": "tables/archive/tahap8/seed_stability.csv",
+      "bytes": 248,
+      "sha256": "b74759fba75c2ef8aa59d04907c1d5ac74b79f585c1a89dfedff6655b2bcd639"
+    },
+    {
+      "path": "tables/archive/tahap8/stage8_config.json",
+      "bytes": 155,
+      "sha256": "7b65afe015bc43548c01b6921153d36b1415f2cd4128a18f246e4cd3f822122b"
+    },
+    {
+      "path": "tables/archive/tahap8/stage8_validation.csv",
+      "bytes": 214,
+      "sha256": "b863212c8daf7e6023f2ea6be9299bceb99e59f08c0f2589ff7347118f277a07"
+    },
+    {
+      "path": "tables/archive/tahap9/keselarasan_genre_snapshot.csv",
+      "bytes": 1284,
+      "sha256": "d4a2132f78ccd37af20e890611a62f0b6117124848aa99e2ef237d5ca330deb6"
+    },
+    {
+      "path": "tables/archive/tahap9/komposisi_genre_snapshot.csv",
+      "bytes": 2336,
+      "sha256": "0220f3b38f89110756a7d9d677d38e7d509e1775d9e5134db0a8cff8214b7a4c"
+    },
+    {
+      "path": "tables/archive/tahap9/ringkasan_lineage.csv",
+      "bytes": 17049,
+      "sha256": "d6e02c889719356b0b15c81bccffb318301d37b5566ae93248bdece2eee71908"
+    },
+    {
+      "path": "tables/archive/tahap9/ringkasan_peristiwa.csv",
+      "bytes": 171,
+      "sha256": "162f3d4e9e849143c3f1cc2222cfcc150889337b97ff67e384c88bf9f8616e4d"
+    },
+    {
+      "path": "tables/archive/tahap9/stage9_config.json",
+      "bytes": 207,
+      "sha256": "7705983282030089dab4a62e835ebb346108fb731ffe7754b8b0327c6c7c104b"
+    },
+    {
+      "path": "tables/archive/tahap9/stage9_validation.csv",
+      "bytes": 343,
+      "sha256": "3303859b79a0e4b5ab0ea9a98d00c345521a023aad98347a11806e2b8d445189"
+    },
+    {
+      "path": "tables/archive/tahap9/statistik_komunitas_snapshot.csv",
+      "bytes": 850,
+      "sha256": "f5687e2000699267769c22535b725f4a328c124ff29fe9643527ac0994644623"
+    },
+    {
+      "path": "tables/community_summary_final.csv",
+      "bytes": 440,
+      "sha256": "e27f8011aca3d02e84d5005400b121c8d6a85987cd3f4b72b9910143f85d82a1"
+    },
+    {
+      "path": "tables/confidence_intervals_final.csv",
+      "bytes": 613,
+      "sha256": "cc2b346b3c5ce24766fa1209d3a06abb687387f0e28448ae189ce7cf2904aaf8"
+    },
+    {
+      "path": "tables/coverage_final.csv",
+      "bytes": 217,
+      "sha256": "dbe49b41eddcd8635ff8545f46c3a1e64033526d58dbea6dc49146196df52aa3"
+    },
+    {
+      "path": "tables/dashboard_api_validation.csv",
+      "bytes": 375,
+      "sha256": "d31feb43500223a31944d7c7718ab403bb584f57cdc9051bac39cc4dffeac7b7"
+    },
+    {
+      "path": "tables/paired_comparison_final.csv",
+      "bytes": 293,
+      "sha256": "93d6659526886ffc6b8f2ab5d466027e37b22c80176b13f48168e01d73760834"
+    },
+    {
+      "path": "tables/stage12_validation.csv",
+      "bytes": 769,
+      "sha256": "ade36cd1c5c5e3304764301de607f4a5868cb9d7b0b8f423afb8afefac0aab29"
+    },
+    {
+      "path": "tables/test_summary_final.csv",
+      "bytes": 408,
+      "sha256": "7b52af8919cd6a475a6a5c37e4760bd4980ca92504711078b8fca6fedad5bb8a"
+    },
+    {
+      "path": "tables/validation_summary_final.csv",
+      "bytes": 400,
+      "sha256": "545a8a31f3363e2cf0df975feefd6c705279cb514a3effd01837284361645530"
+    },
+    {
+      "path": "tables/warm_summary_final.csv",
+      "bytes": 560,
+      "sha256": "d2e8b11fc52c33564cf59e68b9bc4379924dcec482af3a82a9739c20c4b92d63"
+    },
+    {
+      "path": "web/DESIGN.md",
+      "bytes": 401,
+      "sha256": "183a953b5a3951f01eb9edadc02c527b375e1b3efc1dae8f74833baba9bdac47"
+    },
+    {
+      "path": "web/app.py",
+      "bytes": 6898,
+      "sha256": "58dcb3ba41952aa91424cf43d662e83763ab0adf48b5bbc0f296eaeee9d1b1c0"
+    },
+    {
+      "path": "web/index.html",
+      "bytes": 5873,
+      "sha256": "0166a8532b65c5a101ddc8a5fe84de1501025da6e355e3266f5996d52fd66ca1"
+    },
+    {
+      "path": "web/payload.json",
+      "bytes": 398231,
+      "sha256": "8e9ea968e0c411726f5b7d1f7681b35e0be5ced6e0a83016e6eeb937e2f1e76d"
+    },
+    {
+      "path": "web/requirements.txt",
+      "bytes": 83,
+      "sha256": "b960308438fdb3e2887dc713424b19caa0514d83d4525ef8b3ded3313ba67ccc"
+    },
+    {
+      "path": "web/static/app.js",
+      "bytes": 10391,
+      "sha256": "6fd87af001c57508f142d47dd87b6f6ef942e7cdc04f17cd69cde6968108747d"
+    },
+    {
+      "path": "web/static/plotly.min.js",
+      "bytes": 4558696,
+      "sha256": "6d21266ce1bd7d9e5ab4e115989c70c20de0382fd973a8f26ab58619eba4d603"
+    },
+    {
+      "path": "web/static/style.css",
+      "bytes": 4690,
+      "sha256": "2950d929fcc40156ab4359e90d4709dd9cec2f71cdc9234940fc128faff7d3dc"
+    }
+  ]
+}

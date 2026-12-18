@@ -1,0 +1,7 @@
+﻿proses,sebelum,sesudah,dikeluarkan,alasan
+release_id_and_year,20661,20661,0,ID atau tahun rilisan tidak valid
+artist_identity,165202,165201,1,ID artis tidak valid atau identitas generik yang sudah ditinjau
+relation_valid_endpoints,517355,517353,2,Relasi menunjuk artis atau rilisan yang tidak dipertahankan
+relation_unique_pairs,517353,517353,0,Pasangan artis–rilisan berulang
+release_with_artists,20661,20661,0,Tidak ada artis setelah pembersihan
+artist_with_releases,165201,165201,0,Tidak mempunyai relasi rilisan yang tersisa

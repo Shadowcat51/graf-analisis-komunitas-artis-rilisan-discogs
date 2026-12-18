@@ -1,0 +1,46 @@
+﻿pemeriksaan,jumlah,status,tindakan_tahap3
+nodes.artist_id: ID kosong/invalid,0,tidak ditemukan,Periksa sumber; perbaiki ID atau karantina baris.
+nodes: baris dengan key berulang,0,tidak ditemukan,Bedakan duplikat identik dan konflik sebelum deduplikasi.
+releases.release_id: ID kosong/invalid,0,tidak ditemukan,Periksa sumber; perbaiki ID atau karantina baris.
+releases: baris dengan key berulang,0,tidak ditemukan,Bedakan duplikat identik dan konflik sebelum deduplikasi.
+relations.release_id: ID kosong/invalid,0,tidak ditemukan,Periksa sumber; perbaiki ID atau karantina baris.
+relations.artist_id: ID kosong/invalid,0,tidak ditemukan,Periksa sumber; perbaiki ID atau karantina baris.
+relations: baris dengan key berulang,0,tidak ditemukan,Bedakan duplikat identik dan konflik sebelum deduplikasi.
+Artis generik,1,perbaiki,Keluarkan node generik beserta relasinya setelah verifikasi.
+nodes.n_releases: hitungan invalid,0,tidak ditemukan,"Periksa nilai kosong, negatif, pecahan, atau nonnumerik."
+releases.n_tracks: hitungan invalid,0,tidak ditemukan,"Periksa nilai kosong, negatif, pecahan, atau nonnumerik."
+releases.n_artists: hitungan invalid,0,tidak ditemukan,"Periksa nilai kosong, negatif, pecahan, atau nonnumerik."
+relations.n_artists: hitungan invalid,0,tidak ditemukan,"Periksa nilai kosong, negatif, pecahan, atau nonnumerik."
+Relasi menuju artis tidak dikenal,0,tidak ditemukan,Pulihkan node dari sumber atau karantina relasi.
+Relasi menuju rilisan tidak dikenal,0,tidak ditemukan,Pulihkan metadata rilisan atau karantina relasi.
+Jumlah artis rilisan tidak sesuai relasi,0,tidak ditemukan,Hitung ulang setelah relasi bersih.
+n_artists pada tabel relasi tidak sesuai,0,tidak ditemukan,Hitung ulang n_artists per release_id.
+n_releases artis tidak sesuai relasi,0,tidak ditemukan,Hitung ulang dari relasi yang sudah bersih.
+Rilisan tanpa artis valid,0,tidak ditemukan,Periksa relasi; rilisan ini tidak dapat membentuk edge.
+Rilisan di atas batas ukuran rencana,645,tinjau,Uji dampak batas ukuran; jangan menyebutnya otomatis data salah.
+year kosong/tidak valid/di luar rentang,0,tidak ditemukan,Periksa year sumber; jangan menggantinya otomatis dengan bucket_year.
+bucket_year kosong/tidak valid/di luar rentang,0,tidak ditemukan,Periksa metadata pencarian.
+year berbeda dari bucket_year dalam rentang,0,tidak ditemukan,Verifikasi tahun edisi rilisan sebelum menetapkan tahun analisis.
+bucket_year relasi berbeda dari metadata rilisan,0,tidak ditemukan,Sinkronkan tahun dari metadata rilisan yang telah diverifikasi.
+Snapshot rilisan tidak sesuai anchor 2000,20661,perbaiki,Bangun ulang snapshot dari tahun analisis yang disepakati.
+Snapshot relasi tidak sesuai anchor 2000,517355,perbaiki,Bangun ulang snapshot; sinkronkan dengan rilisan.
+releases.genres: format list invalid,0,tidak ditemukan,Periksa teks asal; jangan menganggapnya list kosong.
+releases.styles: format list invalid,0,tidak ditemukan,Periksa teks asal; jangan menganggapnya list kosong.
+nodes.styles: format list invalid,0,tidak ditemukan,Periksa teks asal; jangan menganggapnya list kosong.
+Rilisan tanpa genre yang dapat dibaca,0,tidak ditemukan,Pisahkan genre tidak tersedia dari format rusak; tentukan penanganan Unknown.
+Genre artis lama tidak ada pada bukti rilisan,0,tidak ditemukan,Periksa join dan pembentukan label; hitung profil genre pada tahap 3.
+Genre lama bukan label dengan frekuensi tertinggi,0,tidak ditemukan,Telusuri aturan agregasi lama dan konflik sumber.
+Artis dengan genre teratas seri,66508,tinjau,Simpan semua genre teratas dan flag seri; bentuk profil pada tahap 3.
+Sampel dipilih menurut bucket dan popularitas,20661,informasi,Laporkan rancangan sampling dan keterbatasan representasinya.
+Record progress pencarian tidak terbaca,0,tidak ditemukan,Periksa checkpoint sumber.
+ID kandidat progress kosong/invalid,0,tidak ditemukan,Periksa record kandidat pada checkpoint.
+Kelompok master berisi beberapa rilisan,978,tinjau,Periksa isi dan tahun edisi sebelum memilih aturan agregasi.
+Rilisan tanpa master_id positif yang terbaca,11359,tinjau,Dedup berbasis master tidak lengkap; gunakan pemeriksaan kandidat tambahan.
+Baris JSONL tidak terbaca,0,tidak ditemukan,Periksa record sumber.
+ID rilisan JSONL kosong/invalid,0,tidak ditemukan,Periksa record sumber.
+Record JSONL dengan release_id berulang,0,tidak ditemukan,Periksa record sumber.
+Record JSONL tanpa daftar artists yang valid,0,tidak ditemukan,Periksa record sumber.
+year CSV berbeda dari arsip JSONL,0,tidak ditemukan,Telusuri transformasi tahun.
+Rilisan CSV tidak ditemukan dalam JSONL,0,tidak ditemukan,Telusuri sumber rilisan.
+Tahun CSV belum dapat dibandingkan dengan JSONL unik,0,tidak ditemukan,Periksa tahun kosong/invalid atau ID JSONL berulang.
+Rilisan hanya di JSONL dengan alasan penyisihan belum jelas,0,tidak ditemukan,Periksa aturan pembentukan CSV dan metadata sumber.

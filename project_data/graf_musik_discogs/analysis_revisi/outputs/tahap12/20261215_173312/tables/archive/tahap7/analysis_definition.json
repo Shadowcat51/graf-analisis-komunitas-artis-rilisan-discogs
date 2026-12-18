@@ -1,0 +1,22 @@
+{
+  "python": "3.13.18",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "networkx": "3.7",
+    "igraph": "1.0.0",
+    "infomap": "2.16.1",
+    "scikit-learn": "1.6.1"
+  },
+  "community_scope": "LCC graf global",
+  "community_weight": "ppmi",
+  "main_bridge_method": "Leiden",
+  "min_bridge_degree": 10,
+  "min_pair_edges_for_display": 10,
+  "betweenness": "Approximate, unweighted shortest paths, normalized within LCC",
+  "betweenness_sample_sources": 300,
+  "genre_evaluation": "Hanya genre_primary tidak kosong; label turunan metadata rilisan",
+  "role_labels": "Kategori operasional berdasarkan ambang P dan z; bukan sifat sosial atau pengaruh kausal artis",
+  "ppmi_definition": "max(log(count_ij * total_strength / (strength_i * strength_j)), 0); strength dihitung sebelum filter minimum count"
+}

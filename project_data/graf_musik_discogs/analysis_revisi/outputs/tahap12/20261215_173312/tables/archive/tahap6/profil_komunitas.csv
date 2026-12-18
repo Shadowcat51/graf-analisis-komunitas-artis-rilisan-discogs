@@ -1,0 +1,1423 @@
+﻿metode,komunitas,ukuran,artis_sentral,genre_dominan,kemurnian_genre,entropi_genre_bit,n_berlabel_genre
+Louvain,0,3958,David Guetta; Bob Sinclar; DJ Tiësto,Pop,0.4303153611393693,1.8476204269130372,2949
+Louvain,1,3822,John Lee Hooker; Etta James; Bo Diddley,Blues,0.3677199504337051,2.1580949387304766,3228
+Louvain,2,3628,Bob Dylan; Marvin Gaye; Aretha Franklin,Rock,0.41409691629955947,2.0112699559816907,3178
+Louvain,3,2775,Elvis Presley; Johnny Cash; Chuck Berry,"Folk, World, & Country",0.33754586220953936,2.1075080210988615,2453
+Louvain,4,2363,Armin van Buuren; Moby; ATB,Electronic,0.9230430958663148,0.5394754813215907,2274
+Louvain,5,2143,Ella Fitzgerald; Nina Simone; Louis Armstrong,Jazz,0.6052631578947368,1.7499377068641413,1786
+Louvain,6,1915,Alton Ellis; Ken Boothe; Gregory Isaacs,Reggae,0.9672404219877846,0.28117696510285456,1801
+Louvain,7,1402,Berliner Philharmoniker; Ennio Morricone; London Symphony Orchestra,Classical,0.8214285714285714,1.070083990065937,1288
+Louvain,8,1394,L'Epicier; Serge Gainsbourg; Françoise Hardy,Pop,0.7733686067019401,1.3700288496909057,1134
+Louvain,9,1369,Machine Head; Big D And The Kids Table; Lucinda Williams,Rock,0.944578313253012,0.42698962555695946,1245
+Louvain,10,1331,Quantic; Trüby Trio; Mo' Horizons,Electronic,0.5975261655566128,1.964157579408748,1051
+Louvain,11,1283,Snoop Dogg; Run-DMC; Roots Manuva,Hip Hop,0.8667763157894737,0.9001555035835508,1216
+Louvain,12,1044,Manu Dibango; Tinariwen; Ali Farka Touré,"Folk, World, & Country",0.8046971569839307,1.147751855788326,809
+Louvain,13,827,Fontaines D.C.; Drive-By Truckers; Caribou,Rock,0.5488372093023256,2.1530403441637254,645
+Louvain,14,638,Tito Puente; Celia Cruz; Ray Barretto,Latin,0.7210626185958254,1.4112391945113842,527
+Louvain,15,596,Capercaillie; Martin Simpson; Fairport Convention,"Folk, World, & Country",0.789179104477612,1.0256536191553405,536
+Louvain,16,577,Rob De Nijs; Boudewijn de Groot; André Hazes,Pop,0.8785249457700651,0.7335432818368515,461
+Louvain,17,566,Saib.; g mills; FloFilz,Hip Hop,0.9671457905544147,0.23047471880425735,487
+Louvain,18,534,Ken Laszlo; Linda Jo Rizzo; Radiorama,Electronic,0.8853754940711462,0.5385135732772499,506
+Louvain,19,473,Los Corraleros De Majagual; Afrosound; Los Destellos,Latin,0.8482758620689655,0.90755103947031,290
+Louvain,20,403,Promo; Nosferatu; Angerfist,Electronic,1.0,-0.0,403
+Louvain,21,402,Piero Piccioni; Alessandro Alessandroni; Keith Mansfield,Jazz,0.49838187702265374,1.9917251764185657,309
+Louvain,22,364,Michael Mayer; Jürgen Paape; Lawrence,Electronic,0.9942528735632183,0.05679014308347917,348
+Louvain,23,358,Faun; Mesh; Imminent,Electronic,0.9130434782608695,0.49094119733086855,299
+Louvain,24,346,Arsenik; Rohff; Disiz La Peste,Hip Hop,0.950920245398773,0.38290088256281474,326
+Louvain,25,341,Danny Byrd; ASC; Benga,Electronic,0.9931740614334471,0.05892502921299665,293
+Louvain,26,328,Taeko Ohnuki; Toshiyuki Miyama & The New Herd; Bread & Butter,Jazz,0.4375,2.343678829408386,208
+Louvain,27,291,M-Clan; Joaquín Sabina; El Canto Del Loco,Pop,0.553072625698324,1.5933323832115596,179
+Louvain,28,277,Little Jr. Jesse & His Tear Drops; Duralcha; Sunny & The Sunliners,Funk / Soul,0.8702290076335878,0.6640322683761499,262
+Louvain,29,266,Samy Deluxe; Curse; Megaloh,Hip Hop,1.0,-0.0,266
+Louvain,30,256,Allan Taylor; Sara K.; Friend 'N Fellow,Jazz,0.39664804469273746,2.1789683153037838,179
+Louvain,31,251,Karat; Novi Singers; Omega,Rock,0.36363636363636365,2.4191495322790306,187
+Louvain,32,248,Oddisee; Madlib; Ras G,Hip Hop,0.72,1.2737091337448905,200
+Louvain,33,245,Marika Papagika; Μάρκος Βαμβακάρης; Warren Storm,"Folk, World, & Country",0.8755364806866953,0.6756745109853275,233
+Louvain,34,209,Little Beaver; Dur-Dur Band; Pastor T. L. Barrett,Funk / Soul,0.879746835443038,0.7053480955364612,158
+Louvain,35,193,Peter Broderick; Rafael Anton Irisarri; Benoit Pioulard,Rock,0.44166666666666665,1.4811904121214703,120
+Louvain,36,190,Kayah; Tilt; Shantel,"Folk, World, & Country",0.5739130434782609,1.5647124258977152,115
+Louvain,37,179,Bailey's Nervous Kats; Nicky Roberts; The Wailers,Rock,0.35384615384615387,2.0258282206473446,65
+Louvain,38,177,Haemorrhage; Oxidised Razor; Cripple Bastards,Rock,1.0,-0.0,177
+Louvain,39,162,Terry Riley; Nathan Salsburg; Lol Coxhill,"Folk, World, & Country",0.42105263157894735,2.2261565745295213,76
+Louvain,40,157,Front 242; Arbeid Adelt!; Carlos Peron,Electronic,0.8404255319148937,0.6896777025840459,94
+Louvain,41,151,Billy Thorpe And The Aztecs; The La De Das; The Master's Apprentices,Rock,0.5047619047619047,1.7488424225057586,105
+Louvain,42,146,Fehlfarben; Der Plan; Alan Burnham,Electronic,0.5277777777777778,1.4540228880233699,108
+Louvain,43,144,Mariza; Amália Rodrigues; Maria Da Fé,"Folk, World, & Country",0.6302521008403361,1.472912279063811,119
+Louvain,44,131,Las Cuatro Monedas; Los Huracanes; The Presidents,Rock,0.47619047619047616,1.9215050505418978,84
+Louvain,45,129,Cloud One; Asha Puthli; Miss Kittin,Funk / Soul,0.6329113924050633,1.635474818773761,79
+Louvain,46,126,Edmundo Ros; Monica Zetterlund; Ted Heath,Jazz,0.7752808988764045,1.159423590549086,89
+Louvain,47,119,Africa Show; Dimba Dya Ngola; Elias Diá Kimuezo,"Folk, World, & Country",1.0,-0.0,90
+Louvain,48,104,The Saints; Melvins; Mudhoney,Rock,1.0,-0.0,103
+Louvain,49,98,The Bush Chemists; Twilight Circus Dub Sound System; Brain Damage,Electronic,0.5675675675675675,1.4779817815687333,74
+Louvain,50,78,Chris Tomlin; Twila Paris; Delirious?,"Folk, World, & Country",0.5217391304347826,1.4689463159642877,69
+Louvain,51,68,Kelly Hogan; Jon Langford; Robbie Fulks,"Folk, World, & Country",0.7,1.1567796494470395,20
+Louvain,52,63,The Slackers; The Prizefighters; Boomtown United,Reggae,0.9803921568627451,0.13923299905509887,51
+Louvain,53,59,John Wiese; Kazumoto Endo; Kazuma Kubota,Electronic,1.0,-0.0,24
+Louvain,54,47,Chip Taylor; Francesco Wilking; Gunter Gabriel,Blues,0.3448275862068966,2.264212686545723,29
+Louvain,55,44,CLSM; Slipmatt; Karen Danzig,Electronic,1.0,-0.0,44
+Louvain,56,44,Witch; Oliver Mtukudzi; The Born Free,"Folk, World, & Country",1.0,-0.0,5
+Louvain,57,43,Terra Firma; Reason; Hunter,Hip Hop,1.0,-0.0,43
+Louvain,58,42,DAB (Digital Analog Band); Rue Du Soleil; Gelka,Electronic,1.0,-0.0,41
+Louvain,59,41,Leevi And The Leavings; Digital Dance; Emilia,Pop,0.6666666666666666,0.9182958340544896,9
+Louvain,60,41,Andre Tanker; Levi John; Denise Belfon,Reggae,0.5714285714285714,1.1625782147358088,28
+Louvain,61,33,Empyrium; Tenhi; Les Discrets,Rock,0.9473684210526315,0.2974722489192896,19
+Louvain,62,33,Tony Casanova; Ronnie Cook; Deane Hawley,Rock,0.9696969696969697,0.19590927087360493,33
+Louvain,63,31,Priscilla Ermel; Nelson Angelo; Angel's Breath,Latin,0.5,1.5,4
+Louvain,64,28,Goat; Acid Mothers Temple & The Melting Paraiso UFO; Ché-SHIZU,Rock,0.8888888888888888,0.5032583347756457,9
+Louvain,65,27,Montaigne; Senhit Zadik Zadik; James Newman,Pop,1.0,-0.0,3
+Louvain,66,26,Terry Philips; The Primitives; The Surfsiders,Latin,0.25,2.0,4
+Louvain,67,26,Nick Oliveri; Duel; Nebula,Rock,1.0,-0.0,26
+Louvain,68,25,CKay; Fireboy DML; DBN Gogo,Pop,1.0,-0.0,1
+Louvain,69,25,Howlround; Stefan Goldmann; Dale Cornish,Electronic,0.8888888888888888,0.5032583347756457,9
+Louvain,70,24,Tanya Donelly; Joy Zipper; William Fitzsimmons,Rock,0.8823529411764706,0.5225593745369408,17
+Louvain,71,24,Dengue Dengue Dengue!; Maracuyá; Di Laif,Electronic,0.5555555555555556,1.3516441151533922,9
+Louvain,72,24,Venom; Tygers Of Pan Tang; Blitzkrieg,Rock,1.0,-0.0,24
+Louvain,73,23,Elvira Pinioliz; Mena Solar; Latin Eyes,Latin,1.0,-0.0,18
+Louvain,74,23,Tall Dwarfs; The Pin Group; The Great Unwashed,Rock,0.8888888888888888,0.6143694458867568,18
+Louvain,75,21,Norma Tanega; Space Opera; The Smubbs,Rock,0.6666666666666666,0.9182958340544896,3
+Louvain,76,21,The Leaves; The Front Page & Her; The Search,Rock,1.0,-0.0,21
+Louvain,77,20,Damaru; Master Blaster; Max Nijman,"Folk, World, & Country",0.3333333333333333,2.2516291673878226,6
+Louvain,78,20,A. G. Cook; GFOTY; Lil Data,Electronic,1.0,-0.0,1
+Louvain,79,17,Typhoon; Sticks; Zo Moeilijk,Hip Hop,1.0,-0.0,17
+Louvain,80,17,Glenn And Christy; Eddie Hill; Buddy Bow,Rock,0.8,0.7219280948873623,5
+Louvain,81,16,Marianne Dissard; Françoiz Breut; Souvenir,Pop,0.875,0.5435644431995964,16
+Louvain,82,15,Ilo Kay & His Trio; Los Cinco Amigos; Carlos Campos Y Su Orquesta,Latin,0.6,0.9709505944546686,5
+Louvain,83,14,"Huggins & Phillips Sacred Harp Singers; Denson's Sacred Harp Singers Of Arley, Alabama; Denson-Parris Sacred Harp Singers","Folk, World, & Country",1.0,-0.0,14
+Louvain,84,14,Brave New World; Rocky & The Riddlers; Tom Thumb & The Casuals,Rock,1.0,-0.0,14
+Louvain,85,14,Tom Robinson; Charlie Murphy; Blackberri,Pop,1.0,-0.0,1
+Louvain,86,14,Charta 77; Troublemakers; Coca Carola,Rock,1.0,-0.0,13
+Louvain,87,13,Janelle; 1 Plus 1; Brian Tatcher,Electronic,1.0,-0.0,2
+Louvain,88,13,Clyde Moody; Brenda Burns; The Country Combo,"Folk, World, & Country",1.0,-0.0,13
+Louvain,89,12,Senamo; Hamza; Roméo Elvis,Hip Hop,1.0,-0.0,12
+Louvain,90,12,Joshua Moses; Talisman; Restriction,Reggae,1.0,-0.0,12
+Louvain,91,11,Kanui & Lula; Kane's Hawaiians; Jim & Bob,"Folk, World, & Country",1.0,-0.0,10
+Louvain,92,11,Archie Roach; Pigram Brothers; Kev Carmody,"Folk, World, & Country",0.7777777777777778,0.7642045065086203,9
+Louvain,93,11,Abdala Moraba; Eliasi Hinavako; Derness Razafimalialiatratra,"Folk, World, & Country",1.0,-0.0,11
+Louvain,94,10,Robbie Hill's Family Affair; Ron Buford; Patrinell Staten,Funk / Soul,1.0,-0.0,10
+Louvain,95,10,Jeremy Summerly; Oxford Camerata; Michael Posch,Classical,1.0,-0.0,10
+Louvain,96,10,Selection; The Joneses; Mac Thornhill,Funk / Soul,1.0,-0.0,9
+Louvain,97,9,The Cynics; The Tell-Tale Hearts; Things,Rock,1.0,-0.0,9
+Louvain,98,9,The King Of Luxembourg; Louis Philippe; Bertrand Burgalat,Pop,0.4444444444444444,1.7527152789797045,9
+Louvain,99,8,Les Olivensteins; Warm Gun; Guilty Razors,Rock,1.0,-0.0,8
+Louvain,100,7,Eddie Barclay Et Son Orchestre; Le Quintette Français; Christian Bellest Et Son Orchestre,Jazz,1.0,-0.0,7
+Louvain,101,5,Samuel E. Wright; Brad Kane; Lea Salonga,Pop,0.8,0.7219280948873623,5
+Louvain,102,5,Jim Backus; Friend Of Jim Backus; The Aladdins,Pop,0.4,1.5219280948873621,5
+Louvain,103,5,DeWolff; Pablo van de Poel; Mitchell Rivers,Rock,1.0,-0.0,2
+Louvain,104,4,Roger Wickham; Nat Birchall; Makaya McCraven,Jazz,1.0,-0.0,4
+Louvain,105,4,Ashley's Melody Men; Luke Highnight And His Ozark Strutters; Ilton O. Birkhead,"Folk, World, & Country",1.0,-0.0,4
+Louvain,106,4,Sasaki Hideto - Sekine Toshiyuki Quartet + 1; Makoto Terashita; Miyasaka + 5,Jazz,1.0,-0.0,4
+Louvain,107,3,Jim Capaldi; Steve Gibbons; Dave Morgan,Rock,1.0,-0.0,3
+Louvain,108,3,Jiggy Djé; Kiddo Cee; Nina,Hip Hop,1.0,-0.0,3
+Leiden,0,4731,Elvis Presley; Nina Simone; Chuck Berry,Funk / Soul,0.30839057899901867,2.2920635899811743,4076
+Leiden,1,3749,David Guetta; Bob Sinclar; DJ Tiësto,Pop,0.4359623733719247,1.7897140028237435,2764
+Leiden,2,3038,"Elton John; Fleetwood Mac; Earth, Wind & Fire",Rock,0.4359363153904473,1.917082854959766,2638
+Leiden,3,2980,Armin van Buuren; Moby; Cascada,Electronic,0.7537419814682823,1.2417150638659238,2806
+Leiden,4,2182,Ella Fitzgerald; Louis Armstrong; Antonio Carlos Jobim,Jazz,0.6209721463681048,1.6831667830418877,1831
+Leiden,5,1937,Johnny Cash; Bob Dylan; Willie Nelson,"Folk, World, & Country",0.7014245014245014,1.270292126969912,1755
+Leiden,6,1822,Alton Ellis; Ken Boothe; Gregory Isaacs,Reggae,0.9792507204610951,0.19760939192560703,1735
+Leiden,7,1369,Berliner Philharmoniker; Ennio Morricone; London Symphony Orchestra,Classical,0.8370253164556962,0.9830975216731903,1264
+Leiden,8,1328,Quantic; Trüby Trio; Mo' Horizons,Electronic,0.5526315789473685,2.113221759882082,1064
+Leiden,9,1297,L'Epicier; Serge Gainsbourg; Françoise Hardy,Pop,0.7865796831314072,1.3048720313135205,1073
+Leiden,10,1216,Joe Bonamassa; Machine Head; Big D And The Kids Table,Rock,0.9281914893617021,0.4611100662855122,1128
+Leiden,11,1143,Snoop Dogg; Run-DMC; Roots Manuva,Hip Hop,0.9380776340110906,0.47659424237505366,1082
+Leiden,12,968,Manu Dibango; Tinariwen; Ali Farka Touré,"Folk, World, & Country",0.8220451527224436,1.0449768688261014,753
+Leiden,13,896,Lambchop; The Black Keys; Nick Cave & The Bad Seeds,Rock,0.5257301808066759,1.8718072106786876,719
+Leiden,14,717,Tito Puente; Celia Cruz; Ray Barretto,Latin,0.6579406631762653,1.7400270275494787,573
+Leiden,15,591,Rob De Nijs; Boudewijn de Groot; Golden Earring,Pop,0.8802521008403361,0.7113034748350399,476
+Leiden,16,564,Saib.; g mills; FloFilz,Hip Hop,0.9690721649484536,0.22066839847369812,485
+Leiden,17,552,Capercaillie; Martin Simpson; Fairport Convention,"Folk, World, & Country",0.8183632734530938,0.9502886751381191,501
+Leiden,18,533,Ken Laszlo; Linda Jo Rizzo; Radiorama,Electronic,0.883399209486166,0.544413935808276,506
+Leiden,19,483,Los Corraleros De Majagual; Afrosound; Los Destellos,Latin,0.8338983050847457,0.9651599794716559,295
+Leiden,20,462,Piero Piccioni; Alessandro Alessandroni; Keith Mansfield,Jazz,0.43333333333333335,2.228022932158563,360
+Leiden,21,410,Promo; Nosferatu; Angerfist,Electronic,1.0,-0.0,410
+Leiden,22,359,Faun; Mesh; Imminent,Electronic,0.9133333333333333,0.4897414443513197,300
+Leiden,23,355,Michael Mayer; Jürgen Paape; Lawrence,Electronic,0.9940828402366864,0.05822069647844632,338
+Leiden,24,352,The Saints; Melvins; Billy Thorpe And The Aztecs,Rock,0.6319444444444444,1.663629491770753,288
+Leiden,25,343,Arsenik; Rohff; Disiz La Peste,Hip Hop,0.9504643962848297,0.38577969693081315,323
+Leiden,26,329,Taeko Ohnuki; Toshiyuki Miyama & The New Herd; Bread & Butter,Jazz,0.44019138755980863,2.3381502681786497,209
+Leiden,27,315,Allan Taylor; Sara K.; Friend 'N Fellow,Jazz,0.44495412844036697,2.2532282650272717,218
+Leiden,28,289,M-Clan; Joaquín Sabina; El Canto Del Loco,Pop,0.559322033898305,1.5671604378733657,177
+Leiden,29,283,Samy Deluxe; Kool Savas; Curse,Hip Hop,0.9964539007092199,0.03397051558290613,282
+Leiden,30,276,Danny Byrd; ASC; Benga,Electronic,0.9031007751937985,0.4980594387807789,258
+Leiden,31,275,The Sonics; Love; Bailey's Nervous Kats,Rock,0.6917808219178082,1.4370729965389069,146
+Leiden,32,273,Los Locos Del Ritmo; Los Rebeldes Del Rock; Empyrium,Funk / Soul,0.6378378378378379,1.5033835418251136,185
+Leiden,33,251,Karat; Novi Singers; Omega,Rock,0.36363636363636365,2.4191495322790306,187
+Leiden,34,245,Little Jr. Jesse & His Tear Drops; Duralcha; Bobby Rush,Funk / Soul,0.9781659388646288,0.1815514298302768,229
+Leiden,35,213,Oddisee; Madlib; Ras G,Hip Hop,0.8,1.105818548730082,160
+Leiden,36,203,Creation Rebel; The Bush Chemists; Twilight Circus Dub Sound System,Electronic,0.40131578947368424,1.784752398329619,152
+Leiden,37,195,Peter Broderick; Rafael Anton Irisarri; Benoit Pioulard,Rock,0.4180327868852459,1.6731492655026161,122
+Leiden,38,177,Haemorrhage; Oxidised Razor; Cripple Bastards,Rock,1.0,-0.0,177
+Leiden,39,167,Front 242; Arbeid Adelt!; Carlos Peron,Electronic,0.8557692307692307,0.6461777540563244,104
+Leiden,40,166,José González; Terry Riley; Nathan Salsburg,"Folk, World, & Country",0.41025641025641024,2.266227280569778,78
+Leiden,41,145,Marika Papagika; Μάρκος Βαμβακάρης; Ρίτα Αμπατζή,"Folk, World, & Country",0.9861111111111112,0.10559103637519526,144
+Leiden,42,134,The Notations; Thee Sinseers; Dojo Cuts,Funk / Soul,0.8113207547169812,1.0654460044337875,106
+Leiden,43,128,Cloud One; Asha Puthli; Miss Kittin,Funk / Soul,0.6410256410256411,1.612996412743437,78
+Leiden,44,119,Africa Show; Dimba Dya Ngola; Elias Diá Kimuezo,"Folk, World, & Country",1.0,-0.0,90
+Leiden,45,107,Richard Kendrick; Bruce Kulick; Joe Lynn Turner,Rock,1.0,-0.0,92
+Leiden,46,105,Kayah; Tilt; Lady Pank,Pop,0.7872340425531915,1.1639630005561914,47
+Leiden,47,105,Päät; Leevi And The Leavings; Ratsia,Rock,0.7291666666666666,1.3236196756851624,48
+Leiden,48,91,Der Plan; Alan Burnham; Palais Schaumburg,Electronic,0.7236842105263158,0.9757511055582644,76
+Leiden,49,85,Las Cuatro Monedas; Los Huracanes; The Presidents,Rock,0.7272727272727273,1.31705292530797,44
+Leiden,50,77,Chris Tomlin; Twila Paris; Delirious?,"Folk, World, & Country",0.5294117647058824,1.4466479595102752,68
+Leiden,51,75,The Tri-City Singers; Donnie McClurkin; Shirley Caesar,"Folk, World, & Country",0.6666666666666666,1.2274451417919265,69
+Leiden,52,72,Mariza; Amália Rodrigues; Maria Da Fé,"Folk, World, & Country",0.9344262295081968,0.4475450292450128,61
+Leiden,53,67,Althea Forrest; Letta Mbulu; Andre Tanker,Funk / Soul,0.5217391304347826,1.376828852301885,46
+Leiden,54,59,John Wiese; Kazumoto Endo; Kazuma Kubota,Electronic,1.0,-0.0,24
+Leiden,55,56,Monica Zetterlund; Arne Domnérus Orkester; Arne Domnérus,Jazz,0.9772727272727273,0.15649106290570153,44
+Leiden,56,51,Jon Langford; Schneider TM; Rubber O Cement,"Folk, World, & Country",0.5,1.4591479170272448,6
+Leiden,57,50,Stray Kids; Mako; Woodkid,Pop,0.7419354838709677,1.2235006502659682,31
+Leiden,58,49,Slikback; Eq Why; Chrisman,Electronic,1.0,-0.0,12
+Leiden,59,49,Tony Casanova; Bobby Sisco; Herbie Duncan,Rock,0.9574468085106383,0.25387844029816153,47
+Leiden,60,47,Chip Taylor; Francesco Wilking; Gunter Gabriel,Blues,0.3448275862068966,2.264212686545723,29
+Leiden,61,45,Sanford Clark; Lee Hazlewood; Lynn Castle,Pop,0.3076923076923077,2.16520329656826,26
+Leiden,62,44,CLSM; Slipmatt; Karen Danzig,Electronic,1.0,-0.0,44
+Leiden,63,44,Witch; Oliver Mtukudzi; The Born Free,"Folk, World, & Country",1.0,-0.0,5
+Leiden,64,43,Terra Firma; Reason; Hunter,Hip Hop,1.0,-0.0,43
+Leiden,65,42,DAB (Digital Analog Band); Rue Du Soleil; Gelka,Electronic,1.0,-0.0,41
+Leiden,66,38,Warren Storm; Rocket Morgan; Johnny Jano,Blues,0.7777777777777778,0.7642045065086203,27
+Leiden,67,31,Priscilla Ermel; Nelson Angelo; Angel's Breath,Latin,0.5,1.5,4
+Leiden,68,28,Goat; Acid Mothers Temple & The Melting Paraiso UFO; Ché-SHIZU,Rock,0.8888888888888888,0.5032583347756457,9
+Leiden,69,28,Tanya Donelly; Joy Zipper; Sixpence None The Richer,Rock,0.8095238095238095,0.8929427417665807,21
+Leiden,70,26,Terry Philips; The Primitives; The Surfsiders,Latin,0.25,2.0,4
+Leiden,71,26,Nick Oliveri; Duel; Nebula,Rock,1.0,-0.0,26
+Leiden,72,26,Montaigne; Senhit Zadik Zadik; James Newman,Pop,1.0,-0.0,2
+Leiden,73,25,CKay; Fireboy DML; DBN Gogo,Pop,1.0,-0.0,1
+Leiden,74,25,Howlround; Stefan Goldmann; Dale Cornish,Electronic,0.8888888888888888,0.5032583347756457,9
+Leiden,75,24,Tuareg; Bernhard Svensson; Fredo Gardoni & Son Ensemble,"Folk, World, & Country",1.0,-0.0,24
+Leiden,76,24,Dengue Dengue Dengue!; Maracuyá; Di Laif,Electronic,0.5555555555555556,1.3516441151533922,9
+Leiden,77,24,Venom; Tygers Of Pan Tang; Blitzkrieg,Rock,1.0,-0.0,24
+Leiden,78,23,Elvira Pinioliz; Mena Solar; Latin Eyes,Latin,1.0,-0.0,18
+Leiden,79,23,Tall Dwarfs; The Pin Group; The Great Unwashed,Rock,0.8888888888888888,0.6143694458867568,18
+Leiden,80,21,Norma Tanega; Space Opera; The Smubbs,Rock,0.6666666666666666,0.9182958340544896,3
+Leiden,81,21,The Leaves; The Front Page & Her; The Search,Rock,1.0,-0.0,21
+Leiden,82,20,Damaru; Master Blaster; Max Nijman,"Folk, World, & Country",0.3333333333333333,2.2516291673878226,6
+Leiden,83,20,A. G. Cook; GFOTY; Lil Data,Electronic,1.0,-0.0,1
+Leiden,84,19,Franciene Thomas; Eula Cooper; The Young Divines,Funk / Soul,1.0,-0.0,19
+Leiden,85,17,Typhoon; Sticks; Zo Moeilijk,Hip Hop,1.0,-0.0,17
+Leiden,86,17,Glenn And Christy; Eddie Hill; Buddy Bow,Rock,0.8,0.7219280948873623,5
+Leiden,87,16,Marianne Dissard; Françoiz Breut; Souvenir,Pop,0.875,0.5435644431995964,16
+Leiden,88,16,Dubtribe Sound System; MLO; MDA Analog,Electronic,1.0,-0.0,16
+Leiden,89,16,Los Strwck; Rocío Dúrcal; Javier Batiz,Latin,0.5,1.5,4
+Leiden,90,15,Ilo Kay & His Trio; Los Cinco Amigos; Carlos Campos Y Su Orquesta,Latin,0.6,0.9709505944546686,5
+Leiden,91,14,Tracy Pendarvis; Clyde Moody; Brenda Burns,"Folk, World, & Country",1.0,-0.0,14
+Leiden,92,14,David Byrne; Susana Baca; Cecilia Barraza,Electronic,0.5,1.0,2
+Leiden,93,14,Charta 77; Troublemakers; Coca Carola,Rock,1.0,-0.0,13
+Leiden,94,14,Tom Robinson; Charlie Murphy; Blackberri,Pop,1.0,-0.0,1
+Leiden,95,13,Janelle; 1 Plus 1; Brian Tatcher,Electronic,1.0,-0.0,2
+Leiden,96,12,Joshua Moses; Talisman; Restriction,Reggae,1.0,-0.0,12
+Leiden,97,12,Heiko Laux; Alexander Kowalski; Double X,Electronic,1.0,-0.0,12
+Leiden,98,12,Senamo; Hamza; Roméo Elvis,Hip Hop,1.0,-0.0,12
+Leiden,99,11,Richard Hayes; Larry Hall; Bill Shaw,"Folk, World, & Country",1.0,-0.0,2
+Leiden,100,11,Abdala Moraba; Eliasi Hinavako; Derness Razafimalialiatratra,"Folk, World, & Country",1.0,-0.0,11
+Leiden,101,11,Jack Morris; Whitey Pullen; Goldie Fields,"Folk, World, & Country",1.0,-0.0,4
+Leiden,102,10,Robbie Hill's Family Affair; Ron Buford; Patrinell Staten,Funk / Soul,1.0,-0.0,10
+Leiden,103,10,Jeremy Summerly; Oxford Camerata; Michael Posch,Classical,1.0,-0.0,10
+Leiden,104,9,The King Of Luxembourg; Louis Philippe; Bertrand Burgalat,Pop,0.4444444444444444,1.7527152789797045,9
+Leiden,105,9,The Cynics; The Tell-Tale Hearts; Things,Rock,1.0,-0.0,9
+Leiden,106,9,La Maison; 2+2=5; Oh Oh Art,Rock,0.8888888888888888,0.5032583347756457,9
+Leiden,107,9,Mats Gustafsson; Joe McPhee; Peter Brötzmann Chicago Tentet,Jazz,0.8333333333333334,0.6500224216483541,6
+Leiden,108,8,Scarlett Johansson; Nick Kroll; Sing Cast,Pop,1.0,-0.0,1
+Leiden,109,8,Les Olivensteins; Warm Gun; Guilty Razors,Rock,1.0,-0.0,8
+Leiden,110,7,Eddie Barclay Et Son Orchestre; Le Quintette Français; Christian Bellest Et Son Orchestre,Jazz,1.0,-0.0,7
+Leiden,111,7,Fred Nøddelund; Tamma; Kjellerrockjazzbandet,Jazz,1.0,-0.0,2
+Leiden,112,5,Samuel E. Wright; Brad Kane; Lea Salonga,Pop,0.8,0.7219280948873623,5
+Leiden,113,4,Worakls; N'to; Joachim Pastor,Electronic,1.0,-0.0,4
+Leiden,114,4,Eclipse; Torus; Bonsai Kitten,Rock,1.0,-0.0,3
+Leiden,115,4,Johnny Acey; Bob Roubian; Cliffie Stone & Orchestra,Rock,0.5,1.0,4
+Leiden,116,4,Flutlicht; Reverb; DJ Natron,Electronic,1.0,-0.0,4
+Leiden,117,4,Sasaki Hideto - Sekine Toshiyuki Quartet + 1; Makoto Terashita; Miyasaka + 5,Jazz,1.0,-0.0,4
+Leiden,118,3,Jumbo; Mauro Pelosi; Sensations' Fix,,,,0
+Leiden,119,3,Jim Capaldi; Steve Gibbons; Dave Morgan,Rock,1.0,-0.0,3
+Leiden,120,3,The Essex Green; Sunshine Fix; The Apples In Stereo,Rock,1.0,-0.0,3
+Leiden,121,3,Jiggy Djé; Kiddo Cee; Nina,Hip Hop,1.0,-0.0,3
+Infomap,0,2512,David Guetta; Bob Sinclar; DJ Tiësto,Pop,0.464804469273743,1.538158696218448,1790
+Infomap,1,1406,Alton Ellis; Ken Boothe; Gregory Isaacs,Reggae,0.9883126369612856,0.11927368982849494,1369
+Infomap,2,884,Armin van Buuren; Cascada; ATB,Electronic,0.995418098510882,0.04219575111888589,873
+Infomap,3,839,Elvis Presley; Chuck Berry; Peggy Lee,Pop,0.7627345844504021,1.280803944581201,746
+Infomap,4,819,Moby; Britney Spears; Groove Armada,Electronic,0.5791505791505791,1.3451857966316512,777
+Infomap,5,800,Aretha Franklin; New Order; Kool & The Gang,Pop,0.6490984743411928,1.5979976855254086,721
+Infomap,6,720,Ella Fitzgerald; Nina Simone; Louis Armstrong,Jazz,0.9304084720121029,0.5656237127134034,661
+Infomap,7,654,Bob Dylan; Elton John; Fleetwood Mac,Rock,0.5966386554621849,1.3910608619343787,595
+Infomap,8,634,Johnny Cash; Willie Nelson; Dolly Parton,"Folk, World, & Country",0.8870703764320785,0.6535300594559519,611
+Infomap,9,619,Snoop Dogg; Run-DMC; Roots Manuva,Hip Hop,0.9551495016611296,0.3530979671908933,602
+Infomap,10,540,Antonio Carlos Jobim; Jorge Ben; Marcos Valle,Latin,0.7554112554112554,1.1873430312742546,462
+Infomap,11,498,Bo Diddley; Fats Domino; Wynonie Harris,Blues,0.6092233009708737,1.7120947865321443,412
+Infomap,12,453,Saib.; g mills; FloFilz,Hip Hop,0.9901719901719902,0.07965078402848078,407
+Infomap,13,451,John Lee Hooker; Howlin' Wolf; Muddy Waters,Blues,0.9110576923076923,0.6047217061651593,416
+Infomap,14,450,Ken Laszlo; Linda Jo Rizzo; Radiorama,Electronic,0.9881516587677726,0.09281143846817669,422
+Infomap,15,373,Rob De Nijs; Boudewijn de Groot; André Hazes,Pop,0.9861111111111112,0.11561781547085308,360
+Infomap,16,372,Trüby Trio; Mo' Horizons; Boozoo Bajou,Electronic,0.8620689655172413,0.8825938136662569,319
+Infomap,17,349,Ennio Morricone; Johann Sebastian Bach; Wolfgang Amadeus Mozart,Classical,0.9823529411764705,0.16775201353083877,340
+Infomap,18,316,Promo; Nosferatu; Angerfist,Electronic,1.0,-0.0,316
+Infomap,19,311,Arsenik; Rohff; Disiz La Peste,Hip Hop,1.0,-0.0,305
+Infomap,20,292,The Fall; The Damned; Public Image Limited,Rock,0.9710144927536232,0.23453286965132145,276
+Infomap,21,289,Otis Redding; The Coasters; Esther Phillips,Funk / Soul,0.9416058394160584,0.4232268570510393,274
+Infomap,22,282,"James Brown; Earth, Wind & Fire; Luther Vandross",Funk / Soul,0.7666666666666667,1.042871244480595,270
+Infomap,23,268,Robyn; September; Carola,Pop,0.891566265060241,0.7084623694833123,249
+Infomap,24,264,Oasis; Primal Scream; Paul Weller,Rock,0.6485355648535565,1.269238554711504,239
+Infomap,25,251,In Flames; Anthrax; Destruction,Rock,1.0,-0.0,249
+Infomap,26,241,France Gall; Domenico Modugno; Vicky Leandros,Pop,0.9913793103448276,0.08012447910513112,232
+Infomap,27,224,Nickelback; Machine Head; Blink-182,Rock,0.9497716894977168,0.3372944712353702,219
+Infomap,28,222,Placido Domingo; Kiri Te Kanawa; Luciano Pavarotti,Classical,0.9120370370370371,0.5227228384272004,216
+Infomap,29,217,Etta James; Marvin Gaye; The Isley Brothers,Funk / Soul,0.8711340206185567,0.8283441736240521,194
+Infomap,30,200,Beenie Man; Elephant Man; Sizzla,Reggae,1.0,-0.0,198
+Infomap,31,199,Fairport Convention; Pentangle; Michael Chapman,"Folk, World, & Country",0.75,0.914922888782063,180
+Infomap,32,195,The Spencer Davis Group; The Pretty Things; Blonde On Blonde,Rock,0.9774011299435028,0.17839264962450388,177
+Infomap,33,188,The Carter Family; Frank Hutchison; Ernest Stoneman,"Folk, World, & Country",0.86875,0.5608563762191029,160
+Infomap,34,179,Serge Gainsbourg; Françoise Hardy; Brigitte Bardot,Pop,0.9261363636363636,0.4914088109518061,176
+Infomap,35,176,Tito Puente; Ray Barretto; Mongo Santamaria,Latin,0.8680555555555556,0.6944274907158171,144
+Infomap,36,176,Celia Cruz; Beny Moré; Compay Segundo,Latin,0.9940476190476191,0.05256375109324406,168
+Infomap,37,164,Berliner Philharmoniker; London Symphony Orchestra; Philharmonia Orchestra,Classical,0.9938271604938271,0.054185698091702955,162
+Infomap,38,159,The Kolors; Loredana Bertè; Noemi,Pop,0.9333333333333333,0.35335933502142136,90
+Infomap,39,155,Big D And The Kids Table; Every Time I Die; Four Year Strong,Rock,0.9727891156462585,0.1802056702832373,147
+Infomap,40,155,Screamin' Jay Hawkins; Kip Tyler; Sheb Wooley,Rock,0.8970588235294118,0.6760192593441716,136
+Infomap,41,153,Haemorrhage; Oxidised Razor; Cripple Bastards,Rock,1.0,-0.0,153
+Infomap,42,145,Michael Mayer; Jürgen Paape; Kölsch,Electronic,0.993006993006993,0.06012244887863518,143
+Infomap,43,141,Megaloh; Jonesmann; Frauenarzt,Hip Hop,1.0,-0.0,140
+Infomap,44,138,Piero Piccioni; Alessandro Alessandroni; Armando Trovaioli,Jazz,0.7549019607843137,1.1083154700196316,102
+Infomap,45,137,Carl Perkins; Charlie Feathers; Jerry Lee Lewis,Rock,0.648,1.2455369898689113,125
+Infomap,46,129,John Farnham; Bee Gees; Billy Thorpe And The Aztecs,Rock,0.5263157894736842,1.143306198426459,95
+Infomap,47,128,Woody Guthrie; Pete Seeger; Joan Baez,"Folk, World, & Country",0.9210526315789473,0.49512199346939245,114
+Infomap,48,128,Shocking Blue; Armand; Sandy Coast,Pop,0.4788732394366197,1.2772474968987229,71
+Infomap,49,126,Bobby Womack; Aaron Neville; The Meters,Funk / Soul,0.923728813559322,0.5459304103729856,118
+Infomap,50,124,Karat; Omega; Klaus Renft Combo,Rock,0.6511627906976745,1.5296936396666527,86
+Infomap,51,124,Brian Eno; Message; Cluster,Rock,0.7878787878787878,1.0170372311144924,99
+Infomap,52,122,Tinariwen; Ali Farka Touré; Youssou N'Dour,"Folk, World, & Country",0.9316239316239316,0.49013413067017,117
+Infomap,53,121,Anti-Flag; NOFX; Mad Caddies,Rock,0.9572649572649573,0.2855463326564672,117
+Infomap,54,118,Tame Impala; Flume; The Wombats,Rock,0.7215189873417721,1.2530964972863297,79
+Infomap,55,114,The Passage; Section 25; Thomas Leer,Rock,0.691358024691358,1.2244150844786392,81
+Infomap,56,113,John Cage; Edgard Varèse; Karlheinz Stockhausen,Electronic,0.43010752688172044,1.9105400453759107,93
+Infomap,57,111,Nick Cave & The Bad Seeds; Low; Drive-By Truckers,Rock,0.851063829787234,0.8337989836883929,94
+Infomap,58,109,Bugge Wesseltoft; E.S.T.; Paolo Fresu,Jazz,0.9320388349514563,0.47138984689942226,103
+Infomap,59,109,Samy Deluxe; Kool Savas; Curse,Hip Hop,0.981651376146789,0.15041398032809403,109
+Infomap,60,108,Capercaillie; Altan; Maighréad Ní Dhomhnaill,"Folk, World, & Country",0.9814814814814815,0.13303964861069895,108
+Infomap,61,108,M-Clan; Joaquín Sabina; El Canto Del Loco,Pop,0.8064516129032258,0.9399660735109532,93
+Infomap,62,102,Allan Taylor; Sara K.; Friend 'N Fellow,"Folk, World, & Country",0.4142857142857143,2.2029536708147006,70
+Infomap,63,102,Crookers; Chromeo; Osunlade,Electronic,0.98989898989899,0.08146202691506,99
+Infomap,64,97,Saint Etienne; Lush; The Cranberries,Rock,0.9066666666666666,0.539453881066727,75
+Infomap,65,96,Hooverphonic; Editors; Alt-J,Pop,0.46808510638297873,1.657436816869506,47
+Infomap,66,95,Quantic; Bonobo; Belleruche,Electronic,0.7857142857142857,1.1319150703704988,56
+Infomap,67,91,Martin Simpson; Bellowhead; Spiers & Boden,"Folk, World, & Country",1.0,-0.0,91
+Infomap,68,90,Richard Kendrick; Bruce Kulick; Joe Lynn Turner,Rock,1.0,-0.0,75
+Infomap,69,89,Marika Papagika; Μάρκος Βαμβακάρης; Ρίτα Αμπατζή,"Folk, World, & Country",1.0,-0.0,89
+Infomap,70,88,Kurupt; Mack 10; The Lady Of Rage,Hip Hop,0.9487179487179487,0.3687413335219627,78
+Infomap,71,87,Keith Mansfield; Alan Parker; John Cameron,Jazz,0.46875,1.8263586607626594,64
+Infomap,72,87,Patti Austin; Richard Elliot; Candy Dulfer,Jazz,0.8414634146341463,0.895423230541738,82
+Infomap,73,86,Karen Souza; Groove Da Praia; Amazonics,Jazz,0.5614035087719298,1.6178927617343732,57
+Infomap,74,85,Johnny Winter; James Cotton; Koko Taylor,Blues,0.9012345679012346,0.677972468311727,81
+Infomap,75,84,Africa Show; Dimba Dya Ngola; Elias Diá Kimuezo,"Folk, World, & Country",1.0,-0.0,82
+Infomap,76,81,Los Destellos; Juaneco Y Su Combo; Los Orientales De Paramonga,Latin,1.0,-0.0,66
+Infomap,77,80,Clifton Chenier; Charles Sheffield; Lightning Slim,Blues,0.9014084507042254,0.5616501124319572,71
+Infomap,78,79,King Africa; David Bisbal; Michael Chacon,Latin,0.6666666666666666,1.3253117624477289,51
+Infomap,79,79,Taeko Ohnuki; Bread & Butter; Minako Yoshida,Funk / Soul,0.5714285714285714,1.2638091738835462,14
+Infomap,80,78,Los Corraleros De Majagual; Afrosound; Fruko Y Sus Tesos,Latin,0.9859154929577465,0.10679203237584187,71
+Infomap,81,78,Joe Bonamassa; Black Stone Cherry; Von Hertzen Brothers,Rock,0.9452054794520548,0.3508783257312894,73
+Infomap,82,78,Alison Krauss; Alison Krauss & Union Station; Rhonda Vincent,"Folk, World, & Country",0.974025974025974,0.19975534865345895,77
+Infomap,83,68,Clannad; Kinobe; The Academy Of St. Martin-in-the-Fields,Classical,0.41379310344827586,1.7406173587716665,58
+Infomap,84,68,Danny Byrd; Etherwood; S.P.Y.,Electronic,1.0,-0.0,68
+Infomap,85,68,Titus Turner; Freddie King; Johnny Guitar Watson,Blues,0.7346938775510204,1.0976367624662924,49
+Infomap,86,67,Mylo; DJ Gregory; Vitalic,Electronic,0.703125,1.0215584744360762,64
+Infomap,87,67,Major Lance; The Vibrations; Shirley Ellis,Funk / Soul,0.9830508474576272,0.12394986771100759,59
+Infomap,88,67,Thee Sinseers; Dojo Cuts; Ikebe Shakedown,Funk / Soul,0.8823529411764706,0.7482412373668805,51
+Infomap,89,66,Total Science; Loxy; Usual Suspects,Electronic,1.0,-0.0,66
+Infomap,90,65,Víctor Manuel; Radio Futura; Ana Belén,Pop,0.7586206896551724,0.7973265101474423,29
+Infomap,91,65,The Sonics; Love; The Seeds,Rock,0.9803921568627451,0.13923299905509887,51
+Infomap,92,64,Bailey's Nervous Kats; Nicky Roberts; The Wailers,Pop,0.3,2.133206219346495,20
+Infomap,93,63,Terry Riley; Lol Coxhill; Morgan Fisher,Rock,0.25806451612903225,2.3776058916472875,31
+Infomap,94,62,Steve Riley & The Mamou Playboys; Joseph Falcon; Lawrence Walker,"Folk, World, & Country",1.0,-0.0,62
+Infomap,95,62,Front 242; Arbeid Adelt!; A Split - Second,Electronic,0.6585365853658537,1.0529744706120385,41
+Infomap,96,61,Benga; Mala; Icicle,Electronic,1.0,-0.0,59
+Infomap,97,61,Jessy; Ultrabeat; Infernal,Electronic,0.9827586206896551,0.12565805017256743,58
+Infomap,98,60,Orchestre Beguen Band; Jean Bosco Mwenda; William Munyanda,"Folk, World, & Country",1.0,-0.0,60
+Infomap,99,59,The Black Keys; R.L. Burnside; Cat Power,Blues,0.54,1.2314436210393722,50
+Infomap,100,59,Mariza; Amália Rodrigues; Maria Da Fé,"Folk, World, & Country",1.0,-0.0,57
+Infomap,101,59,Hocico; Blutengel; Solitary Experiments,Electronic,1.0,-0.0,58
+Infomap,102,59,Eric Clapton; John Mayall & The Bluesbreakers; Chicken Shack,Rock,0.5208333333333334,1.244648529414446,48
+Infomap,103,58,RP Boo; Traxman; Kode9,Electronic,1.0,-0.0,54
+Infomap,104,58,Lucinda Williams; Dinosaur Jr.; Rancid,Rock,0.9298245614035088,0.4367534511498372,57
+Infomap,105,58,Mary Roos; Marianne Rosenberg; Gitte Hænning,Pop,0.9827586206896551,0.12565805017256743,58
+Infomap,106,58,Afterlife; Bent; Lamb,Electronic,0.9423076923076923,0.37119390349406906,52
+Infomap,107,58,Orchestre T.P.O.K. Jazz; Franco; Tabu Ley Rochereau,"Folk, World, & Country",0.9285714285714286,0.37123232664087563,42
+Infomap,108,58,Re-Charge; Qualkommando; Damage Analyse,Electronic,1.0,-0.0,58
+Infomap,109,57,Imminent; Synapscape; Ah Cama-Sotz,Electronic,1.0,-0.0,57
+Infomap,110,56,Desireless; Stephanie; Rose Laurens,Pop,0.9642857142857143,0.222284830685688,56
+Infomap,111,56,Dennis Ferrer; Boys Noize; Andreya Triana,Electronic,0.9818181818181818,0.13110652958234503,55
+Infomap,112,56,The Saints; The Scientists; The Birthday Party,Rock,1.0,-0.0,55
+Infomap,113,56,Rhythm Machine; Carleen & The Groovers; Kashmere Stage Band,Funk / Soul,0.9821428571428571,0.1292337748458849,56
+Infomap,114,56,Johnny Hammond; Gary Bartz; Pucho & His Latin Soul Brothers,Jazz,0.6829268292682927,1.0975596723589818,41
+Infomap,115,55,Lord Kitchener; Bobby Benson And His Combo; West African Rhythm Brothers,"Folk, World, & Country",0.7659574468085106,0.9828401803140903,47
+Infomap,116,55,Kaskade; Late Night Alumni; StoneBridge,Electronic,0.8888888888888888,0.6653858811120062,54
+Infomap,117,54,The Beginning Of The End; k.d. lang; Charles Wright & The Watts 103rd St Rhythm Band,Funk / Soul,0.74,1.326472389634027,50
+Infomap,118,54,Acylum; Neikka RPM; Kant Kino,Electronic,1.0,-0.0,54
+Infomap,119,54,Al Green; The Ventures; Johnny And The Hurricanes,Rock,0.4318181818181818,1.9938620671317184,44
+Infomap,120,54,Capella Istropolitana; Slovak Radio Symphony Orchestra; Jenö Jandó,Classical,1.0,-0.0,54
+Infomap,121,53,Gene Chandler; Jerry Butler; The Falcons,Funk / Soul,0.9607843137254902,0.27790019762551116,51
+Infomap,122,53,Aesop Rock; Mr. Lif; El-P,Hip Hop,1.0,-0.0,53
+Infomap,123,53,Madlib; Kutmah; MNDSGN,Hip Hop,0.975,0.16866093149667025,40
+Infomap,124,52,Ceferino Nieto; Maximo Rodriguez Y Sus Estrellas Panameñas; Papi Brandao Y Sus Ejecutivos,Latin,0.7,0.8812908992306927,10
+Infomap,125,51,Fontaines D.C.; Unloved; Confidence Man,Electronic,0.5405405405405406,0.9952525494396791,37
+Infomap,126,51,Doc Watson; Fred Price; Roscoe Holcomb,"Folk, World, & Country",0.96,0.24229218908241482,50
+Infomap,127,51,Edmundo Ros; Ted Heath; Lynn Cornell,Pop,0.37037037037037035,1.9238296540987558,27
+Infomap,128,50,Jon Langford; Schneider TM; Rubber O Cement,Electronic,0.4,1.5219280948873621,5
+Infomap,129,50,Anna Karina; Jacqueline Taieb; Charlotte Leslie,Pop,0.9523809523809523,0.3238144752669867,42
+Infomap,130,49,Sharon Tandy; Dana Gillespie; The Breakaways,Rock,0.7333333333333333,1.054424498825173,45
+Infomap,131,49,Slikback; Eq Why; Chrisman,Electronic,1.0,-0.0,12
+Infomap,132,49,Barclay James Harvest; Gong; Van Der Graaf Generator,Rock,0.9791666666666666,0.1460942501201363,48
+Infomap,133,48,Tony Allen; Don Cherry; Phil Ranelin,Jazz,0.5,1.9095134728820529,42
+Infomap,134,48,John Grant; Father John Misty; Jonathan Wilson,Rock,0.8292682926829268,0.9739270264552788,41
+Infomap,135,47,Roberto Goyeneche; Juan D'Arienzo Y Su Orquesta Típica; Alfredo de Angelis,Latin,1.0,-0.0,38
+Infomap,136,47,Boston Symphony Orchestra; Boston Pops Orchestra; Pierre Monteux,Classical,0.9545454545454546,0.31221953325757146,44
+Infomap,137,47,Melody Gardot; John Scofield; Lizz Wright,Jazz,1.0,-0.0,44
+Infomap,138,46,Mahmoud Ahmed; Alemayehu Eshete; Mulatu Astatke,"Folk, World, & Country",0.75,1.186278124459133,32
+Infomap,139,46,Fela Kuti; Ebo Taylor; The Uhuru Dance Band,Funk / Soul,0.5,1.0,20
+Infomap,140,46,David Chesky; Livingston Taylor; Larry Coryell,Jazz,0.7941176470588235,1.1938757071793495,34
+Infomap,141,46,The Wedding Present; The Chills; The Soup Dragons,Pop,0.5,1.0,36
+Infomap,142,46,Big Maybelle; O.V. Wright; Erma Franklin,Funk / Soul,0.9772727272727273,0.15649106290570153,44
+Infomap,143,46,Claire Martin; Barb Jungr; Magnificat,Classical,0.8205128205128205,0.9264278598878894,39
+Infomap,144,46,Brain Damage; Bigg Jus; Ez3kiel,Reggae,0.43333333333333335,1.433176173219572,30
+Infomap,145,45,Traffic Sound; El Opio; Los Comandos,Rock,0.5909090909090909,1.5289659680720937,22
+Infomap,146,45,Dur-Dur Band; Freh Khodja; Ahmed Malek,"Folk, World, & Country",0.5625,1.2475562489182659,16
+Infomap,147,45,Skyy; Instant Funk; Aurra,Funk / Soul,0.9024390243902439,0.5403651258269956,41
+Infomap,148,45,Chris Tomlin; Brandon Heath; Kutless,Pop,0.5263157894736842,1.3599924922184878,38
+Infomap,149,45,Orchestra Baobab; Star Number One; Etoile De Dakar,"Folk, World, & Country",1.0,-0.0,28
+Infomap,150,45,José González; Nathan Salsburg; Richard Crandell,"Folk, World, & Country",0.8148148148148148,0.9451696091196163,27
+Infomap,151,44,The Sunshine Boys Quartet; Jimmy C. Newman; Cowboy Copas,"Folk, World, & Country",0.9069767441860465,0.5219490794046293,43
+Infomap,152,44,Las Cuatro Monedas; Los Huracanes; The Presidents,Rock,0.42857142857142855,1.9852281360342516,14
+Infomap,153,44,Amadou & Mariam; Etienne De Crécy; Cesaria Evora,Electronic,0.5,2.334419444925215,36
+Infomap,154,44,Nightmares On Wax; Jamie Lidell; Grizzly Bear,Electronic,0.7380952380952381,1.1166010984455903,42
+Infomap,155,43,Terra Firma; Reason; Hunter,Hip Hop,1.0,-0.0,43
+Infomap,156,43,Smegma; Joe Potts; Juan Gomez,Electronic,1.0,-0.0,8
+Infomap,157,43,The Tri-City Singers; Donnie McClurkin; Shirley Caesar,"Folk, World, & Country",0.9534883720930233,0.31790121541508787,43
+Infomap,158,43,Peter King; Tunji Oyelana & The Benders; The Funkees,"Folk, World, & Country",0.6571428571428571,1.1503914187111115,35
+Infomap,159,43,Mesh; Dismantled; Edge Of Dawn,Electronic,1.0,-0.0,41
+Infomap,160,42,Shantel; Amsterdam Klezmer Band; Fanfare Ciocărlia,"Folk, World, & Country",1.0,-0.0,41
+Infomap,161,42,Suff Daddy; Twit One; Dexter,Hip Hop,1.0,-0.0,42
+Infomap,162,42,Link Wray; Santo & Johnny; Sandy Nelson,Rock,0.5882352941176471,1.6039757266107144,34
+Infomap,163,42,DAB (Digital Analog Band); Rue Du Soleil; Gelka,Electronic,1.0,-0.0,41
+Infomap,164,42,Stray; Shakane; Simon Fisher Turner,Rock,0.8888888888888888,0.5032583347756457,36
+Infomap,165,42,Don Omar; Zion y Lennox; Julio Voltio,Latin,0.975,0.16866093149667025,40
+Infomap,166,41,Nitzer Ebb; Snowy Red; Chrismar Chayell,Electronic,1.0,-0.0,41
+Infomap,167,41,Wade Ward; Vera Hall; Georgia Sea Island Singers,"Folk, World, & Country",0.6842105263157895,0.8997437586982626,19
+Infomap,168,41,Z.Z. Hill; The Olympics; Mary Love,Funk / Soul,1.0,-0.0,40
+Infomap,169,41,2raumwohnung; Tito Paris; Concha Buika,"Folk, World, & Country",0.4864864864864865,1.7845334114287148,37
+Infomap,170,41,Etubom Rex Williams & His Nigerian Artistes; Bola Johnson & His Easy Life Top Beats; The Don Isaac Ezekiel Combination,"Folk, World, & Country",0.9,0.4689955935892812,20
+Infomap,171,41,Fehlfarben; Palais Schaumburg; Extrabreit,Rock,0.6,1.2597218324096136,25
+Infomap,172,41,Pauline Oliveros; Gordon Mumma; Otomo Yoshihide,Electronic,0.8787878787878788,0.6540471842463447,33
+Infomap,173,41,The Slackers; The Prizefighters; Boomtown United,Reggae,1.0,-0.0,41
+Infomap,174,41,Jean-Jacques Perrey; Pierre Bachelet; Vladimir Cosma,Electronic,0.3783783783783784,2.2329157890852502,37
+Infomap,175,40,Montanas; Dog Soul; The Bobcats,Rock,0.5454545454545454,1.739586542814162,33
+Infomap,176,39,Melvins; Mudhoney; Babes In Toyland,Rock,1.0,-0.0,39
+Infomap,177,39,Brian Dunning; George Winston; Jim Brickman,"Folk, World, & Country",0.6060606060606061,1.5413692297682289,33
+Infomap,178,39,Monica Zetterlund; Arne Domnérus Orkester; Georg Riedel,Jazz,1.0,-0.0,39
+Infomap,179,39,Mina; Roberto Murolo; Little Tony,Pop,0.8055555555555556,1.068915658085005,36
+Infomap,180,39,Cozy Cole; Yvonne Baker; The Sensations,Rock,0.5,2.1156351273037877,22
+Infomap,181,39,Aidan Baker; Julia Kent; Rachel Grimes,Electronic,0.6,1.3709505944546687,5
+Infomap,182,38,Calexico; Damien Jurado; Kronos Quartet,Rock,0.6785714285714286,1.4962612522208854,28
+Infomap,183,38,Gönül Yazar; Kamuran Akkor; Nazan Şoray,"Folk, World, & Country",0.5833333333333334,1.384431504340598,36
+Infomap,184,38,Cab Calloway And His Orchestra; Johnny Moore's Three Blazers; Little Willie Littlefield,Blues,0.6923076923076923,0.8904916402194913,26
+Infomap,185,38,Peter Gabriel; Nusrat Fateh Ali Khan; Papa Wemba,"Folk, World, & Country",0.8918918918918919,0.6563450970119508,37
+Infomap,186,38,Warren Storm; Rocket Morgan; Johnny Jano,Blues,0.7777777777777778,0.7642045065086203,27
+Infomap,187,37,Les Fleur De Lys; P.P. Arnold; The Poets,Pop,0.4827586206896552,1.5698183498235472,29
+Infomap,188,37,Nikolaus Harnoncourt; Mahalia Jackson; Yo-Yo Ma,Classical,0.4666666666666667,1.7950000384812943,30
+Infomap,189,37,The Flaming Lips; Josh Rouse; Big Star,Rock,0.7666666666666667,1.0518384134835814,30
+Infomap,190,37,Shu-Bi-Dua; Gnags; Søs Fenger,Pop,1.0,-0.0,33
+Infomap,191,37,Little Jr. Jesse & His Tear Drops; Sunny & The Sunliners; The Royal Jesters,Funk / Soul,0.96875,0.20062232431271465,32
+Infomap,192,37,Manu Dibango; Moussa Doumbia; Amadou Balaké,"Folk, World, & Country",0.6428571428571429,1.107784384952517,28
+Infomap,193,36,Jan Delay; Beatsteaks; Die Höchste Eisenbahn,Pop,0.5,1.4083445441575106,24
+Infomap,194,36,Nuru Kane; Etran Finatawa; Shiyani Ngcobo,"Folk, World, & Country",0.9655172413793104,0.21639693245126462,29
+Infomap,195,36,Sophia Loren; April Stevens; Marilyn Monroe,Pop,0.5769230769230769,1.5367918955052844,26
+Infomap,196,36,Samantha; David Lyme; Estopa,Electronic,0.4,1.5219280948873621,5
+Infomap,197,36,The Lumineers; Shakey Graves; Phosphorescent,"Folk, World, & Country",0.4642857142857143,1.6171764476037533,28
+Infomap,198,36,Little Beaver; Sam Baker; Carrie Riley & The Fascinations,Funk / Soul,1.0,-0.0,36
+Infomap,199,36,Ras G; Daedelus; Dam-Funk,Hip Hop,0.6086956521739131,1.3516292011348527,23
+Infomap,200,36,Peret; Salomé; Raphael,Pop,0.9,0.5608251769947302,30
+Infomap,201,36,Prince Nico Mbarga And Rocafil Jazz; Victor Uwaifo And The Titibitis; Victor Olaiya,"Folk, World, & Country",1.0,-0.0,21
+Infomap,202,36,Ninjaman; Cutty Ranks; Papa San,Reggae,0.8484848484848485,0.6136190195993708,33
+Infomap,203,35,Jo Ann Campbell; Varetta Dillard; Annisteen Allen,Rock,0.47368421052631576,1.8248169862168622,19
+Infomap,204,35,HIM; The Rasmus; Juice Leskinen,Rock,0.6818181818181818,1.2158749624422405,22
+Infomap,205,35,Sanford Clark; Lee Hazlewood; Ann Margret,Pop,0.4375,1.6774212838293647,16
+Infomap,206,35,Flying Lotus; J Dilla; Kandace Springs,Jazz,0.23076923076923078,2.6321921215711943,26
+Infomap,207,35,Hot Streak; World Premiere; Alyson Williams,Electronic,0.6428571428571429,1.107784384952517,28
+Infomap,208,35,Les Baxter; Martin Denny; Billy May And His Orchestra,Jazz,0.47619047619047616,2.0311836644228602,21
+Infomap,209,35,The Notations; Renaldo Domino; The Radiants,Funk / Soul,1.0,-0.0,35
+Infomap,210,35,Charlie Haden; Jan Garbarek; Gary Peacock,Jazz,0.9354838709677419,0.345117314944953,31
+Infomap,211,35,Jordi Savall; Sir Simon Rattle; Le Concert Des nations,Classical,1.0,-0.0,35
+Infomap,212,34,Brdr. Olsen; Debbie Cameron; Tommy Seebach,Pop,0.8181818181818182,0.6840384356390417,33
+Infomap,213,34,Ornament & Verbrechen; The Local Moon; Heinz & Franz,Electronic,0.5,1.0,22
+Infomap,214,34,Toshiyuki Miyama & The New Herd; Ayako Hosokawa; Masahiko Togashi,Jazz,0.9411764705882353,0.3815804883091629,34
+Infomap,215,34,Jenny Hval; Supersilent; Alog,Rock,0.5294117647058824,1.3792804872910605,17
+Infomap,216,34,MC5; New York Dolls; Electric Eels,Rock,0.9696969696969697,0.19590927087360493,33
+Infomap,217,34,Päät; Ratsia; Hector,Rock,0.9545454545454546,0.26676498780302604,22
+Infomap,218,34,Gustav Leonhardt; Huelgas-Ensemble; Paul Van Nevel,Classical,1.0,-0.0,34
+Infomap,219,34,Juan Pablo Torres; Algo Nuevo; The Jones,Latin,0.6428571428571429,1.2870540281187268,14
+Infomap,220,34,Peter Broderick; Nils Frahm; Ólafur Arnalds,Electronic,0.5789473684210527,0.9819407868640977,19
+Infomap,221,34,Twila Paris; Delirious?; Don Moen,"Folk, World, & Country",1.0,-0.0,32
+Infomap,222,34,Creation Rebel; Dub Syndicate; African Head Charge,Electronic,0.5,1.3499214199431195,30
+Infomap,223,33,Oddisee; J-Live; Finale,Hip Hop,1.0,-0.0,33
+Infomap,224,33,The Dave Pike Set; Tihomir Pop Asanović; Plesni Orkestar RTV Zagreb,Funk / Soul,0.5357142857142857,1.2838868242312453,28
+Infomap,225,33,Empyrium; Tenhi; Les Discrets,Rock,0.9473684210526315,0.2974722489192896,19
+Infomap,226,33,L'Epicier; Bertrand Belin; La Femme,Pop,0.4666666666666667,1.5058231002082845,15
+Infomap,227,33,Miriam Makeba; Safri Duo; Loona,Pop,0.7931034482758621,1.0374012540422355,29
+Infomap,228,33,Carlos Gardel; Jussi Björling; Serge Reggiani,Rock,0.3333333333333333,1.9182958340544893,12
+Infomap,229,33,Dr. John; Kermit Ruffins; Rebirth Brass Band,Jazz,0.8666666666666667,0.6746799231474564,30
+Infomap,230,33,Svenne & Lotta; Pussycat; Stars On 45,Pop,0.96,0.24229218908241482,25
+Infomap,231,33,Helene Smith; Geno Viscione; The Inmates,Funk / Soul,0.6666666666666666,1.158938532350277,15
+Infomap,232,33,Rammellzee; Sweet Tee; Tuxedomoon,Hip Hop,0.8333333333333334,0.7703437707962479,30
+Infomap,233,32,Christina Novelli; Radion 6; Coming Soon,Electronic,1.0,-0.0,32
+Infomap,234,32,The Lion; The Caresser; Wilmoth Houdini,"Folk, World, & Country",0.9642857142857143,0.222284830685688,28
+Infomap,235,32,Dropkick Murphys; Underoath; Plain White T's,Rock,0.9375,0.3372900666170139,32
+Infomap,236,32,Gazzara; LTJ X-Perience; Bossa Nostra,Jazz,0.72,0.8554508105601306,25
+Infomap,237,32,Rafael Anton Irisarri; Library Tapes; Christina Vantzou,Electronic,0.9166666666666666,0.41381685030363374,24
+Infomap,238,32,The Dubliners; Barnbrack; Ronnie Drew,"Folk, World, & Country",1.0,-0.0,32
+Infomap,239,32,Los Locos Del Ritmo; Los Rebeldes Del Rock; Luis Vivi Hernandez,Rock,0.8,1.0263137138648348,25
+Infomap,240,32,The Bush Chemists; Bill Laswell; Bad Brains,Reggae,0.56,1.290564432903234,25
+Infomap,241,32,The Conspiracy; Thomas East; Hot Chocolate,Funk / Soul,0.90625,0.4488644887230294,32
+Infomap,242,31,Alan Burnham; The Warlord; Die Doraus Und Die Marinas,Electronic,0.7741935483870968,0.9042326000115628,31
+Infomap,243,31,CLSM; Slipmatt; Karen Danzig,Electronic,1.0,-0.0,31
+Infomap,244,31,Dolores Vargas; Chango; El Noi,Latin,1.0,-0.0,20
+Infomap,245,31,Whitefield Brothers; The Malcouns; Karl Hector,Funk / Soul,0.55,1.7060075793123284,20
+Infomap,246,31,Cold Crush Brothers; Grandmaster Caz; Busy Bee,Hip Hop,0.967741935483871,0.205592508185083,31
+Infomap,247,31,Rev. Edward W. Clayborn; Rev. J. M. Gates; Mother McCollum,Blues,0.9375,0.3372900666170139,16
+Infomap,248,31,J.V.C. F.O.R.C.E.; Kay Gee The All; Sparky D,Hip Hop,1.0,-0.0,31
+Infomap,249,31,Funker Vogt; Eisenfunk; Leæther Strip,Rock,0.5909090909090909,0.9760206482366149,22
+Infomap,250,31,Kokolo Afrobeat Orchestra; The New Mastersounds; Shaolin Temple Defenders,Funk / Soul,0.84,0.8743095546405661,25
+Infomap,251,31,Pusha T; Mako; Woodkid,Rock,0.4166666666666667,2.054585169337799,12
+Infomap,252,30,Cleoma Falcon; Niño Ricardo; Aracy Côrtes,"Folk, World, & Country",0.9310344827586207,0.362051251733998,29
+Infomap,253,30,Akrobatik; O.C.; Reks,Hip Hop,1.0,-0.0,30
+Infomap,254,30,Sleepy La Beef; Sonny Fisher; Link Davis,Rock,0.8275862068965517,0.6631968402398287,29
+Infomap,255,30,Wojciech Waglewski; Katarzyna Nosowska; Lao Che,Pop,0.6,1.3709505944546687,5
+Infomap,256,30,Ballyhoo!; Pepper; Long Beach Dub Allstars,Rock,0.5,1.0,8
+Infomap,257,30,Marie Knight; Eunice Davis; Kiki Williams,Latin,0.7037037037037037,1.3952348075179823,27
+Infomap,258,30,Lawrence; Efdemin; Roman Flügel,Electronic,1.0,-0.0,30
+Infomap,259,29,Caribou; Fennesz; Sufjan Stevens,Rock,0.52,1.7908562983864118,25
+Infomap,260,29,Joey Negro; Su Su Bobien; Michelle Weeks,Electronic,1.0,-0.0,29
+Infomap,261,29,Justice; Travis Scott; Stanley Clarke,Electronic,0.25,2.6556390622295662,16
+Infomap,262,29,Drøn; Karsten Pflum; Uf0,Electronic,1.0,-0.0,28
+Infomap,263,29,The Pearlfishers; The Secret Goldfish; The Free Design,Pop,0.625,1.2410106928656974,24
+Infomap,264,29,Jiro Inagaki & Soul Media; Takeo Moriyama; Kiyoshi Sugimoto,Jazz,0.9642857142857143,0.222284830685688,28
+Infomap,265,29,Count Lasher; Lord Flea; Wrigglers,Reggae,0.9629629629629629,0.228538143953528,27
+Infomap,266,29,Loy Clingman; The Tennessee Cut-Ups; Wayne Cochran,Funk / Soul,0.5357142857142857,1.1779653169582593,28
+Infomap,267,29,Lionel Hampton And His Orchestra; Ella Johnson; Julia Lee,Jazz,0.5555555555555556,0.9910760598382222,18
+Infomap,268,29,Les Difficiles de Petion-Ville; Les Frères Déjean; Nemours Jean-Baptiste,Latin,0.75,0.8112781244591328,4
+Infomap,269,29,DJ Isaac; D-Block & S-te-fan; Act Of Rage,Electronic,1.0,-0.0,29
+Infomap,270,28,Liquid Liquid; Material; Bush Tetras,Rock,0.5217391304347826,1.5920001314822054,23
+Infomap,271,28,Nora Brockstedt; Anita Skorgan; Elisabeth Andreassen,Pop,1.0,-0.0,28
+Infomap,272,28,The Belles; Vickie & The Van Dykes; Bernadette Carroll,Funk / Soul,0.6666666666666666,1.224394445405986,9
+Infomap,273,28,Kayah; Ralph Kaminski; Gołda Tencer,Pop,0.6666666666666666,0.9182958340544896,3
+Infomap,274,28,Calvin Keys; Kellee Patterson; Rudolph Johnson,Funk / Soul,0.45,1.3689955935892815,20
+Infomap,275,28,Khaled; Amr Diab; Rachid Taha,"Folk, World, & Country",0.8846153846153846,0.6219041416291193,26
+Infomap,276,28,Mr. Oizo; Brodinski; Cassius,Electronic,0.9259259259259259,0.3809465857053901,27
+Infomap,277,28,Maceo Plex; Minilogue; Soul Clap,Electronic,1.0,-0.0,28
+Infomap,278,28,El Michels Affair; Lee Fields; The Expressions,Funk / Soul,0.9523809523809523,0.2761954276479391,21
+Infomap,279,28,Hideo Shiraki; Tete Mbambisa; Erol Pekcan,Jazz,0.9523809523809523,0.2761954276479391,21
+Infomap,280,28,:wumpscut:; Tyske Ludder; The House Of Usher,Electronic,0.8571428571428571,0.5916727785823275,14
+Infomap,281,28,MF Doom; Busdriver; LSK,Hip Hop,0.9259259259259259,0.3809465857053901,27
+Infomap,282,28,Reel People; Miguel Migs; Rasmus Faber,Electronic,1.0,-0.0,28
+Infomap,283,27,Otis Blackwell; Tobi Legend; Reparata And The Delrons,Funk / Soul,0.8148148148148148,0.9451696091196163,27
+Infomap,284,27,Googie Rene; Troy Dodds; Jack Hammer,Rock,0.782608695652174,0.9664516287472262,23
+Infomap,285,27,The James Taylor Quartet; Speedometer; Snowboy,Electronic,0.5,1.4083445441575106,24
+Infomap,286,27,Moskwa TV; Robotiko Rejekto; MCL (Micro Chip League),Electronic,1.0,-0.0,27
+Infomap,287,27,Duralcha; Tickled Pink; The Prophets Of Peace,Funk / Soul,1.0,-0.0,27
+Infomap,288,27,Ray Sharpe; The Nite Riders; The Swallows,Blues,0.8095238095238095,0.988180837004676,21
+Infomap,289,27,Hurray For The Riff Raff; Howlin Rain; Joan As Police Woman,Rock,1.0,-0.0,25
+Infomap,290,27,Clutch; Los Natas; Fireball Ministry,Rock,1.0,-0.0,27
+Infomap,291,27,Twilight Circus Dub Sound System; Nurse With Wound; Little Annie,Electronic,0.8695652173913043,0.5586293734521992,23
+Infomap,292,27,Novi Singers; Poznańska Orkiestra Rozrywkowa Polskiego Radia I Telewizji; Grupa Bluesowa Stodoła,Jazz,0.5555555555555556,0.9910760598382222,27
+Infomap,293,27,Montaigne; Senhit Zadik Zadik; James Newman,Pop,1.0,-0.0,3
+Infomap,294,27,Althea Forrest; Letta Mbulu; Mavis John,Funk / Soul,0.6842105263157895,1.2949950747154697,19
+Infomap,295,27,Vini Vici; PollyAnna; Amir Haddad,Pop,0.625,0.954434002924965,8
+Infomap,296,27,Mi-Sex; Sharon O'Neill; Bic Runga,Pop,0.8571428571428571,0.5916727785823275,7
+Infomap,297,27,Lambchop; Smith & Mighty; Doctor Rockit,Electronic,0.6666666666666666,1.0994839817876882,24
+Infomap,298,26,Syl Johnson; Bobby Rush; Detroit Junior,Funk / Soul,0.7857142857142857,0.74959525725948,14
+Infomap,299,26,Dominique A.; Keren Ann; Benjamin Biolay,Pop,0.8461538461538461,0.9270745023710714,26
+Infomap,300,26,Dub Spencer & Trance Hill; Dubblestandart; Taggy Matcher,Reggae,0.6363636363636364,1.3092966682370037,11
+Infomap,301,26,Nick Oliveri; Duel; Nebula,Rock,1.0,-0.0,26
+Infomap,302,26,The Bug; Amon Tobin; Emika,Electronic,0.7368421052631579,0.8314743880097293,19
+Infomap,303,26,Dave Alvin; The Handsome Family; Robert Earl Keen,"Folk, World, & Country",0.5652173913043478,1.191603636543317,23
+Infomap,304,26,Burna Boy; CKay; Fireboy DML,Electronic,0.5,1.0,2
+Infomap,305,26,Francis Lai; Christophe; Michel Magne,Electronic,0.7391304347826086,1.3284807255676319,23
+Infomap,306,26,Ñiko Estrada Y Su Sonora; Tito Chicoma Y Su Orquesta; Melcochita,Latin,1.0,-0.0,23
+Infomap,307,26,bdrmm; Rudy De Anda; Dry Cleaning,Rock,0.7142857142857143,1.4345491399952024,14
+Infomap,308,26,State Of The Union; Orange Sector; Reaper,Electronic,1.0,-0.0,26
+Infomap,309,26,Iron And Wine; Noisettes; Angus & Julia Stone,Rock,0.5833333333333334,1.384431504340598,12
+Infomap,310,26,Asha Puthli; Willy Chirino; JC Lodge,Funk / Soul,0.5,1.9609640474436814,10
+Infomap,311,26,Placebo; Chakachas; Nico Gomez And His Afro Percussion Inc.,Funk / Soul,0.9411764705882353,0.3227569588973982,17
+Infomap,312,26,Vangelis; The Durutti Column; dip in the pool,Electronic,0.6153846153846154,1.4885252948977485,13
+Infomap,313,26,Sharon Van Etten; Shawn Colvin; Angelo Badalamenti,Rock,0.5294117647058824,1.3792804872910605,17
+Infomap,314,26,Lyn Collins; Bobby Byrd; Maceo & The Macks,Funk / Soul,0.9473684210526315,0.2974722489192896,19
+Infomap,315,26,The Boogie Pimps; DJ George's; Hilary Duff,Electronic,0.6190476190476191,1.322305788853309,21
+Infomap,316,26,Gerhard Schöne; Dieter Süverkrüp; Hannes Wader,"Folk, World, & Country",0.92,0.4021791902022728,25
+Infomap,317,25,Soul Central; Lisa Millett; ATFC,Electronic,0.96,0.24229218908241482,25
+Infomap,318,25,Dubioza Kolektiv; Mikkim; Fermin Muguruza,Latin,0.5,1.5,4
+Infomap,319,25,Lemongrass; Trinah; Redlounge Orchestra,Electronic,0.7142857142857143,0.863120568566631,7
+Infomap,320,25,Harvey & The Phenomenals; Billy Ball & The Upsetters; Dayton Sidewinders,Funk / Soul,1.0,-0.0,25
+Infomap,321,25,Gerson King Combo; A.A.B.B.; The Youngsters,Funk / Soul,0.3333333333333333,2.0419460322060456,15
+Infomap,322,25,FS Green; Collectif Métissé; Amel Bent,Pop,0.7272727272727273,1.0957952550009336,11
+Infomap,323,25,Howlround; Stefan Goldmann; Dale Cornish,Electronic,0.8888888888888888,0.5032583347756457,9
+Infomap,324,25,Terry Philips; The Primitives; The Surfsiders,Funk / Soul,0.3333333333333333,1.584962500721156,3
+Infomap,325,25,Billy Barrix; Wayne Walker; Dick Glasser,Rock,0.95,0.28639695711595625,20
+Infomap,326,25,Rodney P; Task Force; Jehst,Hip Hop,1.0,-0.0,25
+Infomap,327,25,Bana; Abel Lima; Pedrinho,"Folk, World, & Country",1.0,-0.0,8
+Infomap,328,25,Pete Rock; Lone Catalysts; Grand Agent,Hip Hop,1.0,-0.0,25
+Infomap,329,25,Venom; Tygers Of Pan Tang; Blitzkrieg,Rock,1.0,-0.0,25
+Infomap,330,25,De Div; Rob Glotzbach; Nadagen,Rock,1.0,-0.0,1
+Infomap,331,25,Tanya Donelly; Joy Zipper; Sixpence None The Richer,Rock,0.8333333333333334,0.8030717273241024,18
+Infomap,332,25,Baby Washington; Chance Halladay; Malcolm Dodds,Rock,0.4666666666666667,1.8294732983598407,15
+Infomap,333,25,Janelle; 1 Plus 1; Brian Tatcher,Electronic,0.8571428571428571,0.5916727785823275,14
+Infomap,334,25,Lotte Kestner; Scarlet Youth; Lilies On Mars,,,,0
+Infomap,335,25,Meridian brothers; The Ångströmers; Orchestre Tout Puissant Marcel Duchamp,Latin,0.631578947368421,1.312430802347936,19
+Infomap,336,24,King Creosote; Sons And Daughters; James Yorkston And The Athletes,Rock,0.6521739130434783,1.4210295023052195,23
+Infomap,337,24,Steve Beresford; Nightfall In Camp; Violet Eves,Jazz,0.3333333333333333,1.584962500721156,3
+Infomap,338,24,Precious Bryant; Jessie Mae Hemphill; Rosa Lee Hill,Blues,0.9130434782608695,0.4262286569981449,23
+Infomap,339,24,The European Sound Stage Orchestra; The Bruton Beat; The International Studio Orchestra,Jazz,0.9583333333333334,0.24988229283318544,24
+Infomap,340,24,Crippled Black Phoenix; The Union; Alessi's Ark,Rock,0.75,0.8112781244591328,24
+Infomap,341,24,King Kooba; People Under The Stairs; Soulstice,Electronic,0.75,0.8112781244591328,24
+Infomap,342,24,Tony Bizarro; Marisa Rossi; Ely Barra,Funk / Soul,0.5714285714285714,1.3787834934861753,7
+Infomap,343,24,Dusko Goykovich; Heinz Sauer; Barney Wilen,Jazz,1.0,-0.0,24
+Infomap,344,24,Dorothy Williams; Eddie Jefferson; Spencer Wiggins,Funk / Soul,1.0,-0.0,24
+Infomap,345,24,Art Ensemble Of Chicago; Mahjun; Brigitte Fontaine,Jazz,0.6666666666666666,1.5589385323502774,15
+Infomap,346,24,Federico Aubele; Tanghetto; Adrian Quesada,Electronic,0.7142857142857143,1.1488348542809166,14
+Infomap,347,24,Leon Haywood; Lafayette Afro Rock Band; Celi Bee & The Buzzy Bunch,Funk / Soul,0.9583333333333334,0.24988229283318544,24
+Infomap,348,24,Curtis Gordon; James Gallagher; Charlie Ryan,Rock,0.875,0.6583514224564075,24
+Infomap,349,24,Josh Ritter; My Morning Jacket; The Felice Brothers,Rock,0.7727272727272727,0.9373012413074896,22
+Infomap,350,24,Bernard Estardy; Pierre Dutour; Guy Pedersen,Jazz,0.5625,0.9886994082884974,16
+Infomap,351,24,Tuareg; Bernhard Svensson; Fredo Gardoni & Son Ensemble,"Folk, World, & Country",1.0,-0.0,24
+Infomap,352,24,The Revolution Of St. Vincent; Mighty Duke; Juan Formell,Funk / Soul,0.7692307692307693,0.9912642605354288,13
+Infomap,353,24,Nubya Garcia; Shabaka Hutchings; Ezra Collective,Jazz,0.9411764705882353,0.3227569588973982,17
+Infomap,354,24,Kero One; Guilty Simpson; Greyboy,Hip Hop,0.7916666666666666,1.0238995733215064,24
+Infomap,355,23,Trijntje Oosterhuis; Igor Kipnis; The New Symphony Orchestra Of London,Classical,0.6666666666666666,1.5157895841746822,18
+Infomap,356,23,Stalawa; Solo Banton; Mungo's Hi-Fi,Reggae,0.8333333333333334,0.6500224216483541,18
+Infomap,357,23,The Magic Fern; James Henry & The Olympics; Keith Kessler,Funk / Soul,0.3333333333333333,1.9182958340544893,6
+Infomap,358,23,Freda Payne; Barbara Mason; The Floaters,Funk / Soul,1.0,-0.0,22
+Infomap,359,23,Mon Rivera; Cortijo Y Su Combo; Chivirico Davila,Latin,1.0,-0.0,22
+Infomap,360,23,Willie Wright; Rolf Kühn; Patti Drew,Funk / Soul,0.8095238095238095,0.8929427417665807,21
+Infomap,361,23,Marumo; Elias Rahbani; Harari,"Folk, World, & Country",0.375,2.1556390622295662,8
+Infomap,362,23,Julia Holter; Dntel; Dak,Rock,0.5555555555555556,1.6577427265048887,9
+Infomap,363,23,Booka Shade; Kris Menace; Anil Chawla & Dale Anderson,Electronic,0.9565217391304348,0.2580186686648155,23
+Infomap,364,23,Cloud One; Clyde Alexander & Sanction; Le'O Roy,Funk / Soul,1.0,-0.0,22
+Infomap,365,23,Miss Kittin; West India Company; The Korgis,Electronic,0.7,1.3567796494470397,10
+Infomap,366,23,Rail Band; Sorry Bamba; Ambassadeurs Du Motel,"Folk, World, & Country",1.0,-0.0,18
+Infomap,367,23,Brinsley Schwarz; The Pirates; Starry Eyed And Laughing,Rock,1.0,-0.0,23
+Infomap,368,23,Robert Knight; Laura Greene; Lynne Randell,Funk / Soul,0.9545454545454546,0.26676498780302604,22
+Infomap,369,23,Witch; The Born Free; Amanaz,"Folk, World, & Country",1.0,-0.0,2
+Infomap,370,23,Tall Dwarfs; The Pin Group; The Great Unwashed,Rock,0.8888888888888888,0.6143694458867568,18
+Infomap,371,23,Shoes; The Rubinoos; 20/20,Rock,0.9230769230769231,0.39124356362925566,13
+Infomap,372,23,Elvira Pinioliz; Mena Solar; Latin Eyes,Latin,1.0,-0.0,18
+Infomap,373,23,Quando Quango; Liaisons Dangereuses; Shriekback,Electronic,0.5882352941176471,1.7360411676599226,17
+Infomap,374,23,The Soul Stirrers; Dorothy Love Coates; The Meditation Singers,Funk / Soul,0.6,1.1883763717345073,20
+Infomap,375,23,Asha Bhosle; Ros Serey Sothea; R. D. Burman,"Folk, World, & Country",0.5,1.4772170014624826,16
+Infomap,376,22,Andre Williams; The Dynamos; June Jackson,Rock,0.5833333333333334,1.6140054628542204,12
+Infomap,377,22,Pastor T. L. Barrett; The Youth For Christ Choir; Jordan Travelers,Funk / Soul,1.0,-0.0,11
+Infomap,378,22,Mahotella Queens; Reggie Msomi's Hollywood Jazz Band; Boy Nze,"Folk, World, & Country",1.0,-0.0,22
+Infomap,379,22,Antibalas; The Budos Band; Menahan Street Band,Funk / Soul,0.75,1.311278124459133,16
+Infomap,380,22,Peyton; Bassmonkeys; Cahill,Electronic,1.0,-0.0,22
+Infomap,381,22,The Dick Morrissey Quartet; John Surman; Kenny Wheeler,Jazz,0.95,0.28639695711595625,20
+Infomap,382,22,Dotter; Klara Hammarström; Alvaro Estrella,Pop,1.0,-0.0,6
+Infomap,383,22,Bonecrusher; Evil Conduct; Noi!se,Rock,1.0,-0.0,20
+Infomap,384,22,The Rayders; Tom Thumb; Sandy Edmonds,Rock,0.9047619047619048,0.4537163391869448,21
+Infomap,385,22,Don & Dewey; Ernie Fields Orchestra; Earl Gaines,Rock,0.5,1.271782221599798,16
+Infomap,386,22,Lone Star; Los Shakers; Los Nivram,Rock,0.8888888888888888,0.5032583347756457,18
+Infomap,387,22,Acid Mothers Temple & The Melting Paraiso UFO; Ché-SHIZU; Reizen,Rock,0.6666666666666666,0.9182958340544896,3
+Infomap,388,22,Leevi And The Leavings; Digital Dance; Emilia,Pop,0.5714285714285714,0.9852281360342515,7
+Infomap,389,22,Archie Roach; Paul Kelly; Missy Higgins,Rock,0.42105263157894735,1.7002237262558648,19
+Infomap,390,22,Negrocan; Shaft; Will Smith,Latin,0.55,1.4060075793123286,20
+Infomap,391,22,Switch; Âme; Only Freak,Electronic,1.0,-0.0,21
+Infomap,392,22,94 East; Mind & Matter; Orville Shannon,Funk / Soul,1.0,-0.0,22
+Infomap,393,22,Chip Taylor; Gunter Gabriel; Deke Dickerson,Blues,0.625,1.5016144718101818,16
+Infomap,394,22,DJ Zett; Azra; Jack Orsen,Hip Hop,1.0,-0.0,22
+Infomap,395,22,Speedy J; Plastikman; The Ultimate Seduction,Electronic,1.0,-0.0,22
+Infomap,396,22,Il Novecento Orchestra; Fine Fleur; Gary Brooker,Classical,0.42857142857142855,1.7273966735744792,14
+Infomap,397,21,Bob Leers; Lonnie Glosson; The All-Night Singers,"Folk, World, & Country",1.0,-0.0,19
+Infomap,398,21,Chromatics; Sally Shapiro; Guy Gerber,Electronic,1.0,-0.0,12
+Infomap,399,21,"The Orchids; St. Christopher; Allo, Darlin'",Pop,0.8888888888888888,0.5032583347756457,18
+Infomap,400,21,Livy Ekemezie; Steve Monite; Willy Roy,Funk / Soul,1.0,-0.0,21
+Infomap,401,21,Balla Et Ses Balladins; Bembeya Jazz National; Pivi Et Les Baladins,"Folk, World, & Country",1.0,-0.0,18
+Infomap,402,21,Norma Tanega; Space Opera; The Smubbs,Rock,0.6666666666666666,0.9182958340544896,3
+Infomap,403,21,Antonio Russolo; Filippo Tommaso Marinetti; Arthur Honegger,Classical,0.9166666666666666,0.41381685030363374,12
+Infomap,404,21,Henrik Schwarz; Tiefschwarz; Catz N' Dogz,Electronic,1.0,-0.0,21
+Infomap,405,21,Classie Ballou; Prince Conley; Macy Skipper,Funk / Soul,0.75,1.061278124459133,16
+Infomap,406,21,The Majestic Arrows; The Voices Of Conquest; Father's Children,Funk / Soul,1.0,-0.0,21
+Infomap,407,21,The Leaves; The Front Page & Her; The Search,Rock,1.0,-0.0,21
+Infomap,408,21,Maria McKee; John Travolta; Samuel L. Jackson,Pop,0.5454545454545454,1.3221793455166666,11
+Infomap,409,21,Nirvana; Clifford T. Ward; Honeybus,Rock,0.75,0.8112781244591328,8
+Infomap,410,21,Orchestre Dafra Star De Bobo-Dioulasso; Coulibaly Tidiani; Bozambo,"Folk, World, & Country",0.7857142857142857,0.74959525725948,14
+Infomap,411,21,Isolée; Alexkid; The Boyz From Brazil,Electronic,0.9523809523809523,0.2761954276479391,21
+Infomap,412,21,Carlinhos Brown; Mika Nakashima; Preta Gil,Latin,0.5,1.2958363892911637,14
+Infomap,413,21,Young Jessie; James Ray; Kenny And Moe (The Blues Boys),Rock,0.45454545454545453,2.2221915755066783,11
+Infomap,414,21,Natalia Kukulska; Grzegorz Turnau; Edyta Bartosiewicz,Pop,0.9,0.5689955935892812,20
+Infomap,415,21,Willie Wood & Willie Wood Crew; Sweet G; Fly Guy,Hip Hop,1.0,-0.0,15
+Infomap,416,21,Oliver Mtukudzi; The Blacks Unlimited; The Storm,"Folk, World, & Country",1.0,-0.0,3
+Infomap,417,21,Ty Segall; Thee Oh Sees; Moon Duo,Rock,1.0,-0.0,19
+Infomap,418,20,Les Aiglons; Le Ry-Co Jazz; Les Shleu-Shleu,Latin,0.7,1.1567796494470395,10
+Infomap,419,20,Stacey Kent; Jean Frye Sidwell; Salena Jones,Jazz,0.7222222222222222,1.0529407605626346,18
+Infomap,420,20,Sidestepper; Femi Kuti; Wagner Pá,Electronic,0.625,0.954434002924965,8
+Infomap,421,20,Piry Reis; Fernando Falcão; Anno Luz,Jazz,0.3333333333333333,1.9182958340544893,6
+Infomap,422,20,Siba; Mundo Livre SA; Cidadão Instigado,Latin,0.6363636363636364,1.2406705316766884,11
+Infomap,423,20,Paco De Lucía; Tomatito; Carmen Linares,Latin,1.0,-0.0,16
+Infomap,424,20,A. G. Cook; GFOTY; Lil Data,Electronic,1.0,-0.0,1
+Infomap,425,20,Tiga; I Monster; Flunk,Electronic,0.8823529411764706,0.6402064333604701,17
+Infomap,426,20,Pase Rock; Nujabes; Clammbon,Hip Hop,0.6363636363636364,0.9456603046006401,11
+Infomap,427,20,John Beltran; Ron Trent; Glenn Underground,Electronic,1.0,-0.0,20
+Infomap,428,20,Tadao Sawai; Shibusashirazu Orchestra; Tatsuya Koumazaki,"Folk, World, & Country",0.95,0.28639695711595625,20
+Infomap,429,20,Legowelt; Timo Maas; Pig & Dan,Electronic,1.0,-0.0,20
+Infomap,430,20,Susumu Yokota; Little Tempo; Kentaro Takizawa,Electronic,0.9473684210526315,0.2974722489192896,19
+Infomap,431,20,Damaru; Master Blaster; Max Nijman,"Folk, World, & Country",0.3333333333333333,2.2516291673878226,6
+Infomap,432,20,Stray Kids; Fifty Fifty; Kep1er,Pop,1.0,-0.0,20
+Infomap,433,20,Kimo And The Guys; Marvin Franklin; Nohelani Cypriano,Funk / Soul,0.75,0.8112781244591328,8
+Infomap,434,20,Wiley; P Money; Big Narstie,Electronic,0.75,1.0408520829727552,12
+Infomap,435,19,Max Richter; Trentemøller; Recondite,Classical,0.5555555555555556,0.9910760598382222,18
+Infomap,436,19,Hudson Mohawke; Dimlite; Black Pocket,Electronic,0.5714285714285714,0.9852281360342515,7
+Infomap,437,19,Faun; Corvus Corax; Rabenschrey,Classical,0.5,1.0,2
+Infomap,438,19,James Last; Chris Roberts; Willem Duyn,"Folk, World, & Country",0.4375,1.771782221599798,16
+Infomap,439,19,Priscilla Ermel; Nelson Angelo; Angel's Breath,Latin,0.3333333333333333,1.584962500721156,3
+Infomap,440,19,Franciene Thomas; Eula Cooper; The Young Divines,Funk / Soul,1.0,-0.0,19
+Infomap,441,19,Cabaret Voltaire; Basil Kirchin; Patrick Cowley,Electronic,0.5333333333333333,1.640223928941852,15
+Infomap,442,19,Pino Donaggio; Goblin; Willy DeVille,Rock,0.36363636363636365,1.823067982273661,11
+Infomap,443,19,Ed Spanjaard; Nederlands Kamerkoor; Concertgebouw Chamber Orchestra,Classical,1.0,-0.0,18
+Infomap,444,19,Percy Mayfield; Jimmy Scott; Ben & Spence,Funk / Soul,0.8947368421052632,0.5907239186406502,19
+Infomap,445,19,Silicone Soul; Slam; Octave One,Electronic,0.8947368421052632,0.4854607607459134,19
+Infomap,446,19,Jerry Goldsmith; Jay Chattaway; David Shire,Classical,0.6153846153846154,1.8542858719872461,13
+Infomap,447,19,T.P. Orchestre Poly-Rythmo; El Rego Et Ses Commandos; Black Santiago,"Folk, World, & Country",0.6,0.9709505944546686,5
+Infomap,448,19,Poncho Sanchez; Pete Escovedo; Armando Peraza,Jazz,0.42857142857142855,1.4488156357251847,7
+Infomap,449,19,Biréli Lagrène; Tchavolo Schmitt; The Rosenberg Trio,Jazz,1.0,-0.0,19
+Infomap,450,19,Dean & Jean; The Searchers; The Kents,Blues,0.5454545454545454,1.6171895725927152,11
+Infomap,451,19,Khruangbin; Rolling Blackouts Coastal Fever; Kurt Vile,Rock,0.5555555555555556,1.3516441151533922,18
+Infomap,452,19,Haruomi Hosono; Tetsuo Saito; Fumio Nunoya,Rock,0.6666666666666666,0.9182958340544896,3
+Infomap,453,19,"Bonnie ""Prince"" Billy; St. Vincent; J Mascis",Rock,0.9444444444444444,0.3095434291503252,18
+Infomap,454,19,Magali Noël; Christiane Legrand; Jean Constantin,Latin,0.4,1.5219280948873621,5
+Infomap,455,19,Another Channel; Mathimidori; Jeff Hess,Electronic,1.0,-0.0,8
+Infomap,456,19,Mad Lindell; Simo Laiho; Vaarallinen Mutantti,Pop,1.0,-0.0,2
+Infomap,457,19,Kelly Hogan; Robbie Fulks; The Waco Brothers,"Folk, World, & Country",0.75,0.8112781244591328,16
+Infomap,458,18,Bunker Hill; Jack Tucker; Little Arthur Mathews,Blues,0.8666666666666667,0.5665095065529053,15
+Infomap,459,18,Pantera; Junior Brown; Juan Garcia Esquivel,Rock,0.6666666666666666,1.224394445405986,9
+Infomap,460,18,Renaud Garcia-Fons; Omar Faruk Tekbilek; Gewandhausorchester Leipzig,Classical,0.4,1.5219280948873621,10
+Infomap,461,18,The Hives; Millencolin; The International Noise Conspiracy,Rock,1.0,-0.0,18
+Infomap,462,18,Lucas Santtana; Toto Bona Lokua; Mélissa Laveaux,"Folk, World, & Country",0.5833333333333334,1.780672129520887,12
+Infomap,463,18,The Hightower Brothers; The Supreme Angels; Rev. Morgan Babb,Funk / Soul,0.46153846153846156,1.4604846813131116,13
+Infomap,464,18,William Tyler; Israel Nash Gripka; Steve Gunn,"Folk, World, & Country",0.4666666666666667,1.2866926683547546,15
+Infomap,465,18,The Duke Of Iron; Russ Henderson; Mystic Revelation Of Rastafari,"Folk, World, & Country",0.4,1.8464393446710154,10
+Infomap,466,18,Alex Acosta Y Su Orquesta; Puerto Rico Y Su Combo; Rosendo Martínez Y Su Orquesta,Latin,1.0,-0.0,18
+Infomap,467,18,Swollen Members; Moka Only; Buc Fifty,Hip Hop,1.0,-0.0,18
+Infomap,468,18,Trembling Bells; Alasdair Roberts; Belle & Sebastian,Rock,0.42857142857142855,1.5916727785823275,14
+Infomap,469,18,Tony Casanova; Ronnie Cook; Deane Hawley,Rock,0.9444444444444444,0.3095434291503252,18
+Infomap,470,18,African Music Machine; The Casanovas; Eddie Giles,Funk / Soul,1.0,-0.0,17
+Infomap,471,18,The 5.6.7.8's; Insane Clown Posse; Black Milk,Rock,0.5454545454545454,1.4353713907745331,11
+Infomap,472,18,"Muro; Soil & ""Pimp"" Sessions; Gilles Peterson's Havana Cultura Band",Jazz,0.5,1.0,14
+Infomap,473,18,Ricardo Villalobos; Spektrum; Dimbiman,Electronic,1.0,-0.0,18
+Infomap,474,18,Kraak & Smaak; Eric Hilton; Lack Of Afro,Electronic,0.8,0.9055872616982603,15
+Infomap,475,18,Dorothy Ashby; Pigmeat Markham; Erasmo Carlos,Jazz,0.875,0.6685644431995964,16
+Infomap,476,18,Huvudtvätt; Mob 47; Anti Cimex,Rock,1.0,-0.0,18
+Infomap,477,17,Eric Bibb; The Erik Westberg Vocal Ensemble; Lars Erstrand,"Folk, World, & Country",0.625,1.2987949406953985,8
+Infomap,478,17,Fantastic Twins; David Carretta; Darlyn Vlys,Electronic,1.0,-0.0,17
+Infomap,479,17,Frank London's Klezmer Brass Allstars; The Klezmatics; Brave Old World,"Folk, World, & Country",1.0,-0.0,17
+Infomap,480,17,Typhoon; Sticks; Zo Moeilijk,Hip Hop,1.0,-0.0,17
+Infomap,481,17,Andre Tanker; Levi John; Mojah,Funk / Soul,0.75,0.8112781244591328,4
+Infomap,482,17,Udi Neşet Bey; Yiorgos Tsanakas; Aleko Bacanos,"Folk, World, & Country",1.0,-0.0,17
+Infomap,483,17,Lord Cobra Y Los Pana Afros; The Seasiders; Count Zebra,"Folk, World, & Country",0.3333333333333333,1.9182958340544893,6
+Infomap,484,17,Max Eastley; David Toop; Hugh Davies,Jazz,0.75,1.0408520829727552,12
+Infomap,485,17,Robert Lowe; TNT Boys; Melvin Sparks,Jazz,0.6,0.9709505944546686,15
+Infomap,486,17,Carlos Peron; Elephant Château; Sky Bird,Electronic,1.0,-0.0,3
+Infomap,487,17,Le Maximum Kouette; Rude Boy System; Les Fils De Teuhpu,Reggae,0.5,1.4591479170272448,6
+Infomap,488,17,M.E.D.; Madvillain; Jaylib,Hip Hop,0.75,1.061278124459133,16
+Infomap,489,17,Binomio de Oro de América; Los Diablitos; Daniel Calderón,Latin,1.0,-0.0,17
+Infomap,490,17,Tilt; Lady Pank; Perfect,Pop,0.5454545454545454,0.9940302114769565,11
+Infomap,491,17,Glenn And Christy; Eddie Hill; Buddy Bow,Rock,0.8,0.7219280948873623,5
+Infomap,492,17,Aceyalone; Sach; 2Mex,Hip Hop,1.0,-0.0,17
+Infomap,493,17,Blaze Ya Dead Homie; Twiztid; Boondox,Hip Hop,1.0,-0.0,17
+Infomap,494,17,Selection; The Joneses; Garland Green,Funk / Soul,1.0,-0.0,16
+Infomap,495,17,Aisles; [J Crist]; Puppeteer,Rock,1.0,-0.0,17
+Infomap,496,17,Eddie Owen; Ella Hamilton; Sons Of Darkness,Funk / Soul,1.0,-0.0,17
+Infomap,497,16,Tom Waits; Leon Russell; Brian Setzer Orchestra,Rock,0.75,1.061278124459133,8
+Infomap,498,16,Tommy Duncan; Al Hendrix; Bill Carter,"Folk, World, & Country",0.6875,0.8960382325345574,16
+Infomap,499,16,Ben Frost; Liars; LUH,Electronic,0.46153846153846156,1.3143204867061788,13
+Infomap,500,16,Dubtribe Sound System; MLO; MDA Analog,Electronic,1.0,-0.0,16
+Infomap,501,16,Jan Hammer Group; Robbie Dupree; Nicolette Larson,Rock,0.42857142857142855,1.8423709931771088,7
+Infomap,502,16,Dengue Dengue Dengue!; Maracuyá; Di Laif,Electronic,0.5714285714285714,1.3787834934861753,7
+Infomap,503,16,Yasmin Levy; DJ Cheb I Sabbah; Willie King,"Folk, World, & Country",0.5333333333333333,0.9967916319816366,15
+Infomap,504,16,Mickey & Sylvia; Merry Clayton; The Bo-Keys,Funk / Soul,0.7,1.1567796494470395,10
+Infomap,505,16,Frente Cumbiero; Gnonnas Pedro; Victor Uwaifo,Latin,0.6666666666666666,1.2516291673878228,6
+Infomap,506,16,Tito Rodriguez; Lord Power; La Playa Sextet,Latin,0.8,0.9055872616982603,15
+Infomap,507,16,Sun Ra; Stanley Cowell; Hannibal Marvin Peterson,Jazz,0.9285714285714286,0.37123232664087563,14
+Infomap,508,16,Los Strwck; Rocío Dúrcal; Javier Batiz,Latin,0.5,1.5,4
+Infomap,509,16,Sharam Tayebi; Cutee B; DJ Delicious,Electronic,0.8571428571428571,0.5916727785823275,14
+Infomap,510,16,Phuture; Adonis; Robert Owens,Electronic,1.0,-0.0,16
+Infomap,511,16,Emmet Davis; Bobby Hendricks; Artie Wilson,Blues,0.5833333333333334,1.384431504340598,12
+Infomap,512,16,Owiny Sigoma Band; Bell'a Njoh; Melodica Teens Band,"Folk, World, & Country",0.6666666666666666,0.9182958340544896,3
+Infomap,513,16,Bobby Sisco; Herbie Duncan; Bob Burton,Rock,0.9285714285714286,0.37123232664087563,14
+Infomap,514,16,George Jackson; June Conquest; Dan Penn,Funk / Soul,1.0,-0.0,16
+Infomap,515,16,Die Egozentrischen 2; Isolierband; Starter,Electronic,1.0,-0.0,15
+Infomap,516,16,Goldie & The Gingerbreads; The Debutantes; The Chymes,Rock,0.75,1.061278124459133,8
+Infomap,517,16,Affinity; Colosseum; Spooky Tooth,Rock,0.7333333333333333,0.8366407419411672,15
+Infomap,518,16,"Denise Belfon; Bunji Garlin; Toriano ""Onyan"" Edwards",Reggae,0.9375,0.3372900666170139,16
+Infomap,519,16,Amparanoia; Sergent Garcia; Panteón Rococó,Latin,0.5,1.0,12
+Infomap,520,16,Vince Staples; Juice WRLD; DJ Khalil,Hip Hop,0.9375,0.3372900666170139,16
+Infomap,521,15,Der Plan; Jan Turkenburg; Kiu I Els Seus Amics,Electronic,0.5,1.5,4
+Infomap,522,15,Camille Jones; Joey Moe; Kato,Electronic,0.5,1.4056390622295665,8
+Infomap,523,15,Aníbal Velásquez Y Su Conjunto; Conjunto Los Rumberos; Gildardo Montoya,Latin,1.0,-0.0,15
+Infomap,524,15,Geoff Bastow; Piet Van Meren; Jonny Teupen Group,Jazz,1.0,-0.0,15
+Infomap,525,15,B.G.; Juvenile; Big Tymers,Hip Hop,1.0,-0.0,14
+Infomap,526,15,Michael Nesmith; Paul Davis; LeBlanc & Carr,Funk / Soul,0.3333333333333333,1.9182958340544893,6
+Infomap,527,15,Homer Banks; World Column; Jerry Williams Jr.,Funk / Soul,1.0,-0.0,15
+Infomap,528,15,Timon; Coconut Mushroom; Joker,Rock,0.875,0.5435644431995964,8
+Infomap,529,15,Felix Gross; Zuzu Bollin; Doc Bagby,Blues,0.8666666666666667,0.5665095065529053,15
+Infomap,530,15,The Clark Sisters; Gil Scott-Heron & Brian Jackson; Side Effect,Funk / Soul,1.0,-0.0,15
+Infomap,531,15,Jesse Malin; Steve Wynn; Matthew Ryan,Rock,0.8571428571428571,0.5916727785823275,14
+Infomap,532,15,Benny Sings; IAMNOBODI; Ivan Ave,Hip Hop,0.75,1.0408520829727552,12
+Infomap,533,15,"Silver, Platinum & Gold; Arts & Craft; Panaché",Funk / Soul,1.0,-0.0,15
+Infomap,534,15,Dave Swayze; DJ Remy; Cass & Slide,Electronic,1.0,-0.0,15
+Infomap,535,15,King Oliver & His Dixie Syncopators; New Orleans Wanderers; Kid Ory,Jazz,1.0,-0.0,15
+Infomap,536,15,Mkwaju Ensemble; Naoki Asai; Mammy,Electronic,1.0,-0.0,13
+Infomap,537,15,Dauwd; Shigeto; Anenon,Electronic,1.0,-0.0,15
+Infomap,538,15,Xao Seffcheque Und Der Rest; P. Projekta; G. Ranzz,Electronic,1.0,-0.0,15
+Infomap,539,15,Ally Venable; Samantha Fish; Thorbjørn Risager & The Black Tornado,Rock,0.75,0.8112781244591328,4
+Infomap,540,15,Ilo Kay & His Trio; Los Cinco Amigos; Carlos Campos Y Su Orquesta,Latin,0.6,0.9709505944546686,5
+Infomap,541,15,The Toasters; Chris Murray; MU330,Rock,0.6666666666666666,0.9182958340544896,15
+Infomap,542,15,This Heat; Dead Can Dance; Red Noise,Rock,1.0,-0.0,7
+Infomap,543,15,Melodium; Mirek Coutigny; David Chatton Barker,Electronic,0.8333333333333334,0.6500224216483541,6
+Infomap,544,15,Benoit Pioulard; øjeRum; Zen Zsigo,Electronic,1.0,-0.0,8
+Infomap,545,15,Phil Baugh; Bobby & Terry Caraway; Tommy Law,Rock,1.0,-0.0,15
+Infomap,546,15,The Commanders; Doc Bagby's Orchestra; Sugar Chile Robinson,Jazz,0.4444444444444444,1.5304930567574824,9
+Infomap,547,15,Gabor Szabo; Ananda Shankar; Don Sebesky,Jazz,0.5384615384615384,1.2957378005380122,13
+Infomap,548,15,Caterina Valente; The Ramblers; Su Kramer,Pop,0.7692307692307693,0.7793498372920851,13
+Infomap,549,14,Bush; L7; Portishead,Rock,0.7777777777777778,0.7642045065086203,9
+Infomap,550,14,Coely; Senamo; Hamza,Hip Hop,0.9285714285714286,0.37123232664087563,14
+Infomap,551,14,The Supremes; Big John Greer; Pretty Boy,Blues,0.8461538461538461,0.6193821946787638,13
+Infomap,552,14,Jeff Mills; Surgeon; Robert Hood,Electronic,1.0,-0.0,14
+Infomap,553,14,Fierce Atmospheres; Charlie Bonnet III; Erling Solem,Rock,1.0,-0.0,14
+Infomap,554,14,Davy DMX; Peanut Butter Wolf; Ozomatli,Hip Hop,0.7857142857142857,0.74959525725948,14
+Infomap,555,14,AEON ZEN; Gandalf's Fist; Panic Room,Rock,1.0,-0.0,14
+Infomap,556,14,"Huggins & Phillips Sacred Harp Singers; Denson's Sacred Harp Singers Of Arley, Alabama; Denson-Parris Sacred Harp Singers","Folk, World, & Country",1.0,-0.0,14
+Infomap,557,14,City Of Birmingham Symphony Orchestra; Baddiel & Skinner; Monty Python,Pop,0.8181818181818182,0.8658566174572235,11
+Infomap,558,14,Ragz; Mantra; Lady M,,,,0
+Infomap,559,14,Amin PaYnE; Ben Jamin; Nahm-Sayn,Hip Hop,1.0,-0.0,1
+Infomap,560,14,The Candela All-Stars; Courtney John; Gente De Zona,Reggae,0.5,2.0,8
+Infomap,561,14,The Owl Service; Venereum Arvum; Xenis Emputae Travelling Band,"Folk, World, & Country",1.0,-0.0,4
+Infomap,562,14,Freedom; Valérie Lagrange; Areski - Brigitte Fontaine,Rock,0.9285714285714286,0.37123232664087563,14
+Infomap,563,14,Green Velvet; Reese & Santonio; Raúl Orellana,Electronic,1.0,-0.0,14
+Infomap,564,14,Brave New World; Rocky & The Riddlers; Tom Thumb & The Casuals,Rock,1.0,-0.0,14
+Infomap,565,14,Lalo Schifrin; Gary McFarland; Melvin Van Peebles,Jazz,0.8333333333333334,0.6500224216483541,12
+Infomap,566,14,Charta 77; Troublemakers; Coca Carola,Rock,1.0,-0.0,13
+Infomap,567,14,K.C. White; Love Joys; African Jamaicans,Reggae,1.0,-0.0,14
+Infomap,568,14,Leon Thomas; Bob Thiele Emergency; Harold Alexander,Jazz,0.9,0.4689955935892812,10
+Infomap,569,14,Chairmen Of The Board; Laura Lee; Honey Cone,Funk / Soul,1.0,-0.0,14
+Infomap,570,14,Tracy Pendarvis; Clyde Moody; Brenda Burns,"Folk, World, & Country",1.0,-0.0,14
+Infomap,571,14,Heikki Sarmanto; Marc Jordan; Faragher Bros,Pop,0.75,0.8112781244591328,4
+Infomap,572,14,Tom Robinson; Charlie Murphy; Blackberri,Pop,1.0,-0.0,1
+Infomap,573,14,Discipline; Right Direction; Madball,Rock,1.0,-0.0,14
+Infomap,574,14,Unidades; Madera De Ciprés; Xetxu,Rock,1.0,-0.0,10
+Infomap,575,14,David Byrne; Susana Baca; Cecilia Barraza,Electronic,0.5,1.0,2
+Infomap,576,14,Tomoyasu Hotei; Michael Andrews; Pascal Rogé,Pop,0.6,1.295461844238322,10
+Infomap,577,14,Dorsey Burnette; Rhythm Kings; Merle Kilgore,Rock,0.7,1.1567796494470395,10
+Infomap,578,14,Dee Mullins; Linda Martell; James O'Gwynn,"Folk, World, & Country",0.9285714285714286,0.37123232664087563,14
+Infomap,579,13,JD-Kid; A.B; Transcend,Electronic,1.0,-0.0,13
+Infomap,580,13,Deutsch Amerikanische Freundschaft; BeNe GeSSeRiT; Plus Instruments,Electronic,1.0,-0.0,13
+Infomap,581,13,Luke; Poison Clan; 69 Boyz,Hip Hop,1.0,-0.0,13
+Infomap,582,13,Buzz Clifford; Cheryle Thompson; The Expresso's,Rock,0.6,1.3709505944546687,5
+Infomap,583,13,Rick Wakeman; Peter Banks; Steve Howe,Rock,0.9090909090909091,0.4394969869215134,11
+Infomap,584,13,Shira Small; Barbara Sipple; Judy Kelly,Rock,0.75,0.8112781244591328,4
+Infomap,585,13,Серёга; Greens Keepers; Munga,Funk / Soul,0.5555555555555556,1.8799649487271108,9
+Infomap,586,13,Eddie Cooley; Rudy Ray Moore; Allen Page,Rock,0.2857142857142857,1.950212064914747,7
+Infomap,587,13,13th Floor Elevators; Daniel Johnston; Red Krayola,Rock,0.8333333333333334,0.6500224216483541,12
+Infomap,588,13,Stephen Cohen; Dwayne Cannan; Dan Lambert,"Folk, World, & Country",0.6666666666666666,0.9182958340544896,3
+Infomap,589,13,Arthur Alexander; Screaming Lord Sutch And The Savages; The Spades,Funk / Soul,0.45454545454545453,1.4949188482339508,11
+Infomap,590,13,The Waitresses; Gavin James; Nicole Atkins,Pop,0.5714285714285714,0.9852281360342515,7
+Infomap,591,13,Kazam; Honshu Lo fi; Schmiddunsk,Hip Hop,0.6666666666666666,0.9182958340544896,3
+Infomap,592,13,Pieces Of A Dream; Spyro Gyra; Billy Cobham,Jazz,0.8333333333333334,0.8166890883150209,12
+Infomap,593,13,Aura Urziceanu; John Pizzarelli; Cvartetul De Jazz Paul Weiner,Jazz,0.8888888888888888,0.5032583347756457,9
+Infomap,594,13,Jakes; Top Cat; Tenor Fly,Electronic,0.75,0.8112781244591328,8
+Infomap,595,13,Chichi Peralta; Son Familia; E.T. Mensah,"Folk, World, & Country",0.75,0.8112781244591328,12
+Infomap,596,13,Swing Republic; Jem Stone; DJ Disse,Electronic,0.75,0.8112781244591328,4
+Infomap,597,13,Blitzen Trapper; Band Of Horses; Bat For Lashes,Rock,1.0,-0.0,12
+Infomap,598,13,The Phipps Family; Richard Miller; The Swanee River Boys,"Folk, World, & Country",1.0,-0.0,13
+Infomap,599,13,Superfunk; Moca; Sunkids,Electronic,0.9230769230769231,0.39124356362925566,13
+Infomap,600,13,Moneda Dura; Sola Rosa; Jontre,Latin,0.625,1.5487949406953985,8
+Infomap,601,13,Igor Wakhévitch; Lard Free; Horrific Child,Pop,0.5,1.5,4
+Infomap,602,13,DJ Coone; DJ Greg C; Q-ic & Ghost,Electronic,1.0,-0.0,13
+Infomap,603,13,Vernon Green; Don Cole; The Storey Sisters,Rock,0.8181818181818182,0.8658566174572235,11
+Infomap,604,13,Concentus Musicus Wien; Thomas Hampson; Chanticleer,Classical,1.0,-0.0,13
+Infomap,605,13,Billy Grammer; Luther Johnson; Paul Williams And His Band,Blues,0.6,1.3709505944546687,5
+Infomap,606,13,I:Cube; War; Joakim,Electronic,0.9230769230769231,0.39124356362925566,13
+Infomap,607,13,Mary & David; Sam McLoughlin; Rob St John,"Folk, World, & Country",0.9090909090909091,0.4394969869215134,11
+Infomap,608,13,Louisiana Red; Bach Yen; Curley & The Jades,Blues,0.8333333333333334,0.6500224216483541,6
+Infomap,609,13,Wilbert Harrison; Jack Parker; Johnny Wright,Blues,0.9230769230769231,0.39124356362925566,13
+Infomap,610,13,Las Manos De Filippi; Los Chalanes Del Amor; Sourtimes,Reggae,1.0,-0.0,1
+Infomap,611,13,Katalyst; Dynamo Productions; The Superfreaks,Electronic,0.9230769230769231,0.39124356362925566,13
+Infomap,612,12,Amber Rubarth; Ketil Bjørnstad; The New Appalachians,Jazz,1.0,-0.0,4
+Infomap,613,12,Kurd Maverick; Hott 22; Paul Gardner,Electronic,1.0,-0.0,12
+Infomap,614,12,Chris Carter; Smoke Fairies; Hannah Peel,Electronic,0.5,1.0,12
+Infomap,615,12,The Monty Alexander Trio; Buddy Tate; David Piltch,Jazz,1.0,-0.0,3
+Infomap,616,12,Astra; Ulver; Three Trapped Tigers,Rock,1.0,-0.0,12
+Infomap,617,12,The Green Kingdom; Off The Sky; Olan Mill,Electronic,1.0,-0.0,5
+Infomap,618,12,ASC; Sam KDC; Method One,Electronic,1.0,-0.0,12
+Infomap,619,12,Verney 1826; TSIDMZ; Waffenruhe,,,,0
+Infomap,620,12,The Scouts; The Instrumentals; The Untouchables,Rock,0.8,0.9219280948873623,10
+Infomap,621,12,Lalo Guerrero Y Sus Cinco Lobos; Don Tosti Y Su Conjunto; Hermanos Yáñez,Latin,0.9166666666666666,0.41381685030363374,12
+Infomap,622,12,Lou Christie; The Scholars Baroque Ensemble; Julie Delpy,Rock,0.6363636363636364,1.2406705316766884,11
+Infomap,623,12,Valerie June; Neil Young; Allison Russell,"Folk, World, & Country",0.5714285714285714,1.3787834934861753,7
+Infomap,624,12,Jimmy Little; Lucky Starr; Maisie Kelly,"Folk, World, & Country",0.5454545454545454,0.9940302114769565,11
+Infomap,625,12,A Girl Called Eddy; Life In Sweatpants; Beach Tiger,Pop,0.6666666666666666,0.9182958340544896,3
+Infomap,626,12,Agnetha Fältskog; B. A. Robertson; Rockrosinen & Pølseenderne,Pop,0.8,0.7219280948873623,5
+Infomap,627,12,Joshua Moses; Talisman; Restriction,Reggae,1.0,-0.0,12
+Infomap,628,12,Enrico Rava; Enrico Pieranunzi; Danilo Rea,Jazz,1.0,-0.0,10
+Infomap,629,12,Ranil Y Su Conjunto Tropical; Conjunto Miel; Grupo Santa Fe,Latin,1.0,-0.0,3
+Infomap,630,12,Charlie Williams; Jack Morris; Whitey Pullen,"Folk, World, & Country",0.8,0.7219280948873623,5
+Infomap,631,12,Nelson Y Sus Estrellas; La Retreta Mayor; Grupo Almendra,Latin,1.0,-0.0,2
+Infomap,632,12,Claudja Barry; Slick; Who's Who,Funk / Soul,1.0,-0.0,8
+Infomap,633,12,Marion Black; Ronnie Taylor; The Capsoul Group,Funk / Soul,1.0,-0.0,12
+Infomap,634,12,Eloise Laws; The Moments; Gloria Edwards,Funk / Soul,1.0,-0.0,12
+Infomap,635,12,Jody Bernal; Choco Bon; Ricardo,Pop,0.375,1.9056390622295665,8
+Infomap,636,12,De Agena's; Quintus; de four tak,"Folk, World, & Country",0.6666666666666666,0.9182958340544896,3
+Infomap,637,12,Heiko Laux; Alexander Kowalski; Double X,Electronic,1.0,-0.0,12
+Infomap,638,11,Beck; Eagle-Eye Cherry; James Blood Ulmer,Rock,0.4,1.7219280948873623,10
+Infomap,639,11,"""Fast"" Eddie Smith; Tyree Cooper; The Children",Electronic,1.0,-0.0,11
+Infomap,640,11,Rita Redshoes; Clã; Mazgani,Pop,1.0,-0.0,8
+Infomap,641,11,Gipsy Kings; Scarlett Johansson; Nick Kroll,Pop,1.0,-0.0,4
+Infomap,642,11,Yuksek; L'impératrice; Jean Tonique,Electronic,1.0,-0.0,7
+Infomap,643,11,The Graham Bond Organization; The Plebs; The Birds,Rock,0.9,0.4689955935892812,10
+Infomap,644,11,Belle Perez; Eva De Roovere; Sioen,Pop,0.7777777777777778,0.9864267287308424,9
+Infomap,645,11,Kanui & Lula; Kane's Hawaiians; Jim & Bob,"Folk, World, & Country",1.0,-0.0,10
+Infomap,646,11,Massada; Juan Carlos Caceres; Sapo,Latin,0.3333333333333333,1.8910611120726526,9
+Infomap,647,11,Richard Hayes; Larry Hall; Bill Shaw,"Folk, World, & Country",1.0,-0.0,2
+Infomap,648,11,Tony D; Alpa Gun; FreddyCool,Hip Hop,1.0,-0.0,11
+Infomap,649,11,Alva Noto; Swayzak; Snd,Electronic,1.0,-0.0,11
+Infomap,650,11,Charlie Drake; Rolf Harris; Mandy Miller,Classical,0.7777777777777778,0.7642045065086203,9
+Infomap,651,11,Abdala Moraba; Eliasi Hinavako; Derness Razafimalialiatratra,"Folk, World, & Country",1.0,-0.0,11
+Infomap,652,11,Creations Unlimited; The Young Senators; Swithold,Funk / Soul,1.0,-0.0,11
+Infomap,653,11,The Values; Rhoda Dakar; Nick Welsh,Rock,0.5,1.0,2
+Infomap,654,11,Studio Apartment; Jazztronik; Jet Set Productions,Electronic,1.0,-0.0,5
+Infomap,655,11,Kammerflimmer Kollektief; Rechenzentrum; Jan Jelinek,Electronic,1.0,-0.0,11
+Infomap,656,11,The Cougars; Mighty Pope; Lloyd Delpratt,Reggae,0.5,1.0,4
+Infomap,657,11,The Counts; Alan Tew; The Dave Myers Effect,Funk / Soul,0.8571428571428571,0.5916727785823275,7
+Infomap,658,11,The Deadbeats; Randoms; X,Rock,1.0,-0.0,11
+Infomap,659,11,Rosalía; Abraham Mateo; Lola Indigo,Latin,1.0,-0.0,5
+Infomap,660,11,Joe Weaver & His Blue Notes; Baby Boy Warren; Eddie Burns,Blues,1.0,-0.0,11
+Infomap,661,11,Félix Baloy; Rene Ferrer; Lena Ferrer,"Folk, World, & Country",0.8181818181818182,0.6840384356390417,11
+Infomap,662,11,Velvet; Piotta; DJ Francesco,Pop,0.9090909090909091,0.4394969869215134,11
+Infomap,663,11,Muchos Plus; El Cid; Gerard Browne,Funk / Soul,1.0,-0.0,3
+Infomap,664,11,Heartthrob; Marc Houle; Mathew Jonson,Electronic,1.0,-0.0,11
+Infomap,665,11,Michael Katon; Carl Verheyen; Rob Tognoni,Rock,0.5,1.5,4
+Infomap,666,11,Batsumi; The Heshoo Beshoo Group; Chris Schilder Quartet,Jazz,1.0,-0.0,11
+Infomap,667,11,Bluekilla; The Busters; Skaos,Reggae,1.0,-0.0,8
+Infomap,668,10,Robbie Hill's Family Affair; Ron Buford; Patrinell Staten,Funk / Soul,1.0,-0.0,10
+Infomap,669,10,Hank Crawford; Young Holt Unlimited; Herb Geller,Funk / Soul,0.6666666666666666,0.9182958340544896,6
+Infomap,670,10,John Wiese; Daniel Menche; Pain Jerk,Electronic,1.0,-0.0,10
+Infomap,671,10,Jeremy Summerly; Oxford Camerata; Michael Posch,Classical,1.0,-0.0,10
+Infomap,672,10,E-Rocker; Electrodefender; Audio Sonic Crew,Hip Hop,1.0,-0.0,6
+Infomap,673,10,Capital Letters; Black Symbol; Mystic Foundation,Reggae,1.0,-0.0,10
+Infomap,674,10,Burnin Red Ivanhoe; Beefeaters; Culpeper's Orchard,Rock,0.9,0.4689955935892812,10
+Infomap,675,10,Claire Hamilton; Moses Wiggins; Daniel James,"Folk, World, & Country",1.0,-0.0,10
+Infomap,676,10,Joe Ely; Ray Wylie Hubbard; Rosie Flores,"Folk, World, & Country",0.8888888888888888,0.5032583347756457,9
+Infomap,677,10,Maurice El Medioni; Roberto Juan Rodriguez; Hijaz,"Folk, World, & Country",1.0,-0.0,7
+Infomap,678,10,Chano Domínguez; Agustín Carbonell; Carlos Piñana,Jazz,1.0,-0.0,7
+Infomap,679,10,Al Kapone; E-40; O.Z.,Hip Hop,1.0,-0.0,10
+Infomap,680,10,Eden Synthetic Corps; Faderhead; X-RX,Electronic,1.0,-0.0,10
+Infomap,681,10,Maria Kalaniemi; Värttinä; Annbjørg Lien,"Folk, World, & Country",1.0,-0.0,10
+Infomap,682,10,Grandmaster Melle Mel & The Furious Five; Juicy; Cindy Mizelle,Hip Hop,0.5,1.5,4
+Infomap,683,10,Νίκος Ξυδάκης; Σωκράτης Μάλαμας; Παντελής Θαλασσινός,"Folk, World, & Country",1.0,-0.0,10
+Infomap,684,10,Yoann Garel; Jalaapeno; Idyllyn,Electronic,0.8,0.9219280948873623,10
+Infomap,685,10,Dr. Horse; Johnnie Morisette; Bob And Lucille,Rock,0.4,1.5219280948873621,5
+Infomap,686,10,Premiata Forneria Marconi; Il Balletto Di Bronzo; Jumbo,Rock,0.8571428571428571,0.5916727785823275,7
+Infomap,687,10,Semisonic; Save Ferris; Brick,Rock,0.6,0.9709505944546686,5
+Infomap,688,10,Samuel E. Wright; Brad Kane; Lea Salonga,Pop,0.875,0.5435644431995964,8
+Infomap,689,10,KID606; Sutekh; Secondo,Electronic,1.0,-0.0,10
+Infomap,690,10,Apocalyptica; Wiener Symphoniker; The Prague Symphony Orchestra,Classical,0.8,0.7219280948873623,10
+Infomap,691,10,Nuria Feliu; Lita Torelló; Jacinta,,,,0
+Infomap,692,10,El Boy; Gus Derse And The Kili Jacks; The Twin Tunes,Jazz,0.25,2.0,4
+Infomap,693,10,Afro 70 Band; The Yahoos Band; Hafusa Abasi,"Folk, World, & Country",1.0,-0.0,10
+Infomap,694,10,J.K.; Lethal; Nacho Division,Electronic,1.0,-0.0,10
+Infomap,695,10,Peter Alexander; Fritz Pauer; Bill Ramsey,Pop,0.625,0.954434002924965,8
+Infomap,696,10,Throwdown; A Life Once Lost; Poison The Well,Rock,1.0,-0.0,10
+Infomap,697,10,Dabrye; Matthew Dear; Deastro,Electronic,1.0,-0.0,7
+Infomap,698,10,Los Stop; Sonia; Las Chic,Rock,0.7142857142857143,0.863120568566631,7
+Infomap,699,10,Conjunto Mindelo; Agrupamento Da Ilha; Conjunto Equador,,,,0
+Infomap,700,10,"Son Palenque; Justo Valdez; Jose Antonio Torres Solis ""Gualajo""",Latin,0.75,0.8112781244591328,4
+Infomap,701,10,Los Tennyson; Los Grillos; Los Dalton's,,,,0
+Infomap,702,9,The Castaways; Stretch; Skanga,Rock,0.5,1.5,4
+Infomap,703,9,Ranking Ann; Sgt. Pepper; Davina Stone,Reggae,1.0,-0.0,9
+Infomap,704,9,Woolfy vs Projections; John Talabot; Pollyester,Electronic,1.0,-0.0,9
+Infomap,705,9,Eric Gales; Sounds Of Blackness; Bootsy Collins,Funk / Soul,0.5,1.4591479170272448,6
+Infomap,706,9,Black Star Riders; Richard Barbieri; Airbourne,Rock,1.0,-0.0,9
+Infomap,707,9,Shena; Little Boots; Sound Of Soho,Electronic,1.0,-0.0,9
+Infomap,708,9,Al Casey; Teddy McRae Orchestra; Teddy McRae,Rock,0.75,1.061278124459133,8
+Infomap,709,9,The King Of Luxembourg; Louis Philippe; Bertrand Burgalat,Pop,0.4444444444444444,1.7527152789797045,9
+Infomap,710,9,Gabriel And The Angels; Hugh Barrett & The Victors; Babs Gonzales,Rock,0.75,1.061278124459133,8
+Infomap,711,9,Parliament; Jay & The Americans; Looking Glass,Funk / Soul,0.5555555555555556,1.3516441151533922,9
+Infomap,712,9,Vanilla Fudge; Roy Head; The Village Callers,Rock,0.75,0.8112781244591328,8
+Infomap,713,9,The English Baroque Soloists; The Amsterdam Baroque Orchestra And Choir; Ton Koopman,Classical,1.0,-0.0,9
+Infomap,714,9,Luni Coleone; I-Rocc; Ecay Uno,Hip Hop,1.0,-0.0,9
+Infomap,715,9,Frank Biazzi; Max Walder; Manu Kenton,Electronic,1.0,-0.0,9
+Infomap,716,9,Souvenir; Humanoid; Ama,Pop,1.0,-0.0,9
+Infomap,717,9,J.B. Hutto & The Hawks; Junior Wells' Chicago Blues Band; Big Walter Horton's Blues Harp Band,Blues,1.0,-0.0,9
+Infomap,718,9,Recloose; Thief; Stee Downes,Electronic,0.8571428571428571,0.5916727785823275,7
+Infomap,719,9,The Family Choice; Sweet Lady; Latisha,Reggae,1.0,-0.0,4
+Infomap,720,9,The Cynics; The Tell-Tale Hearts; Things,Rock,1.0,-0.0,9
+Infomap,721,9,Blaze; Harley & Muscle; Duquee Braun,Electronic,1.0,-0.0,9
+Infomap,722,9,Brothers Johnson; Bloodstone; Pam Grier,Funk / Soul,1.0,-0.0,7
+Infomap,723,9,Blame; Digital; Commix,Electronic,1.0,-0.0,9
+Infomap,724,9,King Britt; Vikter Duplaix; Sylk 130,Electronic,0.5714285714285714,1.3787834934861753,7
+Infomap,725,9,La Maison; 2+2=5; Oh Oh Art,Rock,0.8888888888888888,0.5032583347756457,9
+Infomap,726,9,Jackie Stoudemire; Fabulous 3 MCs; Magnetism,Funk / Soul,1.0,-0.0,8
+Infomap,727,9,Kadavar; Jonas Lindberg & The Other Side; Flame Dream,Rock,1.0,-0.0,3
+Infomap,728,9,Sister O. M. Terrell; The Anglin Brothers; Blind Roosevelt Graves,Blues,0.6666666666666666,0.9182958340544896,3
+Infomap,729,9,Black Ivory; Jonathan Butler; Krystol,Jazz,0.5,1.0,4
+Infomap,730,9,Mats Gustafsson; Joe McPhee; Peter Brötzmann Chicago Tentet,Jazz,0.8333333333333334,0.6500224216483541,6
+Infomap,731,9,Στέλιος Καζαντζίδης; Καίτη Γκρέυ; Λίτσα Διαμάντη,"Folk, World, & Country",1.0,-0.0,9
+Infomap,732,9,Ψαραντώνης; Kristi Stassinopoulou; Νίκος Παπάζογλου,"Folk, World, & Country",1.0,-0.0,9
+Infomap,733,9,Georges Garvarentz; Luiz Henrique; Nelson Riddle,Jazz,0.7142857142857143,1.1488348542809166,7
+Infomap,734,9,Le Crayon; Dabeull; Kartell,Electronic,1.0,-0.0,3
+Infomap,735,9,Varius Manx; Urszula; Krzysztof Krawczyk,Pop,1.0,-0.0,8
+Infomap,736,9,Tasaday; DDAA; La 1919,Electronic,1.0,-0.0,5
+Infomap,737,9,Sylvia Tella; Lorna Fletcher; Fallon Jennings,Reggae,1.0,-0.0,9
+Infomap,738,9,Roger Damawuzan; Akofa Akoussah; Uhuru Yenzu,"Folk, World, & Country",1.0,-0.0,2
+Infomap,739,9,The Gourds; Neal Casal; Johnny Dowd,"Folk, World, & Country",0.625,0.954434002924965,8
+Infomap,740,9,Belkıs Özener; Öztürk Serengil; Sadri Alışık,Classical,1.0,-0.0,9
+Infomap,741,9,Teresa Cristina; Luísa Maita; Samba Um,Latin,1.0,-0.0,9
+Infomap,742,9,Bah Samba; Jay-J; Physics,Electronic,1.0,-0.0,9
+Infomap,743,8,Gigi Masin; Joan Bibiloni; Suso Sáiz,Electronic,0.75,1.061278124459133,8
+Infomap,744,8,Machito And His Orchestra; Rene Hall Band; Dickie Thompson,Rock,0.3333333333333333,1.584962500721156,3
+Infomap,745,8,Merrell Fankhauser & H.M.S. Bounty; HP Lovecraft; Mortimer,Rock,1.0,-0.0,8
+Infomap,746,8,Oskar Schuster; Alice Baldwin; Hior Chronik,Classical,1.0,-0.0,8
+Infomap,747,8,Boom Pam; Eje Eje; Lior Romano,"Folk, World, & Country",0.5,1.0,4
+Infomap,748,8,We The People; Ronnie Whitehead; Small Paul,Funk / Soul,1.0,-0.0,8
+Infomap,749,8,Sam Lazar; Phil Guilbeau And His Creole Stompers; Larry Frazier,Jazz,1.0,-0.0,8
+Infomap,750,8,Giovanni Girolamo Kapsberger; Vicente Greco; Georges Ivanovitch Gurdjieff,Jazz,0.6666666666666666,0.9182958340544896,3
+Infomap,751,8,Jerry McCain; Tiny Kennedy; Bobo Thomas,Blues,1.0,-0.0,8
+Infomap,752,8,The Jezabels; Bryce Dessner; Plug 2,Rock,1.0,-0.0,5
+Infomap,753,8,The Hellacopters; Sator; The Sewergrooves,Rock,1.0,-0.0,8
+Infomap,754,8,Twizzle; Winston James; Nehemiah Reid All Stars,Reggae,1.0,-0.0,8
+Infomap,755,8,Kevin Yost; Euphonic 7; Sonny Jones,Electronic,1.0,-0.0,1
+Infomap,756,8,Roy Haynes; Buddy Terry; Frank Foster,Jazz,1.0,-0.0,8
+Infomap,757,8,The Mountain Goats; Family Stereo; Alicia Witt,Rock,1.0,-0.0,6
+Infomap,758,8,Les Olivensteins; Warm Gun; Guilty Razors,Rock,1.0,-0.0,8
+Infomap,759,8,Vendemmian; Funhouse; Secret Discovery,Rock,1.0,-0.0,8
+Infomap,760,8,DJ Shadow; Blackalicious; Lyrics Born,Hip Hop,0.875,0.5435644431995964,8
+Infomap,761,8,Orchestra dell'Accademia Nazionale di Santa Cecilia; Jonas Kaufmann; Antonio Pappano,Classical,1.0,-0.0,8
+Infomap,762,8,Jaybird Coleman; Alfred Lewis; DeFord Bailey,Blues,1.0,-0.0,8
+Infomap,763,8,Arne Domnérus; Randy Petersen; Linda Rosenthal,Jazz,0.6,0.9709505944546686,5
+Infomap,764,8,Hoodoo Gurus; Human Nature; Tommy Emmanuel,Pop,0.5,1.7924812503605778,6
+Infomap,765,8,Reflection Eternal; Shabaam Sahdeeq; L-Fudge,Hip Hop,1.0,-0.0,8
+Infomap,766,8,Rufus Wainwright; The Decemberists; The Smithereens,Rock,0.8333333333333334,0.6500224216483541,6
+Infomap,767,8,Alex Kenji; Roy Davis Jr.; Human Life,Electronic,0.875,0.5435644431995964,8
+Infomap,768,8,Sturgill Simpson; Kaleo; Foghat,Rock,0.875,0.5435644431995964,8
+Infomap,769,8,Temples; Sleaford Mods; Wild Beasts,Rock,1.0,-0.0,6
+Infomap,770,8,A Macaca; Peter Power; Thomash,"Folk, World, & Country",0.5,1.0,2
+Infomap,771,8,In Extremo; Haggard; Sarband,Rock,1.0,-0.0,1
+Infomap,772,8,Howe Gelb; Mark Eitzel; M. Ward,Rock,0.75,0.8112781244591328,8
+Infomap,773,8,Krzysztof Penderecki; Elzbieta Sikora; Krzysztof Knittel,Classical,1.0,-0.0,2
+Infomap,774,8,Vono Box; Doktorhokashi; Obadu,,,,0
+Infomap,775,8,2 Brothers On The 4th Floor; The Sing-A-Longs; Youp van 't Hek,Pop,1.0,-0.0,8
+Infomap,776,8,Killer; Faadumo Qaasim; Bakaka Band,Funk / Soul,0.75,0.8112781244591328,8
+Infomap,777,7,Eddie Barclay Et Son Orchestre; Le Quintette Français; Christian Bellest Et Son Orchestre,Jazz,1.0,-0.0,7
+Infomap,778,7,Fred Nøddelund; Tamma; Kjellerrockjazzbandet,Jazz,1.0,-0.0,2
+Infomap,779,7,Marianne Dissard; Françoiz Breut; Fredda,Pop,0.7142857142857143,0.863120568566631,7
+Infomap,780,7,Union Jack; Quietman; Clanger,Electronic,1.0,-0.0,7
+Infomap,781,7,Sean Price; Boot Camp Clik; Buckshot,Hip Hop,1.0,-0.0,7
+Infomap,782,7,Inaya Day; D-Empress; Amber,Electronic,0.5714285714285714,0.9852281360342515,7
+Infomap,783,7,Scanner; CoH; Komet,Electronic,1.0,-0.0,7
+Infomap,784,7,Gabino Pampini; Willie Villegas Y Entre Amigos; La Clave De Londres,Latin,1.0,-0.0,7
+Infomap,785,7,World Party; Me Phi Me; The Juliana Hatfield Three,Rock,0.5,1.0,2
+Infomap,786,7,Mozez; Fragile State; Cutless Quartet,Electronic,1.0,-0.0,6
+Infomap,787,7,The Long Ryders; Redd Kross; Tommy Keene,Rock,1.0,-0.0,7
+Infomap,788,7,Bloody Dead And Sexy; Mephisto Walz; The Deep Eynde,Rock,1.0,-0.0,7
+Infomap,789,7,Boyd Gilmore; Sunny Blair; Drifting Slim,Blues,1.0,-0.0,6
+Infomap,790,7,Metá Metá; Gui Amabis; Graveola,Latin,0.6666666666666666,0.9182958340544896,3
+Infomap,791,7,Ry Cooder; Chikara Tsuzuki; Hello Stranger,Blues,0.5,1.4591479170272448,6
+Infomap,792,7,Alex North; Warren Barker; Leith Stevens,Jazz,0.8571428571428571,0.5916727785823275,7
+Infomap,793,7,Fugee; Softy; Jam'addict,Hip Hop,1.0,-0.0,5
+Infomap,794,7,Maksim; Berre; Aaron Blommaert,,,,0
+Infomap,795,7,Ben Harper; Chris Stills; Sugaray Rayford,Funk / Soul,0.6666666666666666,0.9182958340544896,6
+Infomap,796,7,Mocky; Swirl People; Dirty Minds,Electronic,1.0,-0.0,7
+Infomap,797,7,The Trashmen; Johnny Wright; Nigel Goulding,Rock,0.75,0.8112781244591328,4
+Infomap,798,7,Jazzinho; Guida de Palma; Slope,Latin,0.5,1.0,6
+Infomap,799,7,The Voices; The Enchanters; Bill Darnel,Blues,0.5,1.4591479170272448,6
+Infomap,800,7,Alanis Morissette; Ray LaMontagne; Tamra Keenan,Electronic,0.5,1.5,4
+Infomap,801,7,Powderfinger; Grinspoon; Regurgitator,Rock,1.0,-0.0,7
+Infomap,802,7,Aleister Crowley; Anton LaVey; Psychic TV,Electronic,0.42857142857142855,1.5566567074628228,7
+Infomap,803,7,Steve Bug; Jeff Samuel; Martin Landsky,Electronic,1.0,-0.0,7
+Infomap,804,7,Deep Dish; Dr. Kucho! & Gregor Salto; Erick E,Electronic,1.0,-0.0,7
+Infomap,805,7,TJ Swann; Peewee Mel; Manujothi,Hip Hop,1.0,-0.0,4
+Infomap,806,7,Candy And The Kisses; The Sapphires; Irma & The Fascinators,Funk / Soul,1.0,-0.0,7
+Infomap,807,7,Juventud Tipica '78; Tipica Leal '79; Orquesta La Solucion,Latin,1.0,-0.0,7
+Infomap,808,7,Jimbo Matsumoto; Knowsum; !ngvar,Hip Hop,1.0,-0.0,4
+Infomap,809,7,Francesco Wilking; Larissa Pesch; Gorilla Club,Pop,0.8571428571428571,0.5916727785823275,7
+Infomap,810,7,"Edd ""Kookie"" Byrnes; Sidney And The Chimps; The Legendary Stardust Cowboy",Rock,0.6666666666666666,0.9182958340544896,6
+Infomap,811,7,Lindstrøm; Andre Bratten; Bendik Giske,Electronic,1.0,-0.0,7
+Infomap,812,7,The Creatures; Fockewulf 190; Xenon,Electronic,1.0,-0.0,7
+Infomap,813,7,Los 5 U 4; Amaury Pérez; El Cacique Paraguayo,"Folk, World, & Country",0.6666666666666666,0.9182958340544896,6
+Infomap,814,7,Young Fathers; Half Man Half Biscuit; The Fat White Family,Rock,0.8,0.7219280948873623,5
+Infomap,815,7,Laïs; Madredeus; Mercedes Sosa,"Folk, World, & Country",0.6,1.3709505944546687,5
+Infomap,816,7,The Fisk Jubilee Singers; Dock Reed; Gospel Tones,"Folk, World, & Country",1.0,-0.0,6
+Infomap,817,6,Dolor Meliot; Casimir Létang; Joseph Lacides,"Folk, World, & Country",1.0,-0.0,1
+Infomap,818,6,Asso; Dayton; Rome Jefferies,Funk / Soul,1.0,-0.0,6
+Infomap,819,6,Grupo Vocal Desandann; Grupo Olorún; Lord Nelson,"Folk, World, & Country",1.0,-0.0,6
+Infomap,820,6,Alabama Shakes; The Dead Weather; Django Django,Rock,0.8333333333333334,0.6500224216483541,6
+Infomap,821,6,Laura Marling; Pujol; The Thornbills,"Folk, World, & Country",0.5,1.0,2
+Infomap,822,6,Dee Dee Bridgewater; Andy Palacio; The Garifuna Collective,"Folk, World, & Country",0.5,1.0,6
+Infomap,823,6,Paul Evans And The Curls; Buchanan & Goodman; Larry Verne,Pop,0.8333333333333334,0.6500224216483541,6
+Infomap,824,6,Zendaya; Bella Thorne; Adam Hicks,Pop,1.0,-0.0,6
+Infomap,825,6,Sasha Lopez; Bodybangers; Geo Da Silva,Electronic,1.0,-0.0,6
+Infomap,826,6,Lankum; Sunny War; Jim Ghedi,"Folk, World, & Country",0.5,1.5,4
+Infomap,827,6,FC Kahuna; Lo-Fidelity Allstars; Midfield General,Electronic,1.0,-0.0,6
+Infomap,828,6,Newcleus; Tyrone Brunson; Captain Cee,Electronic,0.6666666666666666,0.9182958340544896,3
+Infomap,829,6,Captain 3 Leg; Wadge; Iron Butter,Rock,1.0,-0.0,6
+Infomap,830,6,Milt Matthews Inc.; The Dorians; Paddy Maguire,Rock,1.0,-0.0,6
+Infomap,831,6,Sir Adrian Boult; Hans Knappertsbusch; Henry Swoboda,Classical,1.0,-0.0,6
+Infomap,832,6,Kabouter Plop; Piet Piraat; Het Huis Anubis,Pop,1.0,-0.0,6
+Infomap,833,6,Kazumoto Endo; Kazuma Kubota; PURGIST,Electronic,1.0,-0.0,6
+Infomap,834,6,Sid Selvidge; Jim Dickinson; Johnny Woods,Blues,0.6666666666666666,0.9182958340544896,6
+Infomap,835,6,The Dream Syndicate; Rain Parade; Naked Prey,Rock,0.8333333333333334,0.6500224216483541,6
+Infomap,836,6,Axelle Red; Hélène Ségara; Damien Sargue,Pop,1.0,-0.0,6
+Infomap,837,6,The Mohawks; Norman T. Washington; Bobby Patterson & The Mustangs,Reggae,0.5,1.0,2
+Infomap,838,6,King Storm; The Steadies; Olly Buck,,,,0
+Infomap,839,6,Silent Servant; Rrose; Ron Morelli,Electronic,1.0,-0.0,6
+Infomap,840,6,Goat; Gnod; White Manna,Rock,1.0,-0.0,6
+Infomap,841,6,Orlando Silva; Francisco Alves; Jacob Do Bandolim,Latin,1.0,-0.0,5
+Infomap,842,6,The Delgados; Laura Cantrell; Urusei Yatsura,Rock,0.8,0.7219280948873623,5
+Infomap,843,6,Ojos de Brujo; Rodrigo Y Gabriela; Mystic Diversions,Latin,0.5,1.4591479170272448,6
+Infomap,844,6,Donna McGhee; Rainbow Brown; Cashmere,Funk / Soul,1.0,-0.0,6
+Infomap,845,6,Vince Guaraldi Trio; Elliott Smith; Quatuor Ysaÿe,Rock,0.5,1.0,2
+Infomap,846,6,Merlene Webber; Leona Collins; Davina Collins,Reggae,1.0,-0.0,6
+Infomap,847,6,Gerd; Claude VonStroke; Anthony Rother,Electronic,1.0,-0.0,6
+Infomap,848,6,Fairfield Parlour; Complex; John Carter,"Folk, World, & Country",0.5,1.4591479170272448,6
+Infomap,849,6,Francis Goya; Trio Hellenique; Bert Kaempfert,Pop,1.0,-0.0,4
+Infomap,850,6,The Dennisons; The Breadcrumbs; Sean Buckley,Rock,1.0,-0.0,4
+Infomap,851,6,Touchstone; Also Eden; Gazpacho,Rock,1.0,-0.0,6
+Infomap,852,6,Blundetto; Anthony Joseph; Patrice,Jazz,0.5,1.5,4
+Infomap,853,6,Puddy Roots; Wayne Palmer; Dave Bailey,Reggae,1.0,-0.0,6
+Infomap,854,6,Cosmin TRG; Phon.o; Benjamin Damage & Doc Daneeka,Electronic,1.0,-0.0,6
+Infomap,855,6,Voice; Fat Freddy's Drop; Ali Harter,Hip Hop,0.6666666666666666,0.9182958340544896,3
+Infomap,856,6,The Briefs; Lucero; Saosin,Rock,1.0,-0.0,6
+Infomap,857,6,Djivan Gasparyan; Harold Budd; Roger Eno,Electronic,0.6666666666666666,0.9182958340544896,6
+Infomap,858,6,Barbara Bonney; Gautier Capuçon; Frank Braley,Classical,1.0,-0.0,6
+Infomap,859,6,Bonnie Dobson; Barbara & Ernie; Linda Perhacs,"Folk, World, & Country",0.6,0.9709505944546686,5
+Infomap,860,5,Aniceto Molina Y Su Conjunto; Catalino De Barranquilla Y Su Combo; Los Trotamundos,Latin,1.0,-0.0,3
+Infomap,861,5,Chicks On Speed; Burnt Friedman & The Nu Dub Players; Dave Clarke,Electronic,1.0,-0.0,4
+Infomap,862,5,The Altons; Los Yesterdays; Thee Sacred Souls,Funk / Soul,1.0,-0.0,5
+Infomap,863,5,Yvonne Chaka Chaka; Johannes Kerkorrel; Busi Mhlongo,"Folk, World, & Country",1.0,-0.0,5
+Infomap,864,5,The Sharmettes; The Shondells; The Contessas,Pop,1.0,-0.0,5
+Infomap,865,5,Los Roller; Los Ros; Rudy Ventura,Funk / Soul,0.6,0.9709505944546686,5
+Infomap,866,5,Elder Charles Beck; Southern Sons; Sister Clara Hudmon,Blues,1.0,-0.0,3
+Infomap,867,5,K-maro; Willy Denzey; Corneille,Pop,0.4,1.5219280948873621,5
+Infomap,868,5,Milton Wright; Leno Phillips; Johnny K,Funk / Soul,1.0,-0.0,5
+Infomap,869,5,Fitz Ambro$e; Bugseed; Ill.Sugi,Hip Hop,1.0,-0.0,5
+Infomap,870,5,Jim Backus; Friend Of Jim Backus; The Aladdins,Pop,0.4,1.5219280948873621,5
+Infomap,871,5,Sanseverino; Jehan; Allain Leprest,Pop,1.0,-0.0,5
+Infomap,872,5,The Bobby Fuller Four; Jarvis Cocker; The Wellingtons,Rock,0.5,1.5,4
+Infomap,873,5,Radioinactive; Subtitle; Ellay Khule,Hip Hop,1.0,-0.0,5
+Infomap,874,5,S.K.T; Seven Davis Jr.; Melé,Electronic,1.0,-0.0,5
+Infomap,875,5,"Hermanos Calatrava; Desmadre 75; Emilio ""El Moro""",Pop,1.0,-0.0,2
+Infomap,876,5,Shudder To Think; Fire Party; Marginal Man,Rock,1.0,-0.0,5
+Infomap,877,5,The Residents; Fred Frith; Renaldo & The Loaf,Rock,0.6666666666666666,0.9182958340544896,3
+Infomap,878,5,Honey Revenge; Rain City Drive; Not Enough Space,Rock,1.0,-0.0,5
+Infomap,879,5,Vivien Vee; Gaznevada; Sylvia Love,Electronic,0.6666666666666666,0.9182958340544896,3
+Infomap,880,5,Redroche; Dave Armstrong; Crazibiza,Electronic,1.0,-0.0,5
+Infomap,881,5,Chuck Ragan; Into It. Over It.; Koji,Rock,1.0,-0.0,5
+Infomap,882,5,Black Tiger; Baze; Bandit,Hip Hop,1.0,-0.0,5
+Infomap,883,5,Instituto; Electronic Band; Chico Correa,Hip Hop,0.6666666666666666,0.9182958340544896,3
+Infomap,884,5,The Valentines; The Birds; The Spektors,Rock,0.8,0.7219280948873623,5
+Infomap,885,5,Arthur Kay & The Originals; Hotknives; The Loafers,Reggae,1.0,-0.0,5
+Infomap,886,5,Pitty; Far From Alaska; Scalene,Latin,1.0,-0.0,1
+Infomap,887,5,The Harmonettes; The Web; Soul Creations,Funk / Soul,1.0,-0.0,1
+Infomap,888,5,George Perkins; The Chocolate Pickles; Black Blood,Funk / Soul,1.0,-0.0,3
+Infomap,889,5,Butterbeans & Susie; Whistling Bob Howe; Frankie Griggs,Blues,1.0,-0.0,5
+Infomap,890,5,Dave Hamilton; Chico And Buddy; Houston Outlaws,Funk / Soul,1.0,-0.0,5
+Infomap,891,5,Rubby Perez; Jossie Esteban; Wilfrido Vargas,Latin,1.0,-0.0,5
+Infomap,892,5,Ryan Bingham; Robert Duvall; Sam Phillips,"Folk, World, & Country",1.0,-0.0,2
+Infomap,893,5,Weems String Band; The Swamp Rooters; Eli Framer,Blues,1.0,-0.0,5
+Infomap,894,5,Supastition; Tonedeff; Pack FM,Hip Hop,1.0,-0.0,5
+Infomap,895,5,DeWolff; Pablo van de Poel; Mitchell Rivers,Rock,1.0,-0.0,2
+Infomap,896,5,Mojo Watson; Little Luther; Blue Charlie,Blues,1.0,-0.0,5
+Infomap,897,5,DJ Deeon; Parris Mitchell; Wax Master Maurice,Electronic,1.0,-0.0,5
+Infomap,898,5,Marc Savoy; Flaco Jimenez; R. Carlos Nakai,"Folk, World, & Country",1.0,-0.0,4
+Infomap,899,5,Goldie Alexander; Pure Energy; Gayle Adams,Funk / Soul,1.0,-0.0,5
+Infomap,900,5,Mighty Mighty; McCarthy; One Thousand Violins,Pop,0.8,0.7219280948873623,5
+Infomap,901,5,Dream Theater; Evidence One; Lion's Share,Rock,1.0,-0.0,5
+Infomap,902,5,Os Ritmistas; Cadu Tenório; Negro Leo,Latin,1.0,-0.0,1
+Infomap,903,5,Ndlovu Brothers; Sample Siroqo; Martindale All Stars,,,,0
+Infomap,904,5,The Family Circle; Tommy McGee; Lynn Williams,Funk / Soul,1.0,-0.0,5
+Infomap,905,5,Steely Dan; Donald Fagen; Elliot Scheiner,Pop,0.5,1.0,2
+Infomap,906,5,Chu Kosaka; Mari Iijima; 二名敦子,Pop,1.0,-0.0,3
+Infomap,907,5,Washboard Pete; Jimmy Butler; The Youngsters,Blues,0.6,0.9709505944546686,5
+Infomap,908,5,Randy & The Radiants; The Jesters; The United Notions,Rock,1.0,-0.0,1
+Infomap,909,5,LØLØ; TX2; Fame On Fire,Rock,1.0,-0.0,5
+Infomap,910,5,"Big Jay Mercer; The Cap-Tans; Marlon ""Madman"" Mitchell And The Rocketeers",Blues,1.0,-0.0,4
+Infomap,911,5,Melissa Steel; Troels Abrahamsen; Audion,Electronic,1.0,-0.0,5
+Infomap,912,5,Brother Dave Gardner; Frankie Stein And His Ghouls; Mike Page,Rock,1.0,-0.0,3
+Infomap,913,4,Rin Ishi; Sheath; Technicyan,Hip Hop,1.0,-0.0,2
+Infomap,914,4,De Rainaldo's; Siska; Cees En Marjan,,,,0
+Infomap,915,4,Maps & Diagrams; Wil Bolton; David Newlyn,Electronic,1.0,-0.0,2
+Infomap,916,4,Johnny Acey; Bob Roubian; Cliffie Stone & Orchestra,Rock,0.5,1.0,4
+Infomap,917,4,Black Machine; Q.Q. Freestyle; Crazy Eddie,Electronic,1.0,-0.0,4
+Infomap,918,4,La Monte Young; Bengt Af Klintberg; Henning Christiansen,Classical,1.0,-0.0,3
+Infomap,919,4,Los Angeles Guitar Quartet; Donald Runnicles; Atlanta Symphony Chorus,Classical,1.0,-0.0,3
+Infomap,920,4,Soap&Skin; Karl Möstl; Mauracher,Pop,0.5,1.5,4
+Infomap,921,4,Ivory; EdOne; Tal Fussman,Electronic,1.0,-0.0,4
+Infomap,922,4,Wolfgang Bernreuther; Yelena Eckemoff; Dominique Fils-Aimé,,,,0
+Infomap,923,4,Kari Bremnes; Knut Reiersrud; Iver Kleive,Pop,0.5,1.0,2
+Infomap,924,4,Lesley Duncan; Polly Perkins; Polly Niles,Pop,0.6666666666666666,0.9182958340544896,3
+Infomap,925,4,Flutlicht; Reverb; DJ Natron,Electronic,1.0,-0.0,4
+Infomap,926,4,Mitski; Anna Calvi; Soccer Mommy,Rock,1.0,-0.0,3
+Infomap,927,4,Smash; Gualberto; Nuevos Tiempos,Latin,1.0,-0.0,1
+Infomap,928,4,Sasaki Hideto - Sekine Toshiyuki Quartet + 1; Makoto Terashita; Miyasaka + 5,Jazz,1.0,-0.0,4
+Infomap,929,4,Eclipse; Torus; Bonsai Kitten,Rock,1.0,-0.0,3
+Infomap,930,4,2Moines; Bass Click; Aelpeacha,Hip Hop,1.0,-0.0,4
+Infomap,931,4,Nortec Collective; Porter; Los Dynamite,Latin,1.0,-0.0,2
+Infomap,932,4,Mount Kimbie; Scuba; Sepalcure,Electronic,1.0,-0.0,4
+Infomap,933,4,Natty; B.Alone; The Sophia Lorenians,Electronic,1.0,-0.0,3
+Infomap,934,4,Jerry Jericho; Doye O'Dell; The Knight Bros.,"Folk, World, & Country",1.0,-0.0,4
+Infomap,935,4,Johnny Rivers; Claudine Clark; Joey Cooper,Rock,0.5,1.0,4
+Infomap,936,4,Ashley's Melody Men; Luke Highnight And His Ozark Strutters; Ilton O. Birkhead,"Folk, World, & Country",1.0,-0.0,4
+Infomap,937,4,Cozz; Lute; Ari Lennox,Hip Hop,1.0,-0.0,4
+Infomap,938,4,Frankie Ruiz; Eddie Santiago; Lalo Rodriguez,Latin,1.0,-0.0,4
+Infomap,939,4,Loren Mazzacane Connors; Bill Nace; Sarah Davachi,Rock,0.6666666666666666,0.9182958340544896,3
+Infomap,940,4,Art Vs. Science; Architecture In Helsinki; The Grates,Pop,0.5,1.0,2
+Infomap,941,4,Santa Hates You; Poisonblack; Rhombus,,,,0
+Infomap,942,4,Kev Brown; Kaimbr; Cy Young,Hip Hop,1.0,-0.0,4
+Infomap,943,4,Simone Jackson; The De Laine Sisters; Candy Sparling,Pop,1.0,-0.0,4
+Infomap,944,4,Dday One; Jahbitat; 40winks,Electronic,0.5,1.0,2
+Infomap,945,4,Renegade; The Grumbleweeds; Puzzle,Rock,1.0,-0.0,4
+Infomap,946,4,Mark Olson; Victoria Williams; The Clientele,"Folk, World, & Country",0.5,1.0,4
+Infomap,947,4,Bonafide; Five Fifteen; Astral Doors,Rock,1.0,-0.0,4
+Infomap,948,4,Tim Hagans; Jimi Tunnell; Phil Perry,Jazz,1.0,-0.0,4
+Infomap,949,4,Ole Paus; Maria Solheim; Bjørn Eidsvåg,Pop,1.0,-0.0,4
+Infomap,950,4,Los Locos; Cecilia Gayle; La Fuertezza,Latin,1.0,-0.0,3
+Infomap,951,4,Philip Catherine; Bobby Jaspar; René Thomas,Jazz,1.0,-0.0,4
+Infomap,952,4,Brenda George; Joe Houston; Preston Epps,Funk / Soul,0.75,0.8112781244591328,4
+Infomap,953,4,Rough Silk; Spiral Tower; Custard,Rock,1.0,-0.0,4
+Infomap,954,4,Hank Jacobs; Bobby Jenkins And His Quartet; The Rhoda Scott Trio,Funk / Soul,1.0,-0.0,1
+Infomap,955,4,Atrox; Viron; Rasthof Dachau,Electronic,1.0,-0.0,4
+Infomap,956,4,Chakra; I.Zen; Infected Mushroom,Electronic,1.0,-0.0,4
+Infomap,957,4,Som Orlando Silveira; Hot Stuff Band; Aquarius Band,Funk / Soul,1.0,-0.0,4
+Infomap,958,4,Tala André Marie; Kemayo; Jake Sollo,Funk / Soul,0.6666666666666666,0.9182958340544896,3
+Infomap,959,4,The Churchmice; The Bachs; The Savages,Rock,1.0,-0.0,4
+Infomap,960,4,Zac Brown Band; Levi Lowrey; Sonia Leigh,"Folk, World, & Country",1.0,-0.0,4
+Infomap,961,4,Servi; Key; Julius Krebs,Electronic,1.0,-0.0,4
+Infomap,962,4,Kettcar; Dredg; The Notwist,Rock,0.6666666666666666,0.9182958340544896,3
+Infomap,963,4,Roger Wickham; Nat Birchall; Makaya McCraven,Jazz,1.0,-0.0,4
+Infomap,964,4,Worakls; N'to; Joachim Pastor,Electronic,1.0,-0.0,4
+Infomap,965,4,David Crosby; Son Volt; Shannon And The Clams,Rock,0.6666666666666666,0.9182958340544896,3
+Infomap,966,4,Jack Johnson; Zach Gill; Mason Jennings,Rock,1.0,-0.0,4
+Infomap,967,4,Pete Philly; Raymzter; Terilekst,Hip Hop,1.0,-0.0,4
+Infomap,968,4,Walter Jackson; Paris; Manchild,Funk / Soul,1.0,-0.0,4
+Infomap,969,4,Thomas Brinkmann; Twerk; Håkan Lidbo,Electronic,1.0,-0.0,4
+Infomap,970,4,Laurent Wolf; Jean-Claude Ades; Terri Bjerre,Electronic,1.0,-0.0,4
+Infomap,971,4,"Alfredo ""Chocolate"" Armenteros; Rey Roig Y Su Sensación; Los Jimaguas",Latin,1.0,-0.0,4
+Infomap,972,4,Joshua Williams; Dane Rumble; Kids Of 88,Rock,1.0,-0.0,1
+Infomap,973,4,Noir; Hanson; Demon Fuzz,Rock,1.0,-0.0,2
+Infomap,974,4,Agnès Bihl; Olivia Ruiz; Yves Jamait,Pop,0.6666666666666666,0.9182958340544896,3
+Infomap,975,4,Jimmy LaFave; Guy Davis; Ray Bonneville,"Folk, World, & Country",1.0,-0.0,4
+Infomap,976,4,Max Dean; Locky; Levi Heron,Electronic,1.0,-0.0,4
+Infomap,977,4,The Roland Shaw Orchestra; Ken Woodman; Ronnie Aldrich,Pop,1.0,-0.0,2
+Infomap,978,4,Tonhalle-Orchester Zürich; Amandine Beyer; Harriet Krijgh,Classical,1.0,-0.0,4
+Infomap,979,3,Paul Butterfield; Giants; Babatunde Olatunji,Blues,1.0,-0.0,1
+Infomap,980,3,United Peace Voices; The Easy Access Orchestra; Clan Greco,,,,0
+Infomap,981,3,The Helio Sequence; The Thermals; Lackthereof,Rock,0.6666666666666666,0.9182958340544896,3
+Infomap,982,3,Silent Force; Edenbridge; Domine,Rock,1.0,-0.0,3
+Infomap,983,3,Tamara Walker; Rare Blend; Mary Griffin,,,,0
+Infomap,984,3,Louis Jones; Bobby Scott Orchestra; Harvey Scales & The Seven Sounds,Funk / Soul,1.0,-0.0,3
+Infomap,985,3,Laith Al-Deen; Glashaus; Rapsoul,Pop,1.0,-0.0,3
+Infomap,986,3,Vanessa Freeman; Mustang; Kaidi Tatham,Electronic,1.0,-0.0,3
+Infomap,987,3,Son Mieux; S10; Goldband,Pop,1.0,-0.0,3
+Infomap,988,3,Natural Born Deejays; Persistence Of Vision; Joachim J,Electronic,1.0,-0.0,3
+Infomap,989,3,Miles Grayson; Lorenzo Holden; The Eternal Flames,Funk / Soul,1.0,-0.0,3
+Infomap,990,3,Ben Rainey; Sammy Porter; Lewis Roper,Electronic,1.0,-0.0,3
+Infomap,991,3,Cud; The Hollow Men; Bridewell Taxis,Rock,0.6666666666666666,0.9182958340544896,3
+Infomap,992,3,The Tiffanys; The Teardrops; The Satisfactions,Rock,0.6666666666666666,0.9182958340544896,3
+Infomap,993,3,Mitchel Musso; Vanessa Hudgens; Hannah Montana,Pop,1.0,-0.0,3
+Infomap,994,3,Painel De Controle; Rabo De Saia; Cristina Camargo,,,,0
+Infomap,995,3,Sharada House Gang; Atahualpa; Sax Concept,Electronic,1.0,-0.0,3
+Infomap,996,3,Gus Backus; Martino's; Duo California,Pop,1.0,-0.0,1
+Infomap,997,3,Bobbie Houston; Gilles Rivard; Gene Lawrence,,,,0
+Infomap,998,3,John Fogerty; The Mother Truckers; Joe Perry,"Folk, World, & Country",0.3333333333333333,1.584962500721156,3
+Infomap,999,3,The Calvaes; Gloria Irving; Brice Coefield,Funk / Soul,1.0,-0.0,2
+Infomap,1000,3,Milton Rogers And His Orchestra; Van Alexander And His Orchestra; Carol Jarvis,Pop,0.6666666666666666,0.9182958340544896,3
+Infomap,1001,3,Jiggy Djé; Kiddo Cee; Nina,Hip Hop,1.0,-0.0,3
+Infomap,1002,3,MYNC Project; Andrew Roachford; Carl Kennedy,Electronic,1.0,-0.0,3
+Infomap,1003,3,Ane Brun; Sóley; Teitur,"Folk, World, & Country",0.5,1.0,2
+Infomap,1004,3,Clap Your Hands Say Yeah; Test Icicles; The Long Blondes,Rock,1.0,-0.0,3
+Infomap,1005,3,John Arnold; Rich Medina; Kenny Larkin,Electronic,1.0,-0.0,3
+Infomap,1006,3,Beat Master Clay D.; Prince Rahiem; MC Cool Rock & MC Chaszy Chess,Hip Hop,1.0,-0.0,3
+Infomap,1007,3,Ch!pz; EliZe; Speedy,Pop,1.0,-0.0,3
+Infomap,1008,3,Xiu Xiu; Semiautomatic; Young People,Rock,1.0,-0.0,3
+Infomap,1009,3,Peter Gelderblom; MC Pryme; Patrick Jumpen,Electronic,1.0,-0.0,3
+Infomap,1010,3,Marshall Crenshaw; Candy; The Flashcubes,,,,0
+Infomap,1011,3,Shawn Lee's Ping Pong Orchestra; Jed And Lucia; The Echocentrics,Electronic,1.0,-0.0,3
+Infomap,1012,3,Eddy Louiss; Daniel Humair; Jean-Luc Ponty,Jazz,1.0,-0.0,3
+Infomap,1013,3,Nick Cave; Frank Black; William S. Burroughs,Rock,1.0,-0.0,3
+Infomap,1014,3,Stephen Mallinder; Haiku Salut; Lonelady,Electronic,1.0,-0.0,3
+Infomap,1015,3,Colonel Red; Jean Jacques Smoothie; Tara Busch,Electronic,1.0,-0.0,3
+Infomap,1016,3,Jazzy Dee; Michael Lovesmith; Private Joy,Electronic,1.0,-0.0,1
+Infomap,1017,3,Area; Bel Canto; This Ascension,Rock,1.0,-0.0,3
+Infomap,1018,3,Yo Gotti; Eightball; Bushwick Bill,Hip Hop,1.0,-0.0,3
+Infomap,1019,3,Let's Active; Dwight Twilley; The Pursuit Of Happiness,,,,0
+Infomap,1020,3,Tapps; Lime; Astaire,Electronic,1.0,-0.0,3
+Infomap,1021,3,Jim Capaldi; Steve Gibbons; Dave Morgan,Rock,1.0,-0.0,3
+Infomap,1022,3,Tender Slim; Willie King; The Sly Fox,Blues,1.0,-0.0,3
+Infomap,1023,3,Ronnie Hawkins; Jimmy Bowen; The Hawks,Blues,0.5,1.0,2
+Infomap,1024,3,3 Phase; DJ I.C.O.N.; Dr. Motte,Electronic,1.0,-0.0,3
+Infomap,1025,3,Rita Reys; The Wessel Ilcken Combo; Tony Vos Quartet,Jazz,1.0,-0.0,3
+Infomap,1026,3,JamX & De Leon; Das Licht; Tom Wax,Electronic,1.0,-0.0,3
+Infomap,1027,3,The Regents; Buddy Britten; Carter-Lewis & The Southerners,Rock,1.0,-0.0,3
+Infomap,1028,3,Pandit Shiv Kumar Sharma; Brij Bhushan Kabra; Hariprasad Chaurasia,"Folk, World, & Country",1.0,-0.0,3
+Infomap,1029,3,Kaysee; Lucien Foort; Carl Hanaghan,Electronic,1.0,-0.0,3
+Infomap,1030,3,Dominik Eulberg; Phonique; Gabriel Ananda,Electronic,1.0,-0.0,3
+Infomap,1031,3,The Har-You Percussion Group; Francisco Aguabella; The Pharaohs,Funk / Soul,1.0,-0.0,2
+Infomap,1032,3,Motor City Drum Ensemble; Move D; Marcus Worgull,Electronic,1.0,-0.0,3
+Infomap,1033,3,Umbra Et Imago; The Dead End Guys; Tying Tiffany,Rock,1.0,-0.0,1
+Infomap,1034,3,Liz Green; Diagrams; The Miserable Rich,Pop,1.0,-0.0,3
+Infomap,1035,3,Mighty Mouse; Hifi Sean; Paris Grey,Electronic,1.0,-0.0,2
+Infomap,1036,3,Lee Genesis; David McPherson; Scandal,Funk / Soul,1.0,-0.0,3
+Infomap,1037,3,Lash; Scandal'Us; Gwyneth Paltrow,Pop,1.0,-0.0,3
+Infomap,1038,3,Sir Neville Marriner; Radu Lupu; Julia Fischer,Classical,1.0,-0.0,3
+Infomap,1039,3,Whizz; Kamp; John Frusciante,Hip Hop,0.6666666666666666,0.9182958340544896,3
+Infomap,1040,3,Gin Blossoms; Blues Traveler; Toad The Wet Sprocket,Rock,1.0,-0.0,2
+Infomap,1041,3,Spiritual Beggars; Raise Hell; Lefay,Rock,1.0,-0.0,3
+Infomap,1042,3,Elsa Hill; Ahead; Leon Bolier,Electronic,1.0,-0.0,3
+Infomap,1043,3,Tricky Tee; Bonzo Goes To Washington; Sounds Of JHS 126 Brooklyn,Electronic,0.6666666666666666,0.9182958340544896,3
+Infomap,1044,3,Destroyer; Julianna Barwick; Wild Flag,Rock,1.0,-0.0,2
+Infomap,1045,3,Tav Falco's Panther Burns; The Tennessee Tearjerkers; Reigning Sound,Rock,1.0,-0.0,1
+Infomap,1046,3,Buraka Som Sistema; Ricardo Azevedo; Petty,Pop,1.0,-0.0,3
+Infomap,1047,3,Mercy Dee Walton; Tarheel Slim; L.B. Lawson,Blues,1.0,-0.0,3
+Infomap,1048,3,Doug Aldrich; Vinny Appice; Simon Wright,Rock,1.0,-0.0,3
+Infomap,1049,3,Rosa Henderson; Margaret Johnson; Martha Copeland,Blues,1.0,-0.0,3
+Infomap,1050,3,Joseph Williams; Ernie Sabella; Nathan Lane,Pop,1.0,-0.0,3
+Infomap,1051,3,Joseph Cotton; Donovan King Jay; A.J. Franklin,Reggae,1.0,-0.0,3
+Infomap,1052,3,Baptiste Trotignon; Rémi Vignolo; Aldo Romano,Jazz,1.0,-0.0,3
+Infomap,1053,3,Toro Y Moi; Dan Croll; Gold Panda,Electronic,1.0,-0.0,2
+Infomap,1054,3,Nite Jewel; Haley Bonar; Poliça,Rock,0.6666666666666666,0.9182958340544896,3
+Infomap,1055,3,Laurence Jones; Big Red Fire Truck; Vanja Sky,Rock,1.0,-0.0,1
+Infomap,1056,3,Jonathan Harvey; Mesias Maiguashca; York Höller,Classical,1.0,-0.0,1
+Infomap,1057,3,Jerry O; Tommy Dark; Barry Jones,Funk / Soul,1.0,-0.0,3
+Infomap,1058,3,Rose Max; Ramatis; Zémaria,Latin,0.6666666666666666,0.9182958340544896,3
+Infomap,1059,3,Big Ed; Kane & Abel; Mr. Serv-On,Hip Hop,1.0,-0.0,3
+Infomap,1060,3,Frederic Curzon; The New Concert Orchestra; Erhard Bauschke Und Sein Orchester,Jazz,1.0,-0.0,1
+Infomap,1061,3,MC Duke; S.L. Troopers; Hardnoise,Hip Hop,1.0,-0.0,3
+Infomap,1062,3,Hot Rod Circuit; Saves The Day; The New Amsterdams,Rock,1.0,-0.0,3
+Infomap,1063,3,Joey James; Static Disco; Mark Johnstone,,,,0
+Infomap,1064,3,Pakito; Starstylers; Michy,Electronic,1.0,-0.0,3
+Infomap,1065,3,"""Rolls"" Royce & The Wheels; Charles Walker; V. And B. B.",Blues,1.0,-0.0,3
+Infomap,1066,3,Shrubbn!!; Pole; Tom Thiel,Electronic,1.0,-0.0,3
+Infomap,1067,2,Marty; John Woodhouse,Pop,1.0,-0.0,2
+Infomap,1068,2,Bastiaan Ragas; Jim,Pop,1.0,-0.0,2
+Infomap,1069,2,Cantoma; End Of Orgy,Electronic,1.0,-0.0,2
+Infomap,1070,2,Quadron; Javelin,Jazz,0.5,1.0,2
+Infomap,1071,2,Donnie; Snollebollekes,Pop,1.0,-0.0,2
+Infomap,1072,2,AMbassador; Art Of Trance,Electronic,1.0,-0.0,2
+Infomap,1073,2,Zentral; Committee,Electronic,1.0,-0.0,2
+Infomap,1074,2,Annett Louisan; Wolfgang Niedecken,"Folk, World, & Country",0.5,1.0,2
+Infomap,1075,2,Peter Richard; Hot Cold,Electronic,1.0,-0.0,2
+Infomap,1076,2,Imarhan; Jana Horn,Rock,1.0,-0.0,1
+Infomap,1077,2,Redshape; Alex Bau,Electronic,1.0,-0.0,2
+Infomap,1078,2,Tabby Cat Kelly; Trevor Hartley,Reggae,1.0,-0.0,2
+Infomap,1079,2,Karol Conka; Junip,Latin,1.0,-0.0,1
+Infomap,1080,2,Unknown Source; Yel,Electronic,1.0,-0.0,2
+Infomap,1081,2,Paul Di'Anno; Ian Gillan Band,Rock,1.0,-0.0,2
+Infomap,1082,2,Arkey Blue & The Blue Cowboys; Buck Jones,"Folk, World, & Country",1.0,-0.0,2
+Infomap,1083,2,Emma Lanford; Sandy Mölling,Electronic,0.5,1.0,2
+Infomap,1084,2,Daniel Santos; Alberto Beltrán,Latin,1.0,-0.0,2
+Infomap,1085,2,C'hantal; DJ Hyperactive,Electronic,1.0,-0.0,2
+Infomap,1086,2,Keith Riley; Jimmy Campbell,,,,0
+Infomap,1087,2,Johnny Cymbal; Ben Colder,Pop,1.0,-0.0,2
+Infomap,1088,2,Evile; Rise To Remain,Rock,1.0,-0.0,2
+Infomap,1089,2,B.A.G.I.; Ill Grill,Hip Hop,1.0,-0.0,2
+Infomap,1090,2,Poussez!; The Ring,,,,0
+Infomap,1091,2,Natural Born Grooves; Thea Austin,Electronic,1.0,-0.0,2
+Infomap,1092,2,Jimmy Carroll; Benny Ingram,Rock,1.0,-0.0,2
+Infomap,1093,2,Fanga; The Afromotive,,,,0
+Infomap,1094,2,Project Future; K-9 Corp,Hip Hop,1.0,-0.0,2
+Infomap,1095,2,Lester Young; The California Playboys,Funk / Soul,1.0,-0.0,2
+Infomap,1096,2,Brute Force; Jackie Lomax,,,,0
+Infomap,1097,2,Take 6; Linda Eder,"Folk, World, & Country",1.0,-0.0,1
+Infomap,1098,2,Wolfman; Pete Doherty,Pop,1.0,-0.0,1
+Infomap,1099,2,Big Boy; Gigolo Tony,Hip Hop,1.0,-0.0,2
+Infomap,1100,2,The Voice Box; Delilah Kennebruew,Funk / Soul,1.0,-0.0,2
+Infomap,1101,2,Tilt; Ascension,Electronic,1.0,-0.0,2
+Infomap,1102,2,Scorpio Rising; Metro Dade,Electronic,1.0,-0.0,2
+Infomap,1103,2,Kid Smith And Family; Taylor's Kentucky Boys,"Folk, World, & Country",1.0,-0.0,1
+Infomap,1104,2,Dwyer; Lazlow,Hip Hop,1.0,-0.0,2
+Infomap,1105,2,The Boy Wunda; Progress,Electronic,1.0,-0.0,2
+Infomap,1106,2,Goldmaster Allstars; The Love Grocer,Reggae,1.0,-0.0,2
+Infomap,1107,2,The MnM's; Nikki & The Corvettes,,,,0
+Infomap,1108,2,DJ Pippi; Seahawks,Electronic,1.0,-0.0,2
+Infomap,1109,2,Donae'o; Shystie,,,,0
+Infomap,1110,2,Shadez Of Brooklyn; Erule,Hip Hop,1.0,-0.0,2
+Infomap,1111,2,Susheela Raman; Niraj Chag,"Folk, World, & Country",1.0,-0.0,2
+Infomap,1112,2,Global Cee; Timelapse,Electronic,1.0,-0.0,2
+Infomap,1113,2,Ralph Willis; Big Joe & His Rhythm,Blues,1.0,-0.0,2
+Infomap,1114,2,Baby Bumps; Punk Chic,Pop,1.0,-0.0,2
+Infomap,1115,2,The Chanters; Ethel Brown,,,,0
+Infomap,1116,2,"Mr. Sweety ""G""; The Jackson Two",Hip Hop,1.0,-0.0,2
+Infomap,1117,2,Richard Cheese; Yaron Herman Trio,Jazz,1.0,-0.0,2
+Infomap,1118,2,Sierra Leone's Refugee All Stars; Rocky Dawuni,Reggae,1.0,-0.0,2
+Infomap,1119,2,Barbara Dennerlein; Olivia Trummer,Jazz,1.0,-0.0,1
+Infomap,1120,2,Abdullah Ibrahim; Antonio Faraò,Jazz,1.0,-0.0,2
+Infomap,1121,2,Cold Specks; Paul Buchanan,Pop,1.0,-0.0,1
+Infomap,1122,2,Rodolfo Chikilicuatre; Coral Segovia,,,,0
+Infomap,1123,2,JJ; Remember Monday,,,,0
+Infomap,1124,2,Wayne Hussey; Downstairs Left,Rock,1.0,-0.0,1
+Infomap,1125,2,Nico; Tarek,Hip Hop,1.0,-0.0,2
+Infomap,1126,2,Osibisa; Peter Straker,Pop,1.0,-0.0,2
+Infomap,1127,2,Beryl Marsden; Toni Daly,Rock,1.0,-0.0,1
+Infomap,1128,2,The Nuclear Soul System; Jimmy Jules,Funk / Soul,1.0,-0.0,2
+Infomap,1129,2,Groovie Ghoulies; The Mono Men,Rock,1.0,-0.0,2
+Infomap,1130,2,Axxis; Elvenking,Rock,1.0,-0.0,2
+Infomap,1131,2,Freddie Slack; Ray McKinley,Blues,1.0,-0.0,1
+Infomap,1132,2,T.S.O.L.; The Flesh Eaters,Rock,1.0,-0.0,2
+Infomap,1133,2,Avengers; Cleveland Bound Death Sentence,Rock,1.0,-0.0,2
+Infomap,1134,2,Danny Cobb; Paul Williams Orchestra,Funk / Soul,1.0,-0.0,2
+Infomap,1135,2,Chris Spedding; Robert Gordon,Rock,1.0,-0.0,1
+Infomap,1136,2,Glam; Pete Burns,Electronic,1.0,-0.0,2
+Infomap,1137,2,Dee Edwards; Betty Padgett,Funk / Soul,1.0,-0.0,2
+Infomap,1138,2,Pauline Ester; François Feldman,Pop,1.0,-0.0,2
+Infomap,1139,2,Dick Rivers; Les Chats Sauvages,Rock,1.0,-0.0,1
+Infomap,1140,2,Robert Görl; Trisomie 21,Electronic,1.0,-0.0,2
+Infomap,1141,2,Andy Reynolds; The 101 Ranch Boys,"Folk, World, & Country",1.0,-0.0,2
+Infomap,1142,2,The Wilde Knights; The Electric Company,Rock,1.0,-0.0,2
+Infomap,1143,2,Ocean Drive; DJ Oriska,Electronic,1.0,-0.0,2
+Infomap,1144,2,Jerry Johnson; Black Roots Players,Reggae,1.0,-0.0,2
+Infomap,1145,2,Sugar Boy Williams; Ray Johnson,Blues,1.0,-0.0,1
+Infomap,1146,2,Agoria; Bryan Zentz,Electronic,1.0,-0.0,2
+Infomap,1147,2,Speedy West; Jimmy Bryant,Pop,0.5,1.0,2
+Infomap,1148,2,The Argo Singers; The Harmonizing Four,"Folk, World, & Country",1.0,-0.0,2
+Infomap,1149,2,EDU K; MC Deize Tigrona,"Folk, World, & Country",1.0,-0.0,1
+Infomap,1150,2,Asphyx; Dream Evil,Rock,1.0,-0.0,2
+Infomap,1151,2,Ray Rodriguez & His Orchestra; La Conquistadora,Latin,1.0,-0.0,2
+Infomap,1152,2,Story Of The Year; Blindside,Rock,1.0,-0.0,2
+Infomap,1153,2,Freeloaders; Gadjo,Electronic,1.0,-0.0,2
+Infomap,1154,2,Carolyn Sampson; Britten Sinfonia,Classical,1.0,-0.0,2
+Infomap,1155,2,Black Thought; Jazzyfatnastees,Funk / Soul,1.0,-0.0,1
+Infomap,1156,2,Joe Auxumite; Joy Card,Reggae,1.0,-0.0,2
+Infomap,1157,2,Cutty Cartel; Big Boi,Hip Hop,1.0,-0.0,1
+Infomap,1158,2,Fonda Rae; Wish,Electronic,1.0,-0.0,1
+Infomap,1159,2,Belinda; Dani Martín,Pop,1.0,-0.0,1
+Infomap,1160,2,Jesse Stone Orchestra; Bumps Blackwell Orchestra,Blues,1.0,-0.0,2
+Infomap,1161,2,The Dø; Moriarty,Hip Hop,1.0,-0.0,1
+Infomap,1162,2,Aoife O'Donovan; Rob Moir,Rock,1.0,-0.0,2
+Infomap,1163,2,Nathan Thomas; Marc Rapson,Electronic,1.0,-0.0,2
+Infomap,1164,2,Klymaxx; The Jeff Lorber Band,Funk / Soul,1.0,-0.0,1
+Infomap,1165,2,Ronnie Love; The Charmaines,Pop,1.0,-0.0,2
+Infomap,1166,2,Manuel Le Saux; Tragida,Electronic,1.0,-0.0,2
+Infomap,1167,2,Señor Coconut; Gonzalo Martinez,Electronic,1.0,-0.0,1
+Infomap,1168,2,Terraformer; DJ Yanny,Electronic,1.0,-0.0,2
+Infomap,1169,2,Sonny Black; Frank White,Hip Hop,1.0,-0.0,2
+Infomap,1170,2,Warhorse; Roger Glover,Rock,1.0,-0.0,2
+Infomap,1171,2,Natural High; Duncan Sisters,Funk / Soul,1.0,-0.0,2
+Infomap,1172,2,Tony Hatch; Charles Blackwell Orchestra,Pop,1.0,-0.0,2
+Infomap,1173,2,Otis Wright; The Marvetts,,,,0
+Infomap,1174,2,Rune; Michael Rune,Electronic,1.0,-0.0,2
+Infomap,1175,2,Honey And The Bees; The Volcanos,Funk / Soul,1.0,-0.0,2
+Infomap,1176,2,I-Fan; Daniel Bovie & Roy Rox,Electronic,1.0,-0.0,2
+Infomap,1177,2,Ali Pierre; Mister Jam,Pop,1.0,-0.0,2
+Infomap,1178,2,Linda Thorson; Twiggy,Pop,1.0,-0.0,1
+Infomap,1179,2,Deeper & Pacific; Andre Andreo,Electronic,1.0,-0.0,1
+Infomap,1180,2,Sky; Sweet People,Pop,1.0,-0.0,1
+Infomap,1181,2,Block 16; Rollercone,Electronic,1.0,-0.0,2
+Infomap,1182,2,Jimmy Raney; René Thomas Quintet,Jazz,1.0,-0.0,2
+Infomap,1183,2,The New Orleans Feetwarmers; Jelly Roll Morton's New Orleans Jazzmen,Jazz,1.0,-0.0,2
+Infomap,1184,2,Five Blind Boys Of Mississippi; Sister Wynona Carr,"Folk, World, & Country",1.0,-0.0,2
+Infomap,1185,2,Johnny Marr; The Healers,Rock,1.0,-0.0,2
+Infomap,1186,2,Indochine; Nicola Sirkis,Pop,1.0,-0.0,1
+Infomap,1187,2,Mk.gee; Dijon,Pop,1.0,-0.0,1
+Infomap,1188,2,Týr; Fairyland,Rock,1.0,-0.0,2
+Infomap,1189,2,Rita Campbell; Chris Bangs,Electronic,1.0,-0.0,2
+Infomap,1190,2,Tex Williams And His Western Caravan; Spade Cooley And His Orchestra,"Folk, World, & Country",1.0,-0.0,2

@@ -1,0 +1,5 @@
+﻿method,jumlah_kueri,proporsi_fallback,proporsi_target_dalam_katalog,proporsi_warm_query
+Embedding,100,0.04,0.76,0.76
+ItemCF,100,0.04,0.76,0.76
+PersonalizedPageRank,100,0.04,0.76,0.76
+Popularity,100,0.0,0.76,0.76

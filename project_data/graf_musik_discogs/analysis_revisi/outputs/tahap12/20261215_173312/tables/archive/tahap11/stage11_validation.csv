@@ -1,0 +1,11 @@
+﻿pemeriksaan,lulus
+Kelompok train dan validation terpisah,True
+Kelompok train dan test terpisah,True
+Kelompok validation dan test terpisah,True
+Katalog hanya berasal dari train,True
+Embedding finite,True
+Semua metode mengevaluasi seluruh kueri test,True
+Metrik berada dalam rentang,True
+Rekomendasi tidak mengulang artis masukan,True
+Tidak ada rekomendasi duplikat per kueri,True
+Semua rekomendasi berasal dari katalog train,True

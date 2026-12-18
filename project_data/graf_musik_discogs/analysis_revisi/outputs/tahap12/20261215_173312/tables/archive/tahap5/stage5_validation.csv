@@ -1,0 +1,8 @@
+﻿pemeriksaan,lulus
+Centrality mencakup semua node global,True
+Degree = jumlah tetangga,True
+PageRank berjumlah 1,True
+Strength count >= degree,True
+"Betweenness dalam [0, 1]",True
+Tabel struktur memuat semua graf,True
+Centrality snapshot mencakup semua node snapshot,True

@@ -1,0 +1,12 @@
+﻿pemeriksaan,lulus
+/,True
+/api/overview,True
+/api/table/0,True
+/static/style.css,True
+/static/app.js,True
+/static/plotly.min.js,True
+/download/report/laporan.html,True
+Ranking aplikasi sesuai tahap 11: Popularity,True
+Ranking aplikasi sesuai tahap 11: ItemCF,True
+Ranking aplikasi sesuai tahap 11: PersonalizedPageRank,True
+Ranking aplikasi sesuai tahap 11: Embedding,True

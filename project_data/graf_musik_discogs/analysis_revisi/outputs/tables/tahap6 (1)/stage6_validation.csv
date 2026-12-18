@@ -1,0 +1,9 @@
+﻿pemeriksaan,lulus
+Setiap run mencakup semua node graf eksperimen,True
+Tidak ada node tanpa komunitas,True
+Label komunitas berurutan 0..k-1,True
+"Modularitas dalam [-0.5, 1]",True
+"Coverage dalam [0, 1]",True
+Komunitas 0 adalah yang terbesar,True
+Matriks NMI simetris,True
+Graf eksperimen sama untuk semua metode,True

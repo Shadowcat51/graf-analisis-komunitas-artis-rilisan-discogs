@@ -1,0 +1,193 @@
+
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Atlas Musik | Jaringan artis dan genre</title>
+<link rel="stylesheet" href="static/style.css">
+<script defer src="static/plotly.min.js"></script>
+<script defer src="static/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Lewati navigasi</a>
+
+<header>
+  <a class="brand" href="#main">
+    Atlas Musik<span>Penelitian graf Discogs</span>
+  </a>
+  <nav aria-label="Navigasi utama">
+    <a href="#network">Jaringan</a>
+    <a href="#research">Hasil penelitian</a>
+    <a href="#recommendations">Rekomendasi</a>
+    <a href="#archive">Data dan laporan</a>
+  </nav>
+</header>
+
+<main id="main">
+  <div class="intro">
+    <div>
+      <h1>Musik, dilihat dari<br>hubungan antarartis.</h1>
+      <p>Eksplorasi ko-kemunculan dalam rilisan kompilasi,
+      komunitas artis, dan perubahan komposisi genre.</p>
+    </div>
+    <p class="scope">Hubungan pada graf menunjukkan ko-kemunculan.
+    Hubungan tersebut tidak membuktikan kolaborasi atau
+    pengaruh sebab-akibat.</p>
+  </div>
+
+  <p id="status" role="status" aria-live="polite">
+    Memuat hasil penelitian…
+  </p>
+  <dl id="stats" class="stats"></dl>
+
+  <section id="network">
+    <h2>01 / Jaringan artis</h2>
+    <div class="workspace">
+      <div class="canvas-area">
+        <div class="toolbar">
+          <label>Genre pada sampel
+            <select id="graphGenre">
+              <option value="">Semua genre</option>
+            </select>
+          </label>
+          <button id="rotate" aria-pressed="false">Putar 3D</button>
+          <button id="resetCamera">Atur ulang kamera</button>
+        </div>
+
+        <div id="graph" class="graph"
+          aria-label="Graf artis tiga dimensi"></div>
+
+        <p id="graphNote" class="muted"></p>
+        <p class="muted">Seret untuk memutar dan gulir untuk
+        memperbesar. Jingga menandai penghubung kuat berdasarkan
+        kriteria tahap 7. Posisi 3D merupakan tata letak visual,
+        bukan jarak musikal.</p>
+      </div>
+
+      <aside>
+        <label for="nodeSelect">Pilih artis pada tampilan</label>
+        <select id="nodeSelect"></select>
+        <div id="nodeDetail" class="detail">
+          Pilih artis untuk membaca atributnya.
+        </div>
+        <button id="useArtist">Gunakan sebagai masukan</button>
+        <p class="muted">Pemilihan melalui daftar menyediakan
+        alternatif terhadap klik pada graf.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="research">
+    <div class="section-heading">
+      <h2>02 / Hasil penelitian</h2>
+      <label>Visualisasi
+        <select id="chartSelect"></select>
+      </label>
+    </div>
+    <p id="chartNote"></p>
+    <div id="chart" class="chart"></div>
+    <div id="chartTable" class="table-wrap" tabindex="0"
+      aria-label="Data visualisasi"></div>
+  </section>
+
+  <section id="recommendations">
+    <h2>03 / Lengkapi kumpulan artis</h2>
+    <p>Model memakai katalog train. Hasil evaluasi mengukur
+    penemuan satu artis tersembunyi, bukan penilaian selera pendengar.</p>
+
+    <div class="workspace">
+      <div>
+        <form id="searchForm">
+          <label for="search">
+            Cari nama atau ID artis dalam katalog train
+          </label>
+          <div class="search-row">
+            <input id="search" minlength="2" required
+              placeholder="Masukkan minimal dua karakter">
+            <button>Cari artis</button>
+          </div>
+        </form>
+        <p id="searchStatus" role="status"></p>
+        <div id="searchResults" class="results"></div>
+        <h3>Artis masukan</h3>
+        <div id="selected" class="selected">
+          Belum ada artis dipilih.
+        </div>
+      </div>
+
+      <form id="recommendForm">
+        <label>Mode
+          <select id="mode">
+            <option value="artis">Berdasarkan artis</option>
+            <option value="genre">Berdasarkan genre</option>
+            <option value="campuran">
+              Campuran: 70% artis, 30% genre
+            </option>
+          </select>
+        </label>
+
+        <label>Metode artis
+          <select id="method"></select>
+        </label>
+
+        <label>Genre
+          <select id="recGenre">
+            <option value="">Pilih genre</option>
+          </select>
+        </label>
+
+        <label>Jumlah hasil
+          <select id="k">
+            <option>5</option>
+            <option selected>10</option>
+            <option>20</option>
+          </select>
+        </label>
+
+        <button class="primary" id="recommendButton">
+          Buat rekomendasi
+        </button>
+
+        <p class="muted">Mode genre dan campuran bersifat eksploratif;
+        keduanya belum memiliki evaluasi Recall/NDCG tersendiri.</p>
+      </form>
+    </div>
+
+    <p id="recStatus" role="status" aria-live="polite"></p>
+    <div id="recTable" class="table-wrap" tabindex="0"
+      aria-label="Hasil rekomendasi"></div>
+  </section>
+
+  <section id="archive">
+    <h2>04 / Data dan laporan</h2>
+
+    <div class="toolbar">
+      <label>Tabel penelitian
+        <select id="tableSelect"></select>
+      </label>
+      <a id="tableDownload" class="button">Unduh tabel CSV</a>
+      <a class="button" href="download/report/laporan.html">
+        Unduh laporan HTML
+      </a>
+      <a class="button" href="download/manifest.json">
+        Unduh manifest
+      </a>
+    </div>
+
+    <p class="muted">Berkas berakhiran final merupakan hasil
+    evaluasi diperluas. Folder archive mempertahankan hasil
+    tahap sebelumnya, termasuk evaluasi awal.</p>
+
+    <p id="tableNote" role="status"></p>
+    <div id="dataTable" class="table-wrap" tabindex="0"
+      aria-label="Tabel penelitian"></div>
+  </section>
+</main>
+
+<footer>
+Label genre berasal dari metadata rilisan. Sampel penelitian
+tidak mewakili seluruh musik di Discogs.
+</footer>
+</body>
+</html>

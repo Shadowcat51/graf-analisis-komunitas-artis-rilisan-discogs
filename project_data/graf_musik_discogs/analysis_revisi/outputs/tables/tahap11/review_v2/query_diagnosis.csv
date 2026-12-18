@@ -1,0 +1,101 @@
+﻿release_id,target_artist,target_name,kategori,target_train_frequency,n_known_observed,same_component,n_direct_seed_connections
+10526697,287376,BZN,5_ada_hubungan_langsung,11.0,10,True,5
+10555246,1830,Lisa Stansfield,5_ada_hubungan_langsung,49.0,23,True,19
+10647366,160130,Pat Benatar,5_ada_hubungan_langsung,40.0,11,True,8
+1104166,440498,3rd Moon,5_ada_hubungan_langsung,2.0,15,True,3
+11100933,2110945,Maarten Van Der Valk,5_ada_hubungan_langsung,1.0,8,True,1
+11273875,208750,Levon Vincent,4_tanpa_hubungan_langsung,2.0,5,True,0
+11370593,835735,Sir Neville Marriner,5_ada_hubungan_langsung,5.0,19,True,2
+12078782,4689790,TJ Swann & Company,1_target_di_luar_katalog,,10,False,0
+12826005,4685654,Burns Brothers,1_target_di_luar_katalog,,3,False,0
+12987787,36620,PJ & Duncan,5_ada_hubungan_langsung,6.0,25,True,18
+1299042,126072,Styles P,5_ada_hubungan_langsung,8.0,12,True,3
+1304153,1100910,Syd Jones And The Troubadours,5_ada_hubungan_langsung,1.0,5,True,1
+13064984,2061067,Antonella Forte,1_target_di_luar_katalog,,0,False,0
+1330611,248710,Machone,5_ada_hubungan_langsung,4.0,15,True,6
+13468733,129348,Booker T & The MG's,5_ada_hubungan_langsung,83.0,9,True,8
+1393546,271473,The Fraternity Of Man,5_ada_hubungan_langsung,1.0,7,True,2
+1400638,348364,The Rudies,5_ada_hubungan_langsung,11.0,36,True,24
+14346096,4079638,Kash Doll,1_target_di_luar_katalog,,15,False,0
+15200951,4643235,Kyoko Furuya,5_ada_hubungan_langsung,2.0,12,True,1
+15352812,4684647,DNCE,5_ada_hubungan_langsung,10.0,68,True,27
+15422075,3251,Phrenetic System,5_ada_hubungan_langsung,4.0,3,True,3
+15489939,6767902,Osmarino Freitas,5_ada_hubungan_langsung,1.0,8,True,7
+15803564,49673,Oneness Of Juju,4_tanpa_hubungan_langsung,4.0,1,True,0
+16008530,1055082,Bob Kornegay,5_ada_hubungan_langsung,3.0,23,True,1
+1663637,233959,Ju,4_tanpa_hubungan_langsung,1.0,19,True,0
+1681612,41266,Full Force,5_ada_hubungan_langsung,10.0,18,True,6
+1684658,1390600,Samuel Claro,1_target_di_luar_katalog,,0,False,0
+1821918,1092405,Heaven & Hell,5_ada_hubungan_langsung,2.0,13,True,3
+1822679,2906,Darren Emerson,5_ada_hubungan_langsung,5.0,29,True,1
+18303211,6178312,Patty Kistner,1_target_di_luar_katalog,,14,False,0
+2026424,97650,Cocoa Brovaz,5_ada_hubungan_langsung,7.0,8,True,7
+20634352,275314,Coy Mc. Coy,1_target_di_luar_katalog,,9,False,0
+20687953,4196674,Amarok,1_target_di_luar_katalog,,4,False,0
+20974249,267008,Little River Band,5_ada_hubungan_langsung,11.0,27,True,12
+20994073,35301,Paul McCartney,5_ada_hubungan_langsung,65.0,51,True,49
+2163502,57954,New Radicals,5_ada_hubungan_langsung,12.0,15,True,1
+218673,1070,Jimminy Cricket,1_target_di_luar_katalog,,34,False,0
+226378,792,Alexkid,5_ada_hubungan_langsung,7.0,11,True,11
+2330954,2350102,Lord Composer,4_tanpa_hubungan_langsung,3.0,6,True,0
+23894243,7906920,Fthmlss,4_tanpa_hubungan_langsung,1.0,8,True,0
+2398431,208220,Gary Moore,5_ada_hubungan_langsung,36.0,34,True,31
+2450944,4778,Mary J. Blige,5_ada_hubungan_langsung,31.0,51,True,47
+25396825,5202398,Craig & The Ethics,1_target_di_luar_katalog,,10,False,0
+2554632,466758,The Harvey Averne Band,4_tanpa_hubungan_langsung,1.0,7,True,0
+2581413,595051,Dresdner Kreuzchor,3_komponen_target_terpisah,1.0,1,False,0
+2638960,422991,Dan Tyminski,5_ada_hubungan_langsung,6.0,14,True,6
+26591003,383315,The Edsels,4_tanpa_hubungan_langsung,3.0,11,True,0
+2682117,447620,Rodney Crowell,5_ada_hubungan_langsung,13.0,7,True,3
+2695321,761268,Quantec,5_ada_hubungan_langsung,1.0,7,True,6
+2715262,1751425,Alex Beyrodt's Voodoo Circle,4_tanpa_hubungan_langsung,1.0,9,True,0
+2761128,924183,Régis Gizavo,5_ada_hubungan_langsung,4.0,20,True,4
+28636144,7552,Pet Shop Boys,5_ada_hubungan_langsung,56.0,47,True,41
+2867620,2228005,Charlie Jester,1_target_di_luar_katalog,,7,False,0
+29082580,141432,General Lee,4_tanpa_hubungan_langsung,1.0,5,True,0
+29726251,463552,Message,5_ada_hubungan_langsung,4.0,16,True,6
+3001491,478076,Okkervil River,4_tanpa_hubungan_langsung,12.0,7,True,0
+3310839,256076,Amon Amarth,5_ada_hubungan_langsung,9.0,25,True,12
+33829344,312373,Cookin' Bag,4_tanpa_hubungan_langsung,1.0,9,True,0
+3500734,64678,Jimmy Reed,5_ada_hubungan_langsung,62.0,15,True,5
+35685967,1916378,Paul Steven Ray,1_target_di_luar_katalog,,0,False,0
+36862846,4058655,Stille Vann,1_target_di_luar_katalog,,0,False,0
+36876769,14468459,Groove P,1_target_di_luar_katalog,,1,False,0
+3772021,1161231,Kim Sinh,1_target_di_luar_katalog,,4,False,0
+38179779,8398101,Joe Benson,4_tanpa_hubungan_langsung,3.0,20,True,0
+3895090,977482,Arnaud Rodrigues,4_tanpa_hubungan_langsung,2.0,10,True,0
+3964305,2470667,Graciellita,1_target_di_luar_katalog,,13,False,0
+4056337,261867,Joan Baez,5_ada_hubungan_langsung,29.0,7,True,7
+4105703,77811,Dennis Brown,5_ada_hubungan_langsung,122.0,13,True,9
+4142377,2848703,Diiv,4_tanpa_hubungan_langsung,1.0,2,True,0
+4323492,438007,Winston Edwards,5_ada_hubungan_langsung,1.0,4,True,1
+4487319,1582295,The Pine Valley Cosmonauts,5_ada_hubungan_langsung,1.0,17,True,1
+4647472,335817,Rio Orchestra,5_ada_hubungan_langsung,1.0,17,True,3
+4707690,3361791,Lavender Country,1_target_di_luar_katalog,,2,False,0
+5645794,236336,Shirley Collins,5_ada_hubungan_langsung,9.0,16,True,8
+604348,1737,The Hacker,5_ada_hubungan_langsung,1.0,27,True,1
+604858,3754320,راغب علامة,5_ada_hubungan_langsung,2.0,9,True,2
+6179554,4646443,Jony Iliev Band,1_target_di_luar_katalog,,6,False,0
+6283961,124489,Bangles,5_ada_hubungan_langsung,78.0,61,True,29
+651653,509271,Thee Shams,5_ada_hubungan_langsung,2.0,13,True,2
+6795567,504845,Nappy Brown,5_ada_hubungan_langsung,13.0,29,True,19
+6815070,2674166,African Soul Band,1_target_di_luar_katalog,,9,False,0
+6817385,4319967,Thiago Delegado,1_target_di_luar_katalog,,3,False,0
+7030800,116711,Granville Williams Orchestra,5_ada_hubungan_langsung,12.0,11,True,10
+703245,10589,Candido,5_ada_hubungan_langsung,31.0,5,True,3
+7429765,1292327,Worakls,1_target_di_luar_katalog,,45,False,0
+7430742,231849,Tony Tribe,5_ada_hubungan_langsung,24.0,40,True,40
+7487641,4624255,Blinkers,5_ada_hubungan_langsung,1.0,8,True,5
+7512068,4626000,Ecumenical Drugstore,1_target_di_luar_katalog,,1,False,0
+762092,48430,Hieroglyphics,4_tanpa_hubungan_langsung,3.0,13,True,0
+782844,546824,Da'Ville,5_ada_hubungan_langsung,4.0,13,True,8
+802338,204103,Cocorosie,4_tanpa_hubungan_langsung,3.0,32,True,0
+813195,125992,Avril Lavigne,5_ada_hubungan_langsung,41.0,9,True,3
+85222,24912,Harem Doctors,1_target_di_luar_katalog,,8,False,0
+8540132,51039,Tom Jones,4_tanpa_hubungan_langsung,71.0,5,True,0
+8600494,289960,Jacques Loussier,4_tanpa_hubungan_langsung,6.0,9,True,0
+8848263,386857,Justin Hinds & The Dominoes,5_ada_hubungan_langsung,53.0,11,True,10
+8899875,86093,Four Tops,5_ada_hubungan_langsung,90.0,48,True,46
+9369228,237198,Glen Ricks,4_tanpa_hubungan_langsung,1.0,9,True,0
+9707734,42184,The Love Symphony Orchestra,1_target_di_luar_katalog,,6,False,0
+9997452,4764481,The Comet Is Coming,4_tanpa_hubungan_langsung,2.0,13,True,0

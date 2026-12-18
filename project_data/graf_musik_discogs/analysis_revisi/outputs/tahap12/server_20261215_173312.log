@@ -1,0 +1,12 @@
+ * Serving Flask app 'app'
+ * Debug mode: off
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8050
+[33mPress CTRL+C to quit[0m
+127.0.0.1 - - [15/Dec/2026 10:38:52] "GET /api/overview HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 10:38:54] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 10:38:54] "GET /static/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 10:38:55] "GET /static/app.js HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 10:38:55] "GET /static/plotly.min.js HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 10:39:12] "GET /api/overview HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 10:39:15] "GET /api/table/0 HTTP/1.1" 200 -

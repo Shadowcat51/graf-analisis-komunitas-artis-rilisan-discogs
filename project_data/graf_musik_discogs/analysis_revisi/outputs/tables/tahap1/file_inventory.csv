@@ -1,0 +1,10 @@
+﻿data,file,wajib,tersedia,ukuran_MB
+nodes,nodes.csv,True,True,10.62
+releases,releases_clean.csv,True,True,4.28
+release_artists,release_artists.csv,True,True,26.26
+search_v1,search_index.csv,False,False,
+search_v2,search_index_v2.csv,False,True,2.89
+raw_releases,releases.jsonl,False,True,25.8
+legacy_edges_global,edges_global.csv,False,True,28.17
+legacy_edges_snapshot,edges_snapshot.csv,False,True,238.42
+search_progress_v2,search_progress_v2.jsonl,False,True,

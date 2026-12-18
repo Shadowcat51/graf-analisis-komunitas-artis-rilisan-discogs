@@ -1,0 +1,17 @@
+﻿method,kategori,n_queries,recall10,ndcg10,recall20
+Embedding,1_target_di_luar_katalog,25,0.0,0.0,0.0
+Embedding,2_tanpa_seed_dikenal,1,0.0,0.0,0.0
+Embedding,4_tanpa_hubungan_langsung,16,0.0,0.0,0.0
+Embedding,5_ada_hubungan_langsung,58,0.13793103448275862,0.07562329183848278,0.20689655172413793
+ItemCF,1_target_di_luar_katalog,25,0.0,0.0,0.0
+ItemCF,2_tanpa_seed_dikenal,1,0.0,0.0,0.0
+ItemCF,4_tanpa_hubungan_langsung,16,0.0,0.0,0.0
+ItemCF,5_ada_hubungan_langsung,58,0.25862068965517243,0.12960418439665927,0.3620689655172414
+PersonalizedPageRank,1_target_di_luar_katalog,25,0.0,0.0,0.0
+PersonalizedPageRank,2_tanpa_seed_dikenal,1,0.0,0.0,0.0
+PersonalizedPageRank,4_tanpa_hubungan_langsung,16,0.0,0.0,0.0
+PersonalizedPageRank,5_ada_hubungan_langsung,58,0.20689655172413793,0.12880693656441175,0.29310344827586204
+Popularity,1_target_di_luar_katalog,25,0.0,0.0,0.0
+Popularity,2_tanpa_seed_dikenal,1,0.0,0.0,0.0
+Popularity,4_tanpa_hubungan_langsung,16,0.0,0.0,0.0
+Popularity,5_ada_hubungan_langsung,58,0.0,0.0,0.0

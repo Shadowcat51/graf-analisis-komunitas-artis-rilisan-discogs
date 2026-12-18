@@ -1,0 +1,3 @@
+﻿comparison,metric,mean_difference,ci95_lower,ci95_upper,interval_contains_zero
+ItemCF minus PersonalizedPageRank,recall@10,0.03,-0.05,0.1,True
+ItemCF minus PersonalizedPageRank,ndcg@10,0.00046240374270355877,-0.048409505138647224,0.04954185783105176,True

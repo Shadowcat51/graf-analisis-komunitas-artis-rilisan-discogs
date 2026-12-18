@@ -1,0 +1,13 @@
+{
+  "metode": "Leiden",
+  "weight": "ppmi",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "min_comm_size": 20,
+  "jaccard_theta": 0.2,
+  "jaccard_basis": "seluruh anggota komunitas",
+  "min_shared_artists": 5
+}

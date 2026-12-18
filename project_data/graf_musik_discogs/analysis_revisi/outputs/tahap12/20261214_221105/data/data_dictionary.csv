@@ -1,0 +1,13 @@
+﻿kolom_atau_berkas,arti
+artist_id,ID artis Discogs; simpan sebagai teks.
+genre_primary,Genre turunan metadata rilisan; kosong jika tidak ada label tunggal.
+in_global_graph,Artis masuk graf global setelah penyaringan edge.
+in_analysis_LCC,Artis masuk komponen terbesar untuk eksperimen komunitas.
+community_*,Label komunitas representatif; nomor antarmetode tidak dapat disamakan.
+bridge_*,Ukuran dan kategori penghubung struktural dari tahap 7.
+pagerank_ppmi,PageRank graf global berbobot PPMI.
+betweenness_approx,"Betweenness aproksimasi pada LCC, jalur tidak berbobot."
+in_recommendation_catalog_train,Artis tersedia dalam katalog model rekomendasi train.
+embedding_analysis.npz,Embedding SVD tahap 8 beserta urutan ID; bukan embedding rekomendasi train.
+tsne_coordinates.csv,Koordinat visualisasi subset tahap 8; bukan UMAP.
+snapshot,"Tahun awal interval snapshot, bukan tanggal penciptaan lagu."

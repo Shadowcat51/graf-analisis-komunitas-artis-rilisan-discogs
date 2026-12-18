@@ -1,0 +1,81 @@
+{
+  "stage3_config": {
+    "seed": 42,
+    "year_min": 2000,
+    "year_max": 2026,
+    "snapshot_width": 3,
+    "snapshot_anchor": 2000,
+    "analysis_year_column": "year",
+    "planned_min_artists_per_release": 2,
+    "planned_max_artists_per_release": 80,
+    "planned_global_min_count": 2,
+    "planned_snapshot_min_count": 2,
+    "planned_main_weight": "ppmi",
+    "sensitivity_weight": "cosine",
+    "planned_excluded_genres": [
+      "Non-Music",
+      "Stage & Screen",
+      "Children's"
+    ],
+    "community_methods": [
+      "Louvain",
+      "Leiden",
+      "Infomap",
+      "DMoN"
+    ],
+    "planned_excluded_artist_ids": [
+      "194"
+    ]
+  },
+  "provenance": {
+    "source": "Discogs API",
+    "v2_search_format": "Compilation",
+    "v2_search_artist": "Various",
+    "v2_scan_pages": 10,
+    "v2_keep_per_bucket": 150,
+    "v2_ranking_score": "community.have + community.want",
+    "legacy_data_merged": null,
+    "notes": "Keanggotaan pada indeks diperiksa dari file yang tersedia. Riwayat pengunduhan lama/v2 belum dapat dipastikan. Tahun analisis adalah tahun edisi rilisan.",
+    "collection_date": null
+  },
+  "stage7_definition": {
+    "python": "3.13.18",
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "2.2.3",
+      "scipy": "1.16.3",
+      "networkx": "3.7",
+      "igraph": "1.0.0",
+      "infomap": "2.16.1",
+      "scikit-learn": "1.6.1"
+    },
+    "community_scope": "LCC graf global",
+    "community_weight": "ppmi",
+    "main_bridge_method": "Leiden",
+    "min_bridge_degree": 10,
+    "min_pair_edges_for_display": 10,
+    "betweenness": "Approximate, unweighted shortest paths, normalized within LCC",
+    "betweenness_sample_sources": 300,
+    "genre_evaluation": "Hanya genre_primary tidak kosong; label turunan metadata rilisan",
+    "role_labels": "Kategori operasional berdasarkan ambang P dan z; bukan sifat sosial atau pengaruh kausal artis",
+    "ppmi_definition": "max(log(count_ij * total_strength / (strength_i * strength_j)), 0); strength dihitung sebelum filter minimum count"
+  },
+  "temporal": {
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "min_comm_size": 20,
+    "min_shared_artists": 5,
+    "jaccard_theta": 0.2,
+    "jaccard_basis": "full_membership"
+  },
+  "recommendation_evaluation": {
+    "validation_queries": 200,
+    "test_queries": 500,
+    "selection_metric": "ndcg@10",
+    "split": "group_split",
+    "scope": "train_only"
+  }
+}

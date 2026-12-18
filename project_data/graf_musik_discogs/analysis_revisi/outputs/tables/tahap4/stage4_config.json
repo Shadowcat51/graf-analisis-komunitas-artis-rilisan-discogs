@@ -1,0 +1,35 @@
+{
+  "saved_at": "2026-12-18T17:29:18+07:00",
+  "config": {
+    "seed": 42,
+    "year_min": 2000,
+    "year_max": 2026,
+    "snapshot_width": 3,
+    "snapshot_anchor": 2000,
+    "analysis_year_column": "year",
+    "planned_min_artists_per_release": 2,
+    "planned_max_artists_per_release": 80,
+    "planned_global_min_count": 2,
+    "planned_snapshot_min_count": 2,
+    "planned_main_weight": "ppmi",
+    "sensitivity_weight": "cosine",
+    "planned_excluded_genres": [
+      "Non-Music",
+      "Stage & Screen",
+      "Children's"
+    ],
+    "community_methods": [
+      "Louvain",
+      "Leiden",
+      "Infomap",
+      "DMoN"
+    ],
+    "planned_excluded_artist_ids": [
+      "194"
+    ],
+    "stage4_ppmi_definition": "max(log(count_ij * total_strength / (strength_i * strength_j)), 0); strength dihitung sebelum filter minimum count",
+    "stage4_node_policy": "Hanya artis yang memiliki edge dengan count memenuhi ambang dan bobot utama positif",
+    "stage4_dedup_editions": false,
+    "stage4_main_weight": "ppmi"
+  }
+}

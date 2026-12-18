@@ -1,0 +1,360 @@
+﻿snapshot,komunitas,ukuran,dilacak,genre_dominan,kemurnian_genre,entropi_genre_bit,artis_sentral,label
+2000,0,639,True,Pop,0.8,1.2182132147840392,Robbie Williams; Britney Spears; Destiny's Child,2000·C0 Pop
+2000,1,364,True,Funk / Soul,0.8509316770186336,0.9725838921764259,Marvin Gaye; Luther Vandross; Kool & The Gang,2000·C1 Funk / Soul
+2000,2,357,True,Reggae,0.9943019943019943,0.05637552244937945,Ken Boothe; The Maytals; Derrick Morgan,2000·C2 Reggae
+2000,3,342,True,"Folk, World, & Country",0.5064102564102564,1.28239336819974,Muddy Waters; John Lee Hooker; B.B. King,"2000·C3 Folk, World, & Country"
+2000,4,335,True,Jazz,0.9046052631578947,0.6441029647285278,Ella Fitzgerald; Miles Davis; Sarah Vaughan,2000·C4 Jazz
+2000,5,321,True,Classical,0.7721088435374149,1.222904614943568,Moby; Clannad; Groove Armada,2000·C5 Classical
+2000,6,311,True,Pop,0.8387096774193549,1.0021784405161647,Aretha Franklin; Dusty Springfield; Nat King Cole,2000·C6 Pop
+2000,7,300,True,Electronic,0.8565891472868217,0.7934554893322929,Push; Darude; Moloko,2000·C7 Electronic
+2000,8,299,True,Hip Hop,0.9493243243243243,0.2892602746958146,Snoop Dogg; A Tribe Called Quest; The 2 Live Crew,2000·C8 Hip Hop
+2000,9,194,True,Latin,0.5724137931034483,1.668509936588874,Antonio Carlos Jobim; Quincy Jones; Elza Soares,2000·C9 Latin
+2000,10,175,True,Rock,0.7055214723926381,1.2937692807036958,Queen; David Bowie; Billy Idol,2000·C10 Rock
+2000,11,169,True,"Folk, World, & Country",0.8857142857142857,0.6748307926822595,Johnny Cash; Roy Orbison; Willie Nelson,"2000·C11 Folk, World, & Country"
+2000,12,167,True,Electronic,0.9019607843137255,0.6127613100796416,Mo' Horizons; De-Phazz; Trüby Trio,2000·C12 Electronic
+2000,13,158,True,Latin,0.8455882352941176,0.8452076010380295,Celia Cruz; Ray Barretto; Tito Puente,2000·C13 Latin
+2000,14,138,True,Pop,0.976,0.2013846432007101,Cliff Richard; ABBA; Lenny Kuhr,2000·C14 Pop
+2000,15,118,True,Pop,0.6078431372549019,1.372800990882733,Boudewijn de Groot; Liesbeth List; Ramses Shaffy,2000·C15 Pop
+2000,16,111,True,Reggae,1.0,-0.0,Capleton; Elephant Man; Beenie Man,2000·C16 Reggae
+2000,17,103,True,Rock,0.9902912621359223,0.07885601377455284,Papa Roach; Linkin Park; Incubus,2000·C17 Rock
+2000,18,100,True,Jazz,0.9052631578947369,0.568081461923502,Richard Elliot; Patti Austin; Peter White,2000·C18 Jazz
+2000,19,86,True,Rock,1.0,-0.0,Therion; To/Die/For; Krisiun,2000·C19 Rock
+2000,20,81,True,"Folk, World, & Country",0.7397260273972602,1.1026014896888516,Youssou N'Dour; Nahawa Doumbia; Mr. Hermano,"2000·C20 Folk, World, & Country"
+2000,21,79,True,Hip Hop,1.0,-0.0,Curse; Tefla & Jaleel; Spax,2000·C21 Hip Hop
+2000,22,56,True,Electronic,1.0,-0.0,John Cage; Gordon Mumma; Pauline Oliveros,2000·C22 Electronic
+2000,23,48,True,"Folk, World, & Country",1.0,-0.0,Capercaillie; Mary Black; Wolfstone,"2000·C23 Folk, World, & Country"
+2000,24,40,True,Electronic,0.868421052631579,0.6567431466322969,Technotronic; Black Box; Deee-Lite,2000·C24 Electronic
+2000,25,34,True,Pop,0.9655172413793104,0.21639693245126462,M-Clan; Café Quijano; Tam Tam Go!,2000·C25 Pop
+2000,26,31,True,Hip Hop,1.0,-0.0,Aesop Rock; Vast Aire; Mr. Lif,2000·C26 Hip Hop
+2000,27,28,True,Jazz,1.0,-0.0,Piero Piccioni; Bruno Nicolai; Edda Dell'Orso,2000·C27 Jazz
+2000,28,17,False,Jazz,1.0,-0.0,Keith Jarrett; Terje Rypdal; Don Cherry,2000·C28 Jazz
+2000,29,15,False,"Folk, World, & Country",1.0,-0.0,Dulce Pontes; Anabela; Maria Ana Bobone,"2000·C29 Folk, World, & Country"
+2000,30,15,False,Electronic,1.0,-0.0,"Kenny ""Dope"" Gonzalez; Hairy Diamond; Terminalhead",2000·C30 Electronic
+2000,31,9,False,Jazz,1.0,-0.0,El Chicano; Tierra; Sapo,2000·C31 Jazz
+2000,32,9,False,Blues,0.8888888888888888,0.5032583347756457,R.L. Burnside; Robert Belfour; Junior Kimbrough,2000·C32 Blues
+2000,33,8,False,Electronic,1.0,-0.0,Jersey Street; Limbo Experience; François Kevorkian,2000·C33 Electronic
+2000,34,4,False,Pop,1.0,-0.0,The Overlanders; Julie Grant; The Breakaways,2000·C34 Pop
+2000,35,3,False,Electronic,1.0,-0.0,Amber; Jimmy Somerville; Shawn Christopher,2000·C35 Electronic
+2003,0,706,True,Pop,0.6280193236714976,1.4057044418755065,Kylie Minogue; Oasis; Queen,2003·C0 Pop
+2003,1,472,True,Reggae,0.9957356076759062,0.03971453587483898,Horace Andy; John Holt; The Upsetters,2003·C1 Reggae
+2003,2,443,True,Blues,0.639386189258312,1.5523166421092511,Muddy Waters; Big Joe Turner; Leadbelly,2003·C2 Blues
+2003,3,423,True,"Folk, World, & Country",0.5219638242894057,1.4711615501780237,Nat King Cole; Dean Martin; Bing Crosby,"2003·C3 Folk, World, & Country"
+2003,4,307,True,Latin,0.4149377593360996,1.7424688214594874,Zuco 103; Jorge Ben; Astrud Gilberto,2003·C4 Latin
+2003,5,307,True,Funk / Soul,0.8841698841698842,0.6847959131602015,Marvin Gaye; James Brown; Kool & The Gang,2003·C5 Funk / Soul
+2003,6,272,True,Hip Hop,0.9090909090909091,0.5280227805461699,Black Eyed Peas; Snoop Dogg; 2Pac,2003·C6 Hip Hop
+2003,7,259,True,Rock,0.968,0.25388610908253234,Anthrax; Green Day; Franz Ferdinand,2003·C7 Rock
+2003,8,255,True,Jazz,0.8438818565400844,0.9807030540984322,Ella Fitzgerald; Norah Jones; Louis Armstrong,2003·C8 Jazz
+2003,9,236,True,Electronic,0.9216589861751152,0.5432061705579275,Late Night Alumni; Kaskade; StoneBridge,2003·C9 Electronic
+2003,10,192,True,Latin,0.6114285714285714,1.672814391716315,Celia Cruz; Tito Puente; Ray Barretto,2003·C10 Latin
+2003,11,157,True,Classical,0.9807692307692307,0.15475901417009635,Kiri Te Kanawa; Aled Jones; Antonio Vivaldi,2003·C11 Classical
+2003,12,143,True,Pop,1.0,-0.0,Rob De Nijs; Boudewijn de Groot; Louis Neefs,2003·C12 Pop
+2003,13,101,True,Pop,0.9696969696969697,0.19590927087360493,Cliff Richard; Ricchi E Poveri; Alice,2003·C13 Pop
+2003,14,93,True,Electronic,0.9655172413793104,0.21639693245126462,DJ Tiësto; Novaspace; Rank 1,2003·C14 Electronic
+2003,15,91,True,Reggae,0.7912087912087912,0.8941906947264517,Sean Paul; Beenie Man; Elephant Man,2003·C15 Reggae
+2003,16,86,True,Latin,0.5921052631578947,0.9753817903274211,Don Omar; Nicky Jam; Zion y Lennox,2003·C16 Latin
+2003,17,86,True,"Folk, World, & Country",0.8271604938271605,0.8627233768408669,Donovan; Bert Jansch; Clannad,"2003·C17 Folk, World, & Country"
+2003,18,61,True,Pop,0.9122807017543859,0.5623134291939209,Coldplay; Backstreet Boys; Alcazar,2003·C18 Pop
+2003,19,47,True,"Folk, World, & Country",0.7446808510638298,1.1921488389669828,Katia Guerreiro; Amália Rodrigues; Maria Da Fé,"2003·C19 Folk, World, & Country"
+2003,20,41,True,Jazz,0.9117647058823529,0.5115779700152473,Archie Shepp; Yusef Lateef; Hank Crawford,2003·C20 Jazz
+2003,21,36,True,Pop,0.6470588235294118,0.9366673818775626,Youssou N'Dour; Okna Tsahan Zam; Kate Yanai,2003·C21 Pop
+2003,22,29,True,Jazz,0.5384615384615384,1.6691803368667308,Buddy Guy; Charles Earland; Lalo Schifrin,2003·C22 Jazz
+2003,23,25,True,Funk / Soul,0.5,1.3250112108241772,Imagination; Heatwave; The Real Thing,2003·C23 Funk / Soul
+2003,24,22,True,Hip Hop,1.0,-0.0,Azra; Sido; Harris,2003·C24 Hip Hop
+2003,25,19,False,Latin,0.9230769230769231,0.39124356362925566,Roberto Goyeneche; La Chicana; Astor Piazzolla,2003·C25 Latin
+2003,26,17,False,Reggae,1.0,-0.0,"Bunji Garlin; Toriano ""Onyan"" Edwards; Bobo",2003·C26 Reggae
+2003,27,15,False,"Folk, World, & Country",1.0,-0.0,Doc Watson; Fred Price; The Country Gentlemen,"2003·C27 Folk, World, & Country"
+2003,28,15,False,Reggae,1.0,-0.0,African Jamaicans; Love Joys; K.C. White,2003·C28 Reggae
+2003,29,10,False,Rock,0.2857142857142857,1.950212064914747,The Blind Boys Of Alabama; Kathleen Edwards; My Morning Jacket,2003·C29 Rock
+2003,30,10,False,Funk / Soul,1.0,-0.0,Eloise Laws; The Carstairs; Rosey Jones,2003·C30 Funk / Soul
+2003,31,10,False,Jazz,1.0,-0.0,New Orleans Wanderers; Jelly Roll Morton; New Orleans Bootblacks,2003·C31 Jazz
+2003,32,10,False,Funk / Soul,1.0,-0.0,Selection; Mac Thornhill; Onyx,2003·C32 Funk / Soul
+2003,33,8,False,Hip Hop,1.0,-0.0,Aesop Rock; Akrobatik; Mr. Lif,2003·C33 Hip Hop
+2003,34,7,False,Rock,0.8333333333333334,0.6500224216483541,Adam Green; Belle & Sebastian; The Hidden Cameras,2003·C34 Rock
+2003,35,7,False,Hip Hop,1.0,-0.0,J-Live; Talib Kweli; Oddisee,2003·C35 Hip Hop
+2003,36,7,False,Hip Hop,1.0,-0.0,Lyrics Born; Lateef The Truth Speaker; The Gift Of Gab,2003·C36 Hip Hop
+2003,37,5,False,Rock,1.0,-0.0,Jesse Malin; Adam Masterson; Billy Bragg & The Blokes,2003·C37 Rock
+2003,38,5,False,Funk / Soul,1.0,-0.0,The Olympics; The Mirettes; Curtis Lee,2003·C38 Funk / Soul
+2006,0,734,True,Pop,0.5211726384364821,1.7566795357658334,Bob Sinclar; Rihanna; Timbaland,2006·C0 Pop
+2006,1,536,True,Funk / Soul,0.4823008849557522,2.019648004560456,Marvin Gaye; Rufus Thomas; Leadbelly,2006·C1 Funk / Soul
+2006,2,479,True,Pop,0.6736111111111112,1.2687858240288175,Hot Chocolate; Kool & The Gang; Wham!,2006·C2 Pop
+2006,3,343,True,Electronic,0.9734513274336283,0.1767766970180548,Cascada; DJ Tiësto; Scooter,2006·C3 Electronic
+2006,4,343,True,Electronic,0.5797665369649806,1.5197223457643072,Koop; S-Tone Inc.; The Dining Rooms,2006·C4 Electronic
+2006,5,323,True,Reggae,0.9968152866242038,0.03100323586643739,Dennis Brown; John Holt; Gregory Isaacs,2006·C5 Reggae
+2006,6,274,True,"Folk, World, & Country",0.9545454545454546,0.3249773573267027,Johnny Cash; Eddy Arnold; George Jones,"2006·C6 Folk, World, & Country"
+2006,7,269,True,Jazz,0.7649572649572649,1.156229308640086,Nina Simone; Cannonball Adderley; Stan Getz,2006·C7 Jazz
+2006,8,262,True,Pop,0.7416666666666667,1.1712779856649222,Elvis Presley; Ella Fitzgerald; Bing Crosby,2006·C8 Pop
+2006,9,241,True,Pop,0.8777292576419214,0.7000992321690745,Rob De Nijs; Marianne Rosenberg; André Hazes,2006·C9 Pop
+2006,10,186,True,Hip Hop,0.9248554913294798,0.5010531109778924,Black Eyed Peas; Snoop Dogg; 50 Cent,2006·C10 Hip Hop
+2006,11,162,True,Hip Hop,1.0,-0.0,Manuellsen; Ghostface Killah; Pitbull,2006·C11 Hip Hop
+2006,12,158,True,"Folk, World, & Country",0.7664233576642335,1.1648635741449527,Ali Farka Touré; Tinariwen; Toumani Diabaté,"2006·C12 Folk, World, & Country"
+2006,13,153,True,Rock,1.0,-0.0,Avenged Sevenfold; Trivium; As I Lay Dying,2006·C13 Rock
+2006,14,140,True,Classical,0.904,0.5791306270035315,Ennio Morricone; Antonio Vivaldi; Johann Sebastian Bach,2006·C14 Classical
+2006,15,104,True,Latin,0.8131868131868132,0.7923780688726516,Ray Barretto; Tito Puente; Mongo Santamaria,2006·C15 Latin
+2006,16,103,True,Pop,0.4787234042553192,1.6798444405214976,The Beach Boys; Manfred Mann; Fairport Convention,2006·C16 Pop
+2006,17,67,True,Electronic,1.0,-0.0,Joey Negro; Reel People; Danny Clark & Jay Benham,2006·C17 Electronic
+2006,18,58,True,Jazz,0.6,1.3709505944546687,Tanghetto; Federico Aubele; Freedom Dub,2006·C18 Jazz
+2006,19,56,True,Electronic,1.0,-0.0,Gui Boratto; Justice; Jürgen Paape,2006·C19 Electronic
+2006,20,49,True,Classical,0.9767441860465116,0.15935006268563445,Il Divo; Luciano Pavarotti; Bryn Terfel,2006·C20 Classical
+2006,21,45,True,Pop,0.9772727272727273,0.15649106290570153,Juliette Gréco; Brigitte Bardot; Yves Montand,2006·C21 Pop
+2006,22,45,True,Funk / Soul,0.9705882352941176,0.19143325481419343,Lee Dorsey; The Meters; Curtis Mayfield,2006·C22 Funk / Soul
+2006,23,36,True,"Folk, World, & Country",1.0,-0.0,Fanfare Ciocărlia; Amsterdam Klezmer Band; Shantel,"2006·C23 Folk, World, & Country"
+2006,24,34,True,"Folk, World, & Country",0.47619047619047616,1.3566695198333112,Son House; Dennis McGee; John Doe,"2006·C24 Folk, World, & Country"
+2006,25,31,True,Rock,1.0,-0.0,Patti Smith; The Heartbreakers; The Damned,2006·C25 Rock
+2006,26,27,True,Funk / Soul,1.0,-0.0,Johnny Williams; The Radiants; The Notations,2006·C26 Funk / Soul
+2006,27,26,True,Latin,0.96,0.24229218908241482,Omara Portuondo; Rubén González; Estrellas De Areito,2006·C27 Latin
+2006,28,26,True,Hip Hop,0.6428571428571429,1.2870540281187268,Roots Manuva; Ty; Papa Levi,2006·C28 Hip Hop
+2006,29,26,True,Pop,1.0,-0.0,Toto Cutugno; Rita Pavone; Ornella Vanoni,2006·C29 Pop
+2006,30,25,True,Jazz,0.9090909090909091,0.4394969869215134,Sara K.; Valerie Joyce; Larry Coryell,2006·C30 Jazz
+2006,31,24,True,Hip Hop,1.0,-0.0,Boogie Down Productions; Busy Boys; Kay Gee The All,2006·C31 Hip Hop
+2006,32,21,True,"Folk, World, & Country",1.0,-0.0,Dieter Süverkrüp; Hannes Wader; Gerhard Schöne,"2006·C32 Folk, World, & Country"
+2006,33,20,True,"Folk, World, & Country",0.95,0.28639695711595625,Martin Simpson; Bellowhead; Spiers & Boden,"2006·C33 Folk, World, & Country"
+2006,34,15,False,Electronic,0.9285714285714286,0.37123232664087563,Mozez; Kinobe; No Logo,2006·C34 Electronic
+2006,35,15,False,"Folk, World, & Country",1.0,-0.0,Jack Rose; James Blackshaw; Sean Smith,"2006·C35 Folk, World, & Country"
+2006,36,14,False,Electronic,1.0,-0.0,"Slipmatt; SMD; CLSM & Billy ""Daniel"" Bunter",2006·C36 Electronic
+2006,37,14,False,Electronic,0.5,1.0,The New Mastersounds; Kokolo Afrobeat Orchestra; Zamali,2006·C37 Electronic
+2006,38,14,False,Jazz,0.9230769230769231,0.39124356362925566,Silje Nergaard; New Cool Collective; Toots Thielemans,2006·C38 Jazz
+2006,39,14,False,Pop,0.9285714285714286,0.37123232664087563,Goran Bregović; Ewelina Flinta; Edyta Górniak,2006·C39 Pop
+2006,40,14,False,Rock,0.9166666666666666,0.41381685030363374,Josh Ritter; Midlake; The Felice Brothers,2006·C40 Rock
+2006,41,13,False,Pop,0.7692307692307693,0.7793498372920851,Desireless; Rose Laurens; Jakie Quartz,2006·C41 Pop
+2006,42,11,False,"Folk, World, & Country",1.0,-0.0,Asere; Rene Ferrer; Lena Ferrer,"2006·C42 Folk, World, & Country"
+2006,43,9,False,Jazz,0.875,0.5435644431995964,The Latin Blues Band; Moon People; Orquesta Olivieri,2006·C43 Jazz
+2006,44,7,False,Electronic,1.0,-0.0,The Wideboys; Cahill; Love To Infinity,2006·C44 Electronic
+2006,45,7,False,Rock,0.5714285714285714,0.9852281360342515,Sufjan Stevens; Devendra Banhart; Bright Eyes,2006·C45 Rock
+2006,46,7,False,Latin,1.0,-0.0,Daddy Yankee; Julio Voltio; Don Omar,2006·C46 Latin
+2009,0,883,True,Pop,0.5567715458276333,1.6067222746087164,Lady Gaga; David Guetta; Rihanna,2009·C0 Pop
+2009,1,573,True,Pop,0.3448275862068966,2.2397746889694963,Elvis Presley; Johnny Cash; Chuck Berry,2009·C1 Pop
+2009,2,478,True,Funk / Soul,0.6343283582089553,1.3750104198801032,"Aretha Franklin; Earth, Wind & Fire; The O'Jays",2009·C2 Funk / Soul
+2009,3,419,True,Pop,0.5,1.449493335684889,Cyndi Lauper; Daryl Hall & John Oates; Whitney Houston,2009·C3 Pop
+2009,4,395,True,Blues,0.6833333333333333,1.457331118779745,Bo Diddley; Howlin' Wolf; John Lee Hooker,2009·C4 Blues
+2009,5,353,True,Pop,0.4896551724137931,1.7383685945202587,The Human League; David Bowie; Simple Minds,2009·C5 Pop
+2009,6,328,True,Hip Hop,0.40492957746478875,1.8272713754238843,Faithless; Groove Armada; R. Kelly,2009·C6 Hip Hop
+2009,7,275,True,Reggae,1.0,-0.0,The Upsetters; Dennis Brown; John Holt,2009·C7 Reggae
+2009,8,263,True,Electronic,0.5679012345679012,1.9793392619544774,José González; Wax Tailor; Grizzly Bear,2009·C8 Electronic
+2009,9,233,True,Electronic,0.8636363636363636,0.638589642418036,Crookers; Freemasons; Chromeo,2009·C9 Electronic
+2009,10,204,True,Electronic,1.0,-0.0,Armin van Buuren; R.I.O; ATB,2009·C10 Electronic
+2009,11,155,True,Jazz,0.918918918918919,0.5860785386921495,Nina Simone; Louis Armstrong; Billie Holiday,2009·C11 Jazz
+2009,12,112,True,"Folk, World, & Country",0.9746835443037974,0.1956470312972624,Orchestra Baobab; Ali Farka Touré; Orchestre T.P.O.K. Jazz,"2009·C12 Folk, World, & Country"
+2009,13,96,True,Latin,0.971830985915493,0.21329377418505296,Celia Cruz; Beny Moré; Omara Portuondo,2009·C13 Latin
+2009,14,93,True,Pop,0.9375,0.4229744787704307,Cliff Richard; France Gall; Françoise Hardy,2009·C14 Pop
+2009,15,81,True,Classical,0.8518518518518519,0.6051865766334206,Wolfgang Amadeus Mozart; Frédéric Chopin; Johann Sebastian Bach,2009·C15 Classical
+2009,16,75,True,"Folk, World, & Country",0.625,1.2987949406953985,Gnonnas Pedro; Kyeremateng Atwede & The Kyeremateng Stars; The Uhuru Dance Band,"2009·C16 Folk, World, & Country"
+2009,17,73,True,Rock,0.532258064516129,1.8984104329913922,Vangelis; Mike Oldfield; Ennio Morricone,2009·C17 Rock
+2009,18,72,True,Classical,0.9846153846153847,0.11467550533614673,Placido Domingo; Wiener Philharmoniker; Lesley Garrett,2009·C18 Classical
+2009,19,71,True,Latin,0.6206896551724138,1.4040103147743337,Elizeth Cardoso; Elza Soares; Francisco Alves,2009·C19 Latin
+2009,20,60,True,Latin,0.8260869565217391,1.0144044449514424,Los Destellos; Compay Quinto; Manzanita Y Su Conjunto,2009·C20 Latin
+2009,21,57,True,Rock,0.6470588235294118,1.2769304753392905,Peter Broderick; Alessi's Ark; The Union,2009·C21 Rock
+2009,22,46,True,Electronic,0.6666666666666666,0.9182958340544896,Eisenfunk; Tyske Ludder; The House Of Usher,2009·C22 Electronic
+2009,23,42,True,Funk / Soul,0.5,1.4056390622295665,Tunji Oyelana & The Benders; Voices Of Darkness; Peacocks Guitar Band,2009·C23 Funk / Soul
+2009,24,35,True,Electronic,1.0,-0.0,Benga; DJ Distance; Untold,2009·C24 Electronic
+2009,25,30,True,Electronic,0.6,0.9709505944546686,Ryan Paris; Koto; Max-Him,2009·C25 Electronic
+2009,26,27,True,"Folk, World, & Country",1.0,-0.0,Keith Urban; George Strait; Kenny Chesney,"2009·C26 Folk, World, & Country"
+2009,27,22,True,Pop,1.0,-0.0,Domenico Modugno; Ferruccio Tagliavini; Alessandro Ziliani,2009·C27 Pop
+2009,28,22,True,Latin,0.6,1.1883763717345073,Tito Paris; Marcin Kydryński; Anna Maria Jopek,2009·C28 Latin
+2009,29,22,True,Funk / Soul,0.4,1.5219280948873621,Joe Bataan; Monguito Santamaria; 125th Street Candy Store,2009·C29 Funk / Soul
+2009,30,16,False,Rock,1.0,-0.0,John Grant; The Black Keys; Fleet Foxes,2009·C30 Rock
+2009,31,12,False,"Folk, World, & Country",1.0,-0.0,Bob Wills & His Texas Playboys; Al Dexter; Milton Brown,"2009·C31 Folk, World, & Country"
+2009,32,11,False,Unknown,,,Dubmatix; Ruts DC; Dub Spencer & Trance Hill,2009·C32 Unknown
+2009,33,9,False,Electronic,1.0,-0.0,Frankie Knuckles; Alex Kenji; Director's Cut,2009·C33 Electronic
+2009,34,8,False,Pop,0.7142857142857143,0.863120568566631,Frank Boeijen Groep; De Poema's; Van Dik Hout,2009·C34 Pop
+2009,35,7,False,"Folk, World, & Country",0.8571428571428571,0.5916727785823275,Tim Buckley; Tom Rush; Phil Ochs,"2009·C35 Folk, World, & Country"
+2009,36,4,False,Rock,1.0,-0.0,Joshua Williams; Dane Rumble; Kids Of 88,2009·C36 Rock
+2009,37,4,False,Unknown,,,The Vaccines; Beady Eye; Miles Kane,2009·C37 Unknown
+2012,0,1029,True,Pop,0.4829683698296837,1.3638089887859242,Pitbull; Avicii; Calvin Harris,2012·C0 Pop
+2012,1,736,True,Pop,0.5099337748344371,2.121125573728808,Etta James; Johnny Cash; Elvis Presley,2012·C1 Pop
+2012,2,475,True,Pop,0.46875,1.9706595881506468,Wham!; The Human League; Duran Duran,2012·C2 Pop
+2012,3,402,True,Blues,0.5402298850574713,1.9130244193182597,John Lee Hooker; Fats Domino; Howlin' Wolf,2012·C3 Blues
+2012,4,375,True,Reggae,0.9918478260869565,0.07576380761925863,Gregory Isaacs; Derrick Morgan; John Holt,2012·C4 Reggae
+2012,5,347,True,Rock,0.5842293906810035,1.5627052594936437,The Byrds; Bob Dylan; Electric Light Orchestra,2012·C5 Rock
+2012,6,273,True,Jazz,0.5189873417721519,1.598835563621959,Duke Ellington; Stan Getz; Antonio Carlos Jobim,2012·C6 Jazz
+2012,7,257,True,Hip Hop,0.6,1.642860942132364,Run-DMC; Jay-Z; Soul II Soul,2012·C7 Hip Hop
+2012,8,140,True,Classical,0.9774436090225563,0.15556286259996746,Claude Debussy; Ludwig Van Beethoven; Maurice Ravel,2012·C8 Classical
+2012,9,127,True,Rock,0.6440677966101694,1.3666973625904832,Alt-J; Editors; Tame Impala,2012·C9 Rock
+2012,10,106,True,Rock,0.8068181818181818,0.8692610005277646,Supergrass; Yellowcard; The Dandy Warhols,2012·C10 Rock
+2012,11,101,True,Latin,0.6730769230769231,1.5070891295631186,Roberto Roena; Quantic; Louie Ramirez,2012·C11 Latin
+2012,12,93,True,Electronic,0.978021978021978,0.17438502090188973,Moby; Danny Byrd; Nero,2012·C12 Electronic
+2012,13,90,True,Pop,0.49295774647887325,1.634485772757704,Serge Gainsbourg; Art Blakey & The Jazz Messengers; Juliette Gréco,2012·C13 Pop
+2012,14,89,True,Rock,0.8947368421052632,0.6741429976259743,Screamin' Jay Hawkins; The Coasters; Kip Tyler,2012·C14 Rock
+2012,15,86,True,Classical,0.9736842105263158,0.20188081533118699,Katherine Jenkins; Kiri Te Kanawa; London Philharmonic Orchestra,2012·C15 Classical
+2012,16,56,True,Electronic,1.0,-0.0,Chicane; Above & Beyond; Cosmic Gate,2012·C16 Electronic
+2012,17,50,True,Pop,1.0,-0.0,Nada; Gianna Nannini; Raffaella Carrà,2012·C17 Pop
+2012,18,47,True,"Folk, World, & Country",0.8888888888888888,0.6555861786039423,Luke Bryan; Jake Owen; Brad Paisley,"2012·C18 Folk, World, & Country"
+2012,19,46,True,"Folk, World, & Country",0.8709677419354839,0.6838104214057896,Mahmoud Ahmed; Getachew Mekuria; Alemayehu Eshete,"2012·C19 Folk, World, & Country"
+2012,20,45,True,Rock,0.9411764705882353,0.3227569588973982,Bee Gees; Skyhooks; The La De Das,2012·C20 Rock
+2012,21,44,True,Blues,0.4666666666666667,2.0131324651707385,Lee Hazlewood; Sanford Clark; Ann Margret,2012·C21 Blues
+2012,22,40,True,"Folk, World, & Country",0.43478260869565216,1.632105718491017,Celia Cruz; The Duke Of Iron; Sara Tavares,"2012·C22 Folk, World, & Country"
+2012,23,36,True,Electronic,0.9411764705882353,0.3815804883091629,Hipnosis; Laserdance; Fun Fun,2012·C23 Electronic
+2012,24,35,True,Rock,1.0,-0.0,Van Der Graaf Generator; It Bites; Marillion,2012·C24 Rock
+2012,25,34,True,Pop,0.5882352941176471,1.7360411676599226,First Aid Kit; Liz Green; The Jezabels,2012·C25 Pop
+2012,26,34,True,Rock,1.0,-0.0,Joe Bonamassa; Beth Hart; Von Hertzen Brothers,2012·C26 Rock
+2012,27,33,True,Electronic,1.0,-0.0,Michael Mayer; Superpitcher; Marsen Jules,2012·C27 Electronic
+2012,28,33,True,Rock,0.9090909090909091,0.4394969869215134,Julia Holter; Jonathan Wilson; John Grant,2012·C28 Rock
+2012,29,29,True,"Folk, World, & Country",0.8888888888888888,0.6143694458867568,Lord Kitchener; Lord Invader; Mighty Terror,"2012·C29 Folk, World, & Country"
+2012,30,27,True,"Folk, World, & Country",0.8,0.7219280948873623,Ali Farka Touré; Tamikrest; Temples,"2012·C30 Folk, World, & Country"
+2012,31,23,True,Blues,0.6,0.9709505944546686,Warren Storm; Rocket Morgan; Peto Marlow & The Rhythm Kings,2012·C31 Blues
+2012,32,17,False,Jazz,0.75,1.061278124459133,Allan Taylor; Sara K.; Chris Jones,2012·C32 Jazz
+2012,33,17,False,Pop,1.0,-0.0,The Hunters; Earth And Fire; George Baker Selection,2012·C33 Pop
+2012,34,13,False,Electronic,1.0,-0.0,Cappella; ICE MC; Molella,2012·C34 Electronic
+2012,35,12,False,Hip Hop,1.0,-0.0,Blokkmonsta; Samy Deluxe; Medizin Mann,2012·C35 Hip Hop
+2012,36,11,False,Rock,0.6666666666666666,0.9182958340544896,Kid Baltan; Lynn Vernon; Buck Trail,2012·C36 Rock
+2012,37,9,False,Rock,1.0,-0.0,James Gallagher; Hal Payne; Truitt Forse,2012·C37 Rock
+2012,38,9,False,Funk / Soul,0.8888888888888888,0.5032583347756457,Betty Everett; The Sharpees; Beverly Shaffer,2012·C38 Funk / Soul
+2012,39,7,False,Pop,1.0,-0.0,Xavier Naidoo; Gregor Meyle; Andreas Gabalier,2012·C39 Pop
+2012,40,6,False,Electronic,1.0,-0.0,Motor City Drum Ensemble; Marcus Worgull; Move D,2012·C40 Electronic
+2012,41,5,False,Electronic,1.0,-0.0,Daniel Steinberg; Marcoradi; Claude VonStroke,2012·C41 Electronic
+2012,42,4,False,Electronic,1.0,-0.0,Nicolas Jaar; Azari & III; John Maus,2012·C42 Electronic
+2012,43,4,False,Pop,1.0,-0.0,Arno; Axelle Red; Raymond van het Groenewoud,2012·C43 Pop
+2012,44,3,False,Pop,1.0,-0.0,Glennis Grace; Sieneke; 3JS,2012·C44 Pop
+2012,45,3,False,Unknown,,,Glass Animals; Simian Ghost; Isaac Delusion,2012·C45 Unknown
+2012,46,3,False,Unknown,,,L'Epicier; Singtank; Emily Loizeau,2012·C46 Unknown
+2015,0,794,True,Pop,0.5625,1.4636616723870088,Coldplay; Justin Bieber; Maroon 5,2015·C0 Pop
+2015,1,686,True,Pop,0.502803738317757,2.1616289641819897,Johnny Cash; The Beach Boys; Elvis Presley,2015·C1 Pop
+2015,2,426,True,Pop,0.5384615384615384,1.5428147736529527,The Stranglers; New Order; Spandau Ballet,2015·C2 Pop
+2015,3,418,True,Pop,0.628808864265928,1.6383254540099426,Aretha Franklin; Fleetwood Mac; Cyndi Lauper,2015·C3 Pop
+2015,4,393,True,Reggae,0.9728997289972899,0.2384679352018531,Derrick Morgan; The Upsetters; John Holt,2015·C4 Reggae
+2015,5,232,True,Funk / Soul,0.648936170212766,1.6965066189500733,Otis Redding; Ray Charles; The Drifters,2015·C5 Funk / Soul
+2015,6,180,True,Hip Hop,0.9156626506024096,0.5262185699475356,Fugees; Nelly; OutKast,2015·C6 Hip Hop
+2015,7,161,True,Blues,0.8702290076335878,0.7816019203764709,Bo Diddley; Charley Patton; Howlin' Wolf,2015·C7 Blues
+2015,8,133,True,Electronic,0.9924812030075187,0.06385368546122085,Faithless; Armin van Buuren; Urban Cookie Collective,2015·C8 Electronic
+2015,9,130,True,Classical,0.47058823529411764,2.0367563915851217,Max Richter; Alessandro Alessandroni; Flume,2015·C9 Classical
+2015,10,116,True,Electronic,0.8738738738738738,0.6709805447602113,Fatboy Slim; Orbital; The Beloved,2015·C10 Electronic
+2015,11,107,True,Electronic,0.9647058823529412,0.22028326695127431,Scotch; Ken Laszlo; Digitalo,2015·C11 Electronic
+2015,12,102,True,Rock,0.7439024390243902,1.2898762106893837,Father John Misty; Ryley Walker; Angel Olsen,2015·C12 Rock
+2015,13,73,True,Funk / Soul,0.7142857142857143,1.166342889840669,Golden Earring; Johnny Kendall & The Heralds; Het,2015·C13 Funk / Soul
+2015,14,64,True,Latin,0.8222222222222222,0.6751914401458716,Elis Regina; La Sonora Matancera; Luiz Bonfá,2015·C14 Latin
+2015,15,64,True,Blues,0.6774193548387096,1.3461864280387856,Malcolm Dodds; Chance Halladay; Jimmy Scott,2015·C15 Blues
+2015,16,63,True,Hip Hop,0.9811320754716981,0.13503620280212764,Philanthrope; ASO; Suff Daddy,2015·C16 Hip Hop
+2015,17,55,True,Classical,1.0,-0.0,Claude Debussy; Wolfgang Amadeus Mozart; Ludwig Van Beethoven,2015·C17 Classical
+2015,18,54,True,Rock,0.8846153846153846,0.6219041416291193,Lamb Of God; Sum 41; New Found Glory,2015·C18 Rock
+2015,19,49,True,Jazz,0.8918918918918919,0.49418293484978865,Ronnie Foster; The Blackbyrds; Bobbi Humphrey,2015·C19 Jazz
+2015,20,48,True,Electronic,0.9574468085106383,0.25387844029816153,Pierre Schaeffer; Vladimir Ussachevsky; Edgard Varèse,2015·C20 Electronic
+2015,21,46,True,Pop,0.5,1.0,Reg Owen; Edmundo Ros; Lucille Mapp,2015·C21 Pop
+2015,22,44,True,Pop,0.9743589743589743,0.17203694935311378,Françoise Hardy; Serge Gainsbourg; Charles Aznavour,2015·C22 Pop
+2015,23,37,True,"Folk, World, & Country",0.9444444444444444,0.3095434291503252,Jimmy Minor; Johnny Tyler; The Sunshine Boys Quartet,"2015·C23 Folk, World, & Country"
+2015,24,37,True,Electronic,0.4,1.7219280948873623,Cluster; Popol Vuh; John Barry,2015·C24 Electronic
+2015,25,30,True,Jazz,0.5555555555555556,1.4152689500270954,Claire Martin; Allan Taylor; David Munyon,2015·C25 Jazz
+2015,26,28,True,Jazz,0.5714285714285714,0.9852281360342515,Koko Taylor; Charlie Musselwhite; Michael Burks,2015·C26 Jazz
+2015,27,27,True,Rock,0.9473684210526315,0.2974722489192896,Vance Joy; Peking Duk; Jarryd James,2015·C27 Rock
+2015,28,24,True,Electronic,0.7777777777777778,0.7642045065086203,Singers & Players; Neneh Cherry; Creation Rebel,2015·C28 Electronic
+2015,29,20,True,Pop,0.75,0.8112781244591328,John Farnham; Wa Wa Nee; The Reels,2015·C29 Pop
+2015,30,19,False,Rock,0.7142857142857143,1.1488348542809166,Tony Joe White; The Malcolm Lockyer Orchestra; Little Barrie,2015·C30 Rock
+2015,31,18,False,"Folk, World, & Country",0.6428571428571429,1.1981174211304033,Pentangle; Dana Gillespie; Joan Baez,"2015·C31 Folk, World, & Country"
+2015,32,17,False,"Folk, World, & Country",0.75,0.8112781244591328,Frank Hutchison; The Carter Family; Burnett & Rutherford,"2015·C32 Folk, World, & Country"
+2015,33,17,False,Classical,1.0,-0.0,Bryn Terfel; Herbert von Karajan; Yuja Wang,2015·C33 Classical
+2015,34,15,False,Rock,0.6666666666666666,0.9182958340544896,Michael Nesmith; Larsen-Feiten Band; Bruce Hibbard,2015·C34 Rock
+2015,35,14,False,Rock,1.0,-0.0,Joe Bonamassa; Purson; Dan Patlansky,2015·C35 Rock
+2015,36,14,False,"Folk, World, & Country",0.5,1.4591479170272448,Charles Bradley; The Dap-Kings; Larose Jackson,"2015·C36 Folk, World, & Country"
+2015,37,12,False,Hip Hop,1.0,-0.0,Afrika Bambaataa & Soulsonic Force; Grandmaster Melle Mel & The Furious Five; The System,2015·C37 Hip Hop
+2015,38,10,False,Electronic,0.5,1.4591479170272448,Guts; La Fine Equipe; Blundetto,2015·C38 Electronic
+2015,39,10,False,Reggae,1.0,-0.0,Raging Fyah; Richie Spice; Etana,2015·C39 Reggae
+2015,40,7,False,Jazz,1.0,-0.0,Oliver Nelson; The John Coltrane Quartet; Sonny Rollins,2015·C40 Jazz
+2015,41,7,False,Electronic,0.5,1.5,Novelist; Mumdance; Wiley,2015·C41 Electronic
+2015,42,7,False,Pop,1.0,-0.0,Johannes Genard; Dana Winner; Belle Perez,2015·C42 Pop
+2015,43,6,False,Funk / Soul,1.0,-0.0,Fred Wesley & The JB's; Lyn Collins; Bobby Byrd,2015·C43 Funk / Soul
+2015,44,4,False,Pop,1.0,-0.0,Childish Gambino; Grèn Sémé; Broods,2015·C44 Pop
+2018,0,758,True,Pop,0.6825396825396826,1.2115909519175472,Armin van Buuren; Ariana Grande; Kygo,2018·C0 Pop
+2018,1,392,True,Jazz,0.43312101910828027,2.214432522228927,Elvis Presley; Ella Fitzgerald; Nina Simone,2018·C1 Jazz
+2018,2,385,True,Pop,0.5136986301369864,1.855178464858027,The Cure; The Human League; Madness,2018·C2 Pop
+2018,3,371,True,Reggae,0.9945054945054945,0.05465120304451948,The Pioneers; The Upsetters; Derrick Morgan,2018·C3 Reggae
+2018,4,294,True,Electronic,0.6126482213438735,1.5347068022363883,Robert Miles; Sash!; Boney M.,2018·C4 Electronic
+2018,5,267,True,Blues,0.8240343347639485,0.8927066376681287,Chuck Berry; Howlin' Wolf; Lightnin' Hopkins,2018·C5 Blues
+2018,6,215,True,Hip Hop,0.9789473684210527,0.16439020639275143,ASO; Philanthrope; g mills,2018·C6 Hip Hop
+2018,7,168,True,Funk / Soul,0.9060402684563759,0.5840595907259051,James Brown; Marvin Gaye; Al Green,2018·C7 Funk / Soul
+2018,8,135,True,Electronic,1.0,-0.0,Fred Ventura; Linda Jo Rizzo; Ken Laszlo,2018·C8 Electronic
+2018,9,129,True,Rock,0.7747747747747747,0.9665110484876341,Elton John; Santana; Queen,2018·C9 Rock
+2018,10,115,True,Rock,0.8021978021978022,1.0631041646747614,Fontaines D.C.; Courtney Barnett; Bill Callahan,2018·C10 Rock
+2018,11,107,True,Rock,0.8554216867469879,0.7288702086381003,Status Quo; The Hollies; The Move,2018·C11 Rock
+2018,12,89,True,Pop,0.8571428571428571,0.7228578977329688,J-AX; The Kolors; Shaggy,2018·C12 Pop
+2018,13,69,True,Classical,0.9365079365079365,0.4363919883832714,Wolfgang Amadeus Mozart; Ludwig Van Beethoven; Antonio Vivaldi,2018·C13 Classical
+2018,14,66,True,Rock,0.8518518518518519,0.8875034747415044,The Stone Roses; Ocean Colour Scene; The La's,2018·C14 Rock
+2018,15,65,True,"Folk, World, & Country",1.0,-0.0,The Sunshine Boys Quartet; The Swanee River Boys; Hank Williams Jr.,"2018·C15 Folk, World, & Country"
+2018,16,39,True,Funk / Soul,0.36363636363636365,2.1180782093497093,Alessandro Alessandroni; Franco Micalizzi; Sandro Brugnolini,2018·C16 Funk / Soul
+2018,17,33,True,Rock,0.4444444444444444,1.3921472236645345,Angie McMahon; Mallrat; Hayden James,2018·C17 Rock
+2018,18,31,True,Rock,1.0,-0.0,Soundgarden; 30 Seconds To Mars; Sum 41,2018·C18 Rock
+2018,19,28,True,Electronic,1.0,-0.0,Offaiah; David Penn; Ferreck Dawn,2018·C19 Electronic
+2018,20,28,True,Hip Hop,1.0,-0.0,Ice Cube; Method Man & Redman; Gang Starr,2018·C20 Hip Hop
+2018,21,28,True,Pop,0.9545454545454546,0.26676498780302604,Georges Brassens; Edith Piaf; Jacques Brel,2018·C21 Pop
+2018,22,24,True,Rock,0.7692307692307693,1.1451104143815827,Earl Haynes; Percy Mayfield; Frances Faye,2018·C22 Rock
+2018,23,23,True,Electronic,1.0,-0.0,Jürgen Paape; Jörg Burger; DJ Anna,2018·C23 Electronic
+2018,24,23,True,Latin,0.5454545454545454,0.9940302114769565,Perez Prado And His Orchestra; Ray Conniff And The Singers; Javier Batiz,2018·C24 Latin
+2018,25,22,True,Rock,0.7142857142857143,1.0949143184120975,Piero Umiliani; Amon Düül II; Jan Hammer Group,2018·C25 Rock
+2018,26,22,True,Rock,0.75,0.8112781244591328,Nirvana; Bill Kenwright; Tandem,2018·C26 Rock
+2018,27,21,True,Rock,0.6666666666666666,0.9182958340544896,Bosse; Rio Reiser; Wir Sind Helden,2018·C27 Rock
+2018,28,21,True,Electronic,0.6666666666666666,0.9182958340544896,Dubfire; Enrico Cacace; Minus Sign,2018·C28 Electronic
+2018,29,21,True,"Folk, World, & Country",0.5,1.0,Galt MacDermot; Marumo; Luther Davis Group,"2018·C29 Folk, World, & Country"
+2018,30,18,False,Rock,0.75,0.8112781244591328,Kenny Loggins; 10cc; Climax Blues Band,2018·C30 Rock
+2018,31,17,False,Rock,0.5,1.0,Jim Burgett; Bill Buchanan; Larry Hall,2018·C31 Rock
+2018,32,17,False,Hip Hop,1.0,-0.0,Vince Staples; DJ Khalil; Jaden Smith,2018·C32 Hip Hop
+2018,33,16,False,"Folk, World, & Country",0.7692307692307693,0.9912642605354288,Vince Gill; Martina McBride; George Strait,"2018·C33 Folk, World, & Country"
+2018,34,12,False,Latin,0.8888888888888888,0.5032583347756457,Dom Um Romao; Elza Soares; Gal Costa,2018·C34 Latin
+2018,35,11,False,Electronic,1.0,-0.0,Ilan Bluestone; Solarstone; Day.Din,2018·C35 Electronic
+2018,36,8,False,Electronic,1.0,-0.0,J-Felix; Magic Drum Orchestra; Sly 5th Ave,2018·C36 Electronic
+2018,37,7,False,Electronic,1.0,-0.0,Nitzer Ebb; Shock Taktix; Chrismar Chayell,2018·C37 Electronic
+2018,38,6,False,Electronic,1.0,-0.0,Captain Hook; Rodg; Giuseppe Ottaviani,2018·C38 Electronic
+2018,39,6,False,Jazz,0.3333333333333333,1.584962500721156,"Edd ""Kookie"" Byrnes; The Melodeers; The Penguins",2018·C39 Jazz
+2018,40,5,False,Electronic,1.0,-0.0,John '00' Fleming; Radion 6; Davey Asprey,2018·C40 Electronic
+2018,41,3,False,Electronic,1.0,-0.0,Two Of China; MCL (Micro Chip League); WestBam,2018·C41 Electronic
+2021,0,599,True,Electronic,0.444794952681388,1.632747361016278,The Weeknd; Coldplay; Ed Sheeran,2021·C0 Electronic
+2021,1,571,True,Rock,0.38837920489296635,1.9534754892717867,Elton John; Blondie; Queen,2021·C1 Rock
+2021,2,463,True,Funk / Soul,0.3757396449704142,1.950699161572854,Elvis Presley; Nina Simone; Aretha Franklin,2021·C2 Funk / Soul
+2021,3,345,True,Reggae,1.0,-0.0,Alton Ellis; The Heptones; Tommy McCook & The Supersonics,2021·C3 Reggae
+2021,4,290,True,Jazz,0.4021164021164021,2.0823728640941033,Ella Fitzgerald; Peggy Lee; Louis Armstrong,2021·C4 Jazz
+2021,5,197,True,Hip Hop,0.9738562091503268,0.19587805804542602,Blue Wednesday; No Spirit; Mondo Loops,2021·C5 Hip Hop
+2021,6,169,True,Rock,0.9797297297297297,0.14295535512672705,The Boys; UK Subs; Angelic Upstarts,2021·C6 Rock
+2021,7,168,True,Blues,0.6722689075630253,1.2060701544067287,Chuck Berry; Howlin' Wolf; Blind Lemon Jefferson,2021·C7 Blues
+2021,8,161,True,Hip Hop,0.8472222222222222,0.7629207986045781,OutKast; 50 Cent; Public Enemy,2021·C8 Hip Hop
+2021,9,159,True,Rock,0.49295774647887325,1.6308895521437001,Kylie Minogue; Cher; Saint Etienne,2021·C9 Rock
+2021,10,145,True,Rock,0.8,1.0173099518860842,The Spencer Davis Group; Kevin Coyne; Hawkwind,2021·C10 Rock
+2021,11,123,True,Electronic,0.3875,2.4242450587075193,Quantic; Os Brazões; Honshu Lo fi,2021·C11 Electronic
+2021,12,95,True,Electronic,1.0,-0.0,Disciples; Bicep; Robert Miles,2021·C12 Electronic
+2021,13,90,True,Latin,0.5333333333333333,1.6328621772748109,"Titus Turner; Don & Dewey; Huey ""Piano"" Smith & His Clowns",2021·C13 Latin
+2021,14,57,True,"Folk, World, & Country",0.7708333333333334,1.0856071782806402,Bobbie Gentry; Dolly Parton; Kenny Rogers & The First Edition,"2021·C14 Folk, World, & Country"
+2021,15,52,True,Funk / Soul,0.7931034482758621,1.0634318575651136,Ebo Taylor; Manu Dibango; Marumo,2021·C15 Funk / Soul
+2021,16,43,True,Funk / Soul,1.0,-0.0,Bill Withers; The Impressions; Brenton Wood,2021·C16 Funk / Soul
+2021,17,39,True,Latin,0.9615384615384616,0.23519338181924143,Conjunto Tipico Vallenato; Rodolfo Y Su Típica RA 7; Los Corraleros De Majagual,2021·C17 Latin
+2021,18,36,True,Pop,1.0,-0.0,Sandie Shaw; Loreen; Dana,2021·C18 Pop
+2021,19,36,True,Rock,0.9666666666666667,0.21084230031853213,Wilco; Low; Razorlight,2021·C19 Rock
+2021,20,28,True,Pop,1.0,-0.0,CKay; Stormzy; DBN Gogo,2021·C20 Pop
+2021,21,22,True,Rock,0.6666666666666666,0.9182958340544896,Mad Caddies; Ballyhoo!; RAS 1,2021·C21 Rock
+2021,22,19,False,Pop,0.6875,0.8960382325345574,Noemi; Mahmood; Sangiovanni,2021·C22 Pop
+2021,23,16,False,Electronic,1.0,-0.0,Exposé; Lil Suzy; Debbie Deb,2021·C23 Electronic
+2021,24,15,False,Funk / Soul,1.0,-0.0,Luis Bacalov; Stelvio Cipriani; Paolo Vasile,2021·C24 Funk / Soul
+2021,25,14,False,Latin,1.0,-0.0,Ray Barretto; Celia Cruz; Eddie Palmieri,2021·C25 Latin
+2021,26,11,False,Rock,0.8,0.7219280948873623,Nico; Nick Drake; The Velvet Underground,2021·C26 Rock
+2021,27,10,False,Electronic,1.0,-0.0,Bigod 20; Robotiko Rejekto; Moskwa TV,2021·C27 Electronic
+2021,28,10,False,Rock,1.0,-0.0,The West Coast Pop Art Experimental Band; The Sonics; ? & The Mysterians,2021·C28 Rock
+2021,29,9,False,Electronic,0.5,1.0,Anne Clark; Red Zebra; De Brassers,2021·C29 Electronic
+2021,30,6,False,Pop,1.0,-0.0,Charles Aznavour; Edith Piaf; Jacques Brel,2021·C30 Pop
+2021,31,3,False,Unknown,,,Joey James; Static Disco; Mark Johnstone,2021·C31 Unknown
+2024,0,487,True,Pop,0.5250836120401338,1.7456870484495413,Duran Duran; New Order; Tina Turner,2024·C0 Pop
+2024,1,407,True,Pop,0.49700598802395207,1.2659148527417041,David Guetta; Tate McRae; Teddy Swims,2024·C1 Pop
+2024,2,291,True,Funk / Soul,0.32242990654205606,2.3565421381708367,Elvis Presley; The Drifters; Frank Sinatra,2024·C2 Funk / Soul
+2024,3,278,True,Pop,0.6168831168831169,1.6884283952926622,Pet Shop Boys; Whitney Houston; Robbie Williams,2024·C3 Pop
+2024,4,251,True,Rock,0.3448275862068966,2.0549251126266013,Elton John; Cher; Queen,2024·C4 Rock
+2024,5,236,True,Reggae,0.9957264957264957,0.03978620802593743,Horace Andy; Ken Boothe; Alton Ellis,2024·C5 Reggae
+2024,6,203,True,Blues,0.43790849673202614,1.804511416342942,Johnny Cash; Chuck Berry; Memphis Minnie,2024·C6 Blues
+2024,7,171,True,Rock,0.7222222222222222,1.369339636272723,The Byrds; The Monkees; Love,2024·C7 Rock
+2024,8,78,True,Electronic,0.9871794871794872,0.0989590953557431,Linda Jo Rizzo; Brian Ice; Italove,2024·C8 Electronic
+2024,9,77,True,Electronic,0.3698630136986301,1.6619973923355587,Stan Getz; John Coltrane; Maysa Matarazzo,2024·C9 Electronic
+2024,10,58,True,Pop,0.8076923076923077,0.9989525689736319,Imagine Dragons; Stray Kids; Mako,2024·C10 Pop
+2024,11,53,True,Rock,0.926829268292683,0.37764632137370024,Elvis Costello; Rancid; Tom Morello,2024·C11 Rock
+2024,12,47,True,"Folk, World, & Country",0.375,2.311278124459133,Piero Piccioni; Carter Burwell; Nico Fidenco,"2024·C12 Folk, World, & Country"
+2024,13,46,True,Electronic,0.38461538461538464,2.1339375660949167,Burna Boy; Don Toliver; Playboi Carti,2024·C13 Electronic
+2024,14,36,True,Pop,0.9130434782608695,0.4262286569981449,Primal Scream; The Soup Dragons; The Nivens,2024·C14 Pop
+2024,15,30,True,Rock,1.0,-0.0,The Telescopes; Lush; Blind Mr. Jones,2024·C15 Rock
+2024,16,26,True,Electronic,1.0,-0.0,Disco Volante; The Goo-Q; Billy London,2024·C16 Electronic
+2024,17,24,True,"Folk, World, & Country",1.0,-0.0,Anne Briggs; Bridget St. John; Roy Harper,"2024·C17 Folk, World, & Country"
+2024,18,19,False,Hip Hop,1.0,-0.0,Ice Cube; Snoop Dogg; Method Man,2024·C18 Hip Hop
+2024,19,19,False,Funk / Soul,0.7894736842105263,0.9132829641650988,Harry Belafonte; Sarah Vaughan; Solomon Burke,2024·C19 Funk / Soul
+2024,20,19,False,Electronic,1.0,-0.0,Armin van Buuren; Nalin & Kane; Three Drives,2024·C20 Electronic
+2024,21,18,False,Latin,0.9285714285714286,0.37123232664087563,Celia Cruz; La Sonora Matancera; Mongo Santamaria,2024·C21 Latin
+2024,22,16,False,Rock,0.75,1.061278124459133,Devo; Nellee Hooper; Joan Jett,2024·C22 Rock
+2024,23,16,False,Electronic,1.0,-0.0,Uf0; Inkipak; The Future Sound Of London,2024·C23 Electronic
+2024,24,15,False,Electronic,0.5,1.0,Patrick Cowley; Cabaret Voltaire; Basil Kirchin,2024·C24 Electronic
+2024,25,14,False,Funk / Soul,0.7857142857142857,0.74959525725948,Gwen McCrae; Betty Wright; Rusty Bryant,2024·C25 Funk / Soul
+2024,26,14,False,Blues,1.0,-0.0,The El Dorados; The Spaniels; The Flamingos,2024·C26 Blues
+2024,27,13,False,Funk / Soul,0.8,0.7219280948873623,Eddie Floyd; Johnnie Taylor; Shirley Brown,2024·C27 Funk / Soul
+2024,28,9,False,Rock,1.0,-0.0,Man; Be Bop Deluxe; The Sensational Alex Harvey Band,2024·C28 Rock
+2024,29,4,False,Rock,1.0,-0.0,Dave Edmunds; Starry Eyed And Laughing; Dr. Feelgood,2024·C29 Rock
+2024,30,4,False,Rock,1.0,-0.0,Little Feat; Valerie Carter; Gram Parsons,2024·C30 Rock
+2024,31,3,False,Rock,1.0,-0.0,45 Grave; Switchblade Symphony; The Damned,2024·C31 Rock
+2024,32,3,False,Rock,1.0,-0.0,Robbie Dupree; Pages; Maria Muldaur,2024·C32 Rock

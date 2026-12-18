@@ -1,0 +1,5 @@
+﻿method,n_queries,target_catalog_coverage,warm_query_fraction,fallback_fraction
+Embedding,500,0.712,0.708,0.036
+ItemCF,500,0.712,0.708,0.036
+PersonalizedPageRank,500,0.712,0.708,0.036
+Popularity,500,0.712,0.708,0.0

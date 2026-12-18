@@ -1,0 +1,8 @@
+﻿pemeriksaan,lulus
+Setiap snapshot memiliki partisi,True
+Partisi mencakup seluruh LCC snapshot,True
+"Jaccard dalam (0, 1]",True
+Artis bersama tidak melebihi ukuran komunitas,True
+Setiap komunitas dilacak punya satu lineage,True
+Satu peristiwa masuk per komunitas dilacak (selain snapshot awal),True
+Porsi genre per snapshot berjumlah 1,True

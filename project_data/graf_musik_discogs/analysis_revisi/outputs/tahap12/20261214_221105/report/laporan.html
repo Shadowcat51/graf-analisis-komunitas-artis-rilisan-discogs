@@ -1,0 +1,1505 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Laporan penelitian graf musik</title>
+<style>
+body{max-width:1100px;margin:40px auto;padding:0 22px;
+font:16px/1.65 Arial,sans-serif;color:#182f29}
+h1,h2{line-height:1.2}h2{margin-top:36px}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{padding:8px;border:1px solid #bbc5bd;text-align:left}
+th{background:#edf1e9}.table{overflow:auto}
+.note{background:#f4f1e9;padding:16px}
+@media print{body{max-width:none;margin:0}table{font-size:10px}
+h2{break-after:avoid}tr{break-inside:avoid}}
+</style></head><body>
+<h1>Analisis komunitas artis dan dinamika komposisi genre</h1>
+<p class="note">Ringkasan otomatis dari hasil penelitian.
+Naskah ini memerlukan pembahasan kelompok dan referensi ilmiah
+sebelum digunakan sebagai laporan akademik akhir.</p>
+
+<p>Versi ekspor: 20261214_221105.</p>
+
+<h2>Tujuan dan batas interpretasi</h2>
+<p>Penelitian menganalisis ko-kemunculan artis dalam rilisan
+kompilasi Discogs, komunitas struktural, artis penghubung,
+perubahan komposisi genre, dan rekomendasi untuk melengkapi
+kumpulan artis. Node merepresentasikan artis. Genre merupakan
+atribut turunan metadata rilisan.</p>
+<p>Edge tidak membuktikan kolaborasi, pengaruh langsung,
+atau hubungan sebab-akibat. Perubahan komunitas dan genre
+dibaca sebagai perubahan komposisi dalam sampel penelitian.
+Tahun rilisan tidak selalu merupakan tahun penciptaan musik.</p>
+
+<h2>Data dan pembersihan</h2>
+<div class="table"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>keluaran</th>
+      <th>jumlah</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Artis bersih</td>
+      <td>165201</td>
+    </tr>
+    <tr>
+      <td>Rilisan bersih</td>
+      <td>20661</td>
+    </tr>
+    <tr>
+      <td>Relasi bersih</td>
+      <td>517353</td>
+    </tr>
+    <tr>
+      <td>Rilisan kandidat graf</td>
+      <td>19993</td>
+    </tr>
+    <tr>
+      <td>Artis kandidat graf</td>
+      <td>152060</td>
+    </tr>
+    <tr>
+      <td>Artis dengan profil genre</td>
+      <td>165201</td>
+    </tr>
+    <tr>
+      <td>Artis dengan genre seri</td>
+      <td>63049</td>
+    </tr>
+    <tr>
+      <td>Artis tanpa bukti genre dalam cakupan</td>
+      <td>0</td>
+    </tr>
+  </tbody>
+</table></div>
+<h2>Cakupan graf</h2>
+<div class="table"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>graf</th>
+      <th>node</th>
+      <th>edge</th>
+      <th>kepadatan</th>
+      <th>rata2_derajat</th>
+      <th>komponen</th>
+      <th>LCC_node</th>
+      <th>LCC_persen_node</th>
+      <th>artis_kandidat</th>
+      <th>persen_artis_kandidat_masuk_graf</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>global</td>
+      <td>44778</td>
+      <td>828905</td>
+      <td>0.00082683</td>
+      <td>37.023</td>
+      <td>981</td>
+      <td>40753</td>
+      <td>0.91011</td>
+      <td>152060</td>
+      <td>0.29448</td>
+    </tr>
+    <tr>
+      <td>snapshot 2000</td>
+      <td>6266</td>
+      <td>52021</td>
+      <td>0.0026503</td>
+      <td>16.604</td>
+      <td>201</td>
+      <td>5264</td>
+      <td>0.84009</td>
+      <td>25854</td>
+      <td>0.24236</td>
+    </tr>
+    <tr>
+      <td>snapshot 2003</td>
+      <td>6025</td>
+      <td>50482</td>
+      <td>0.0027818</td>
+      <td>16.758</td>
+      <td>231</td>
+      <td>5035</td>
+      <td>0.83568</td>
+      <td>27143</td>
+      <td>0.22197</td>
+    </tr>
+    <tr>
+      <td>snapshot 2006</td>
+      <td>6812</td>
+      <td>59113</td>
+      <td>0.0025482</td>
+      <td>17.356</td>
+      <td>245</td>
+      <td>5580</td>
+      <td>0.81914</td>
+      <td>30042</td>
+      <td>0.22675</td>
+    </tr>
+    <tr>
+      <td>snapshot 2009</td>
+      <td>6895</td>
+      <td>77504</td>
+      <td>0.003261</td>
+      <td>22.481</td>
+      <td>230</td>
+      <td>5666</td>
+      <td>0.82175</td>
+      <td>30779</td>
+      <td>0.22402</td>
+    </tr>
+    <tr>
+      <td>snapshot 2012</td>
+      <td>6696</td>
+      <td>74300</td>
+      <td>0.0033148</td>
+      <td>22.192</td>
+      <td>248</td>
+      <td>5461</td>
+      <td>0.81556</td>
+      <td>31556</td>
+      <td>0.21219</td>
+    </tr>
+    <tr>
+      <td>snapshot 2015</td>
+      <td>5747</td>
+      <td>80368</td>
+      <td>0.0048675</td>
+      <td>27.969</td>
+      <td>221</td>
+      <td>4818</td>
+      <td>0.83835</td>
+      <td>28314</td>
+      <td>0.20297</td>
+    </tr>
+    <tr>
+      <td>snapshot 2018</td>
+      <td>5386</td>
+      <td>63449</td>
+      <td>0.0043752</td>
+      <td>23.561</td>
+      <td>231</td>
+      <td>4115</td>
+      <td>0.76402</td>
+      <td>27989</td>
+      <td>0.19243</td>
+    </tr>
+    <tr>
+      <td>snapshot 2021</td>
+      <td>5423</td>
+      <td>72839</td>
+      <td>0.0049544</td>
+      <td>26.863</td>
+      <td>223</td>
+      <td>4001</td>
+      <td>0.73778</td>
+      <td>27603</td>
+      <td>0.19646</td>
+    </tr>
+    <tr>
+      <td>snapshot 2024</td>
+      <td>4506</td>
+      <td>66776</td>
+      <td>0.0065791</td>
+      <td>29.639</td>
+      <td>207</td>
+      <td>2985</td>
+      <td>0.66245</td>
+      <td>27718</td>
+      <td>0.16257</td>
+    </tr>
+  </tbody>
+</table></div>
+<h2>Statistik struktur</h2>
+<div class="table"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>graf</th>
+      <th>node</th>
+      <th>edge</th>
+      <th>kepadatan</th>
+      <th>derajat_rata2</th>
+      <th>derajat_median</th>
+      <th>derajat_maks</th>
+      <th>node_terisolasi</th>
+      <th>komponen</th>
+      <th>LCC_node</th>
+      <th>LCC_persen_node</th>
+      <th>LCC_edge</th>
+      <th>klaster_rata2</th>
+      <th>transitivitas</th>
+      <th>assortativity_derajat</th>
+      <th>jarak_rata2_LCC_perkiraan</th>
+      <th>diameter_LCC_batas_bawah</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>global</td>
+      <td>44778</td>
+      <td>828905</td>
+      <td>0.00082683</td>
+      <td>37.023</td>
+      <td>13</td>
+      <td>1868</td>
+      <td>0</td>
+      <td>981</td>
+      <td>40753</td>
+      <td>0.91011</td>
+      <td>817088</td>
+      <td>0.6692</td>
+      <td>0.26468</td>
+      <td>0.15548</td>
+      <td>4.547</td>
+      <td>16</td>
+    </tr>
+    <tr>
+      <td>snapshot 2000</td>
+      <td>6266</td>
+      <td>52021</td>
+      <td>0.0026503</td>
+      <td>16.604</td>
+      <td>8</td>
+      <td>263</td>
+      <td>0</td>
+      <td>201</td>
+      <td>5264</td>
+      <td>0.84009</td>
+      <td>48864</td>
+      <td>0.65728</td>
+      <td>0.44514</td>
+      <td>0.24769</td>
+      <td>4.8812</td>
+      <td>17</td>
+    </tr>
+    <tr>
+      <td>snapshot 2003</td>
+      <td>6025</td>
+      <td>50482</td>
+      <td>0.0027818</td>
+      <td>16.758</td>
+      <td>8</td>
+      <td>225</td>
+      <td>0</td>
+      <td>231</td>
+      <td>5035</td>
+      <td>0.83568</td>
+      <td>47727</td>
+      <td>0.64521</td>
+      <td>0.41138</td>
+      <td>0.1767</td>
+      <td>4.6604</td>
+      <td>13</td>
+    </tr>
+    <tr>
+      <td>snapshot 2006</td>
+      <td>6812</td>
+      <td>59113</td>
+      <td>0.0025482</td>
+      <td>17.356</td>
+      <td>9</td>
+      <td>352</td>
+      <td>0</td>
+      <td>245</td>
+      <td>5580</td>
+      <td>0.81914</td>
+      <td>53294</td>
+      <td>0.674</td>
+      <td>0.43906</td>
+      <td>0.18233</td>
+      <td>4.9671</td>
+      <td>13</td>
+    </tr>
+    <tr>
+      <td>snapshot 2009</td>
+      <td>6895</td>
+      <td>77504</td>
+      <td>0.003261</td>
+      <td>22.481</td>
+      <td>11</td>
+      <td>544</td>
+      <td>0</td>
+      <td>230</td>
+      <td>5666</td>
+      <td>0.82175</td>
+      <td>72434</td>
+      <td>0.68032</td>
+      <td>0.35055</td>
+      <td>0.10088</td>
+      <td>4.6277</td>
+      <td>16</td>
+    </tr>
+    <tr>
+      <td>snapshot 2012</td>
+      <td>6696</td>
+      <td>74300</td>
+      <td>0.0033148</td>
+      <td>22.192</td>
+      <td>11</td>
+      <td>530</td>
+      <td>0</td>
+      <td>248</td>
+      <td>5461</td>
+      <td>0.81556</td>
+      <td>69695</td>
+      <td>0.68342</td>
+      <td>0.37235</td>
+      <td>0.18092</td>
+      <td>4.5774</td>
+      <td>17</td>
+    </tr>
+    <tr>
+      <td>snapshot 2015</td>
+      <td>5747</td>
+      <td>80368</td>
+      <td>0.0048675</td>
+      <td>27.969</td>
+      <td>12</td>
+      <td>471</td>
+      <td>0</td>
+      <td>221</td>
+      <td>4818</td>
+      <td>0.83835</td>
+      <td>77786</td>
+      <td>0.69256</td>
+      <td>0.39356</td>
+      <td>0.18457</td>
+      <td>4.2598</td>
+      <td>15</td>
+    </tr>
+    <tr>
+      <td>snapshot 2018</td>
+      <td>5386</td>
+      <td>63449</td>
+      <td>0.0043752</td>
+      <td>23.561</td>
+      <td>12</td>
+      <td>503</td>
+      <td>0</td>
+      <td>231</td>
+      <td>4115</td>
+      <td>0.76402</td>
+      <td>57582</td>
+      <td>0.71566</td>
+      <td>0.41572</td>
+      <td>0.25073</td>
+      <td>4.6767</td>
+      <td>14</td>
+    </tr>
+    <tr>
+      <td>snapshot 2021</td>
+      <td>5423</td>
+      <td>72839</td>
+      <td>0.0049544</td>
+      <td>26.863</td>
+      <td>13</td>
+      <td>647</td>
+      <td>0</td>
+      <td>223</td>
+      <td>4001</td>
+      <td>0.73778</td>
+      <td>63722</td>
+      <td>0.72733</td>
+      <td>0.41838</td>
+      <td>0.17862</td>
+      <td>4.0623</td>
+      <td>12</td>
+    </tr>
+    <tr>
+      <td>snapshot 2024</td>
+      <td>4506</td>
+      <td>66776</td>
+      <td>0.0065791</td>
+      <td>29.639</td>
+      <td>14</td>
+      <td>520</td>
+      <td>0</td>
+      <td>207</td>
+      <td>2985</td>
+      <td>0.66245</td>
+      <td>56922</td>
+      <td>0.74608</td>
+      <td>0.46198</td>
+      <td>0.16681</td>
+      <td>3.7868</td>
+      <td>12</td>
+    </tr>
+  </tbody>
+</table></div>
+<h2>Artis dengan PageRank tertinggi</h2>
+<div class="table"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>artist_id</th>
+      <th>name</th>
+      <th>genre_primary</th>
+      <th>degree</th>
+      <th>pagerank_ppmi</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>9070</td>
+      <td>Armin van Buuren</td>
+      <td>Electronic</td>
+      <td>1042</td>
+      <td>0.00034126</td>
+    </tr>
+    <tr>
+      <td>36527</td>
+      <td>David Guetta</td>
+      <td>Pop</td>
+      <td>1868</td>
+      <td>0.00032069</td>
+    </tr>
+    <tr>
+      <td>224</td>
+      <td>Bob Sinclar</td>
+      <td>Electronic</td>
+      <td>904</td>
+      <td>0.00030374</td>
+    </tr>
+    <tr>
+      <td>6197</td>
+      <td>DJ Tiësto</td>
+      <td>Electronic</td>
+      <td>1233</td>
+      <td>0.00028702</td>
+    </tr>
+    <tr>
+      <td>31615</td>
+      <td>Ella Fitzgerald</td>
+      <td>Jazz</td>
+      <td>1042</td>
+      <td>0.00025468</td>
+    </tr>
+    <tr>
+      <td>29735</td>
+      <td>Coldplay</td>
+      <td>Pop</td>
+      <td>1619</td>
+      <td>0.00024583</td>
+    </tr>
+    <tr>
+      <td>232956</td>
+      <td>Pitbull</td>
+      <td>Pop</td>
+      <td>1055</td>
+      <td>0.00023611</td>
+    </tr>
+    <tr>
+      <td>222578</td>
+      <td>Calvin Harris</td>
+      <td>Electronic</td>
+      <td>1431</td>
+      <td>0.00022977</td>
+    </tr>
+    <tr>
+      <td>27518</td>
+      <td>Elvis Presley</td>
+      <td>Pop</td>
+      <td>1687</td>
+      <td>0.00022492</td>
+    </tr>
+    <tr>
+      <td>1103159</td>
+      <td>Lady Gaga</td>
+      <td>Pop</td>
+      <td>1299</td>
+      <td>0.00022382</td>
+    </tr>
+    <tr>
+      <td>135946</td>
+      <td>Johnny Cash</td>
+      <td>Folk, World, &amp; Country</td>
+      <td>1216</td>
+      <td>0.00022266</td>
+    </tr>
+    <tr>
+      <td>36988</td>
+      <td>P!NK</td>
+      <td>Pop</td>
+      <td>1500</td>
+      <td>0.00021671</td>
+    </tr>
+    <tr>
+      <td>971243</td>
+      <td>Katy Perry</td>
+      <td>Pop</td>
+      <td>1284</td>
+      <td>0.00021451</td>
+    </tr>
+    <tr>
+      <td>1235958</td>
+      <td>Avicii</td>
+      <td>Electronic</td>
+      <td>1149</td>
+      <td>0.00021383</td>
+    </tr>
+    <tr>
+      <td>321128</td>
+      <td>Rihanna</td>
+      <td>Pop</td>
+      <td>966</td>
+      <td>0.00021197</td>
+    </tr>
+    <tr>
+      <td>1031</td>
+      <td>Moby</td>
+      <td>Electronic</td>
+      <td>793</td>
+      <td>0.00020901</td>
+    </tr>
+    <tr>
+      <td>10584</td>
+      <td>Nina Simone</td>
+      <td>Jazz</td>
+      <td>1136</td>
+      <td>0.00020642</td>
+    </tr>
+    <tr>
+      <td>38201</td>
+      <td>Louis Armstrong</td>
+      <td>Jazz</td>
+      <td>975</td>
+      <td>0.00020185</td>
+    </tr>
+    <tr>
+      <td>226574</td>
+      <td>Cascada</td>
+      <td>Electronic</td>
+      <td>609</td>
+      <td>0.00020062</td>
+    </tr>
+    <tr>
+      <td>180119</td>
+      <td>Chuck Berry</td>
+      <td>Rock</td>
+      <td>967</td>
+      <td>0.00019796</td>
+    </tr>
+  </tbody>
+</table></div>
+<h2>Perbandingan metode komunitas</h2>
+<div class="table"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>metode</th>
+      <th>jumlah_run</th>
+      <th>modularitas_mean</th>
+      <th>modularitas_std</th>
+      <th>NMI_genre_mean</th>
+      <th>ARI_genre_mean</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>DMoN</td>
+      <td>3</td>
+      <td>0.63245</td>
+      <td>0.011303</td>
+      <td>0.27024</td>
+      <td>0.11505</td>
+    </tr>
+    <tr>
+      <td>Infomap</td>
+      <td>5</td>
+      <td>0.71951</td>
+      <td>0.0035035</td>
+      <td>0.45136</td>
+      <td>0.093247</td>
+    </tr>
+    <tr>
+      <td>Leiden</td>
+      <td>5</td>
+      <td>0.79417</td>
+      <td>0.0010158</td>
+      <td>0.47119</td>
+      <td>0.21413</td>
+    </tr>
+    <tr>
+      <td>Louvain</td>
+      <td>5</td>
+      <td>0.78896</td>
+      <td>0.0019022</td>
+      <td>0.46393</td>
+      <td>0.20861</td>
+    </tr>
+  </tbody>
+</table></div>
+<p>Jumlah run ditampilkan karena setiap metode dapat memiliki jumlah seed berbeda. Embedding tahap 8 memakai SVD adjacency ternormalisasi. Visualisasi t-SNE hanya mencakup subset artis.</p>
+<h2>Artis penghubung kuat</h2>
+<div class="table"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>artist_id</th>
+      <th>name</th>
+      <th>participation</th>
+      <th>betweenness_approx</th>
+      <th>genre_primary</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>9858</td>
+      <td>Quantic</td>
+      <td>0.60246</td>
+      <td>0.021911</td>
+      <td>Electronic</td>
+    </tr>
+    <tr>
+      <td>10584</td>
+      <td>Nina Simone</td>
+      <td>0.72622</td>
+      <td>0.021896</td>
+      <td>Jazz</td>
+    </tr>
+    <tr>
+      <td>31615</td>
+      <td>Ella Fitzgerald</td>
+      <td>0.68656</td>
+      <td>0.019142</td>
+      <td>Jazz</td>
+    </tr>
+    <tr>
+      <td>12596</td>
+      <td>James Brown</td>
+      <td>0.63428</td>
+      <td>0.018727</td>
+      <td>Funk / Soul</td>
+    </tr>
+    <tr>
+      <td>59792</td>
+      <td>Bob Dylan</td>
+      <td>0.78616</td>
+      <td>0.016354</td>
+      <td>Rock</td>
+    </tr>
+    <tr>
+      <td>27518</td>
+      <td>Elvis Presley</td>
+      <td>0.72239</td>
+      <td>0.015083</td>
+      <td>Pop</td>
+    </tr>
+    <tr>
+      <td>135946</td>
+      <td>Johnny Cash</td>
+      <td>0.66606</td>
+      <td>0.014368</td>
+      <td>Folk, World, &amp; Country</td>
+    </tr>
+    <tr>
+      <td>38863</td>
+      <td>Aretha Franklin</td>
+      <td>0.70475</td>
+      <td>0.012968</td>
+      <td>Pop</td>
+    </tr>
+    <tr>
+      <td>18984</td>
+      <td>Marvin Gaye</td>
+      <td>0.6207</td>
+      <td>0.011827</td>
+      <td>Funk / Soul</td>
+    </tr>
+    <tr>
+      <td>147031</td>
+      <td>Norah Jones</td>
+      <td>0.8382</td>
+      <td>0.010058</td>
+      <td>Jazz</td>
+    </tr>
+    <tr>
+      <td>38201</td>
+      <td>Louis Armstrong</td>
+      <td>0.64154</td>
+      <td>0.0091201</td>
+      <td>Jazz</td>
+    </tr>
+    <tr>
+      <td>17590</td>
+      <td>Youssou N'Dour</td>
+      <td>0.7113</td>
+      <td>0.0089913</td>
+      <td>Folk, World, &amp; Country</td>
+    </tr>
+    <tr>
+      <td>190821</td>
+      <td>José González</td>
+      <td>0.80016</td>
+      <td>0.0077896</td>
+      <td>Pop</td>
+    </tr>
+    <tr>
+      <td>57103</td>
+      <td>Elton John</td>
+      <td>0.63921</td>
+      <td>0.0077007</td>
+      <td>Pop</td>
+    </tr>
+    <tr>
+      <td>13608</td>
+      <td>Kylie Minogue</td>
+      <td>0.69775</td>
+      <td>0.0076981</td>
+      <td>Pop</td>
+    </tr>
+    <tr>
+      <td>10263</td>
+      <td>David Bowie</td>
+      <td>0.60671</td>
+      <td>0.0075909</td>
+      <td>Pop</td>
+    </tr>
+    <tr>
+      <td>55029</td>
+      <td>Elvis Costello</td>
+      <td>0.60237</td>
+      <td>0.0074864</td>
+      <td>Rock</td>
+    </tr>
+    <tr>
+      <td>70829</td>
+      <td>The Beach Boys</td>
+      <td>0.67833</td>
+      <td>0.0074515</td>
+      <td>Pop</td>
+    </tr>
+    <tr>
+      <td>3865</td>
+      <td>Herbie Hancock</td>
+      <td>0.67221</td>
+      <td>0.0072155</td>
+      <td>Jazz</td>
+    </tr>
+    <tr>
+      <td>47512</td>
+      <td>The Isley Brothers</td>
+      <td>0.59255</td>
+      <td>0.007014</td>
+      <td>Funk / Soul</td>
+    </tr>
+  </tbody>
+</table></div>
+<h2>Perubahan komunitas dan komposisi genre</h2>
+<p>Menampilkan 20 dari 206 baris.</p>
+<div class="table"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>lineage</th>
+      <th>mulai</th>
+      <th>akhir</th>
+      <th>jumlah_snapshot</th>
+      <th>ukuran_rata2</th>
+      <th>genre_berurutan</th>
+      <th>jumlah_genre_dominan_berbeda</th>
+      <th>artis_sentral_awal</th>
+      <th>genre_bergeser</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2</td>
+      <td>2000</td>
+      <td>2024</td>
+      <td>9</td>
+      <td>349.67</td>
+      <td>Reggae → Reggae → Reggae → Reggae → Reggae → Reggae → Reggae → Reggae → Reggae</td>
+      <td>1</td>
+      <td>Ken Boothe; The Maytals; Derrick Morgan</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>2000</td>
+      <td>2018</td>
+      <td>7</td>
+      <td>137.57</td>
+      <td>Classical → Classical → Classical → Classical → Classical → Classical → Classical</td>
+      <td>1</td>
+      <td>Moby; Clannad; Groove Armada</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>76</td>
+      <td>2009</td>
+      <td>2024</td>
+      <td>6</td>
+      <td>449.5</td>
+      <td>Pop → Pop → Pop → Pop → Rock → Pop</td>
+      <td>2</td>
+      <td>The Human League; David Bowie; Simple Minds</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>98</td>
+      <td>2012</td>
+      <td>2024</td>
+      <td>5</td>
+      <td>717.4</td>
+      <td>Pop → Pop → Pop → Electronic → Pop</td>
+      <td>2</td>
+      <td>Pitbull; Avicii; Calvin Harris</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>2000</td>
+      <td>2006</td>
+      <td>3</td>
+      <td>252.33</td>
+      <td>Hip Hop → Hip Hop → Hip Hop</td>
+      <td>1</td>
+      <td>Snoop Dogg; A Tribe Called Quest; The 2 Live Crew</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>107</td>
+      <td>2012</td>
+      <td>2018</td>
+      <td>3</td>
+      <td>54</td>
+      <td>Pop → Pop → Pop</td>
+      <td>1</td>
+      <td>Serge Gainsbourg; Art Blakey &amp; The Jazz Messengers; Juliette Gréco</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>45</td>
+      <td>2006</td>
+      <td>2009</td>
+      <td>2</td>
+      <td>808.5</td>
+      <td>Pop → Pop</td>
+      <td>1</td>
+      <td>Bob Sinclar; Rihanna; Timbaland</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>72</td>
+      <td>2009</td>
+      <td>2012</td>
+      <td>2</td>
+      <td>654.5</td>
+      <td>Pop → Pop</td>
+      <td>1</td>
+      <td>Elvis Presley; Johnny Cash; Chuck Berry</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>28</td>
+      <td>2003</td>
+      <td>2006</td>
+      <td>2</td>
+      <td>592.5</td>
+      <td>Pop → Pop</td>
+      <td>1</td>
+      <td>Kylie Minogue; Oasis; Queen</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>29</td>
+      <td>2003</td>
+      <td>2006</td>
+      <td>2</td>
+      <td>489.5</td>
+      <td>Blues → Funk / Soul</td>
+      <td>2</td>
+      <td>Muddy Waters; Big Joe Turner; Leadbelly</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>174</td>
+      <td>2021</td>
+      <td>2024</td>
+      <td>2</td>
+      <td>357</td>
+      <td>Funk / Soul → Rock</td>
+      <td>2</td>
+      <td>Elvis Presley; Nina Simone; Aretha Franklin</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>30</td>
+      <td>2003</td>
+      <td>2006</td>
+      <td>2</td>
+      <td>348.5</td>
+      <td>Folk, World, &amp; Country → Folk, World, &amp; Country</td>
+      <td>1</td>
+      <td>Nat King Cole; Dean Martin; Bing Crosby</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>1</td>
+      <td>2000</td>
+      <td>2003</td>
+      <td>2</td>
+      <td>335.5</td>
+      <td>Funk / Soul → Funk / Soul</td>
+      <td>1</td>
+      <td>Marvin Gaye; Luther Vandross; Kool &amp; The Gang</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>31</td>
+      <td>2003</td>
+      <td>2006</td>
+      <td>2</td>
+      <td>325</td>
+      <td>Latin → Electronic</td>
+      <td>2</td>
+      <td>Zuco 103; Jorge Ben; Astrud Gilberto</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>2000</td>
+      <td>2003</td>
+      <td>2</td>
+      <td>295</td>
+      <td>Jazz → Jazz</td>
+      <td>1</td>
+      <td>Ella Fitzgerald; Miles Davis; Sarah Vaughan</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>102</td>
+      <td>2012</td>
+      <td>2015</td>
+      <td>2</td>
+      <td>218.5</td>
+      <td>Hip Hop → Hip Hop</td>
+      <td>1</td>
+      <td>Run-DMC; Jay-Z; Soul II Soul</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>47</td>
+      <td>2006</td>
+      <td>2009</td>
+      <td>2</td>
+      <td>212</td>
+      <td>Jazz → Jazz</td>
+      <td>1</td>
+      <td>Nina Simone; Cannonball Adderley; Stan Getz</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>152</td>
+      <td>2018</td>
+      <td>2021</td>
+      <td>2</td>
+      <td>206</td>
+      <td>Hip Hop → Hip Hop</td>
+      <td>1</td>
+      <td>ASO; Philanthrope; g mills</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>15</td>
+      <td>2000</td>
+      <td>2003</td>
+      <td>2</td>
+      <td>130.5</td>
+      <td>Pop → Pop</td>
+      <td>1</td>
+      <td>Boudewijn de Groot; Liesbeth List; Ramses Shaffy</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>14</td>
+      <td>2000</td>
+      <td>2003</td>
+      <td>2</td>
+      <td>119.5</td>
+      <td>Pop → Pop</td>
+      <td>1</td>
+      <td>Cliff Richard; ABBA; Lenny Kuhr</td>
+      <td>False</td>
+    </tr>
+  </tbody>
+</table></div>
+<p>Istilah lahir dan hilang merujuk pada kecocokan komunitas berdasarkan ambang, bukan kelahiran atau kepunahan genre. Peristiwa hilang sesudah snapshot terakhir belum dapat diamati. Pergantian genre dominan komunitas tidak otomatis berarti setiap artis di dalamnya berganti genre.</p>
+<h2>Sensitivitas hasil</h2>
+<div class="table"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>temuan</th>
+      <th>uji</th>
+      <th>ukuran</th>
+      <th>nilai</th>
+      <th>kesimpulan</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Partisi komunitas</td>
+      <td>bobot=cosine</td>
+      <td>NMI vs utama</td>
+      <td>0.86933</td>
+      <td>stabil</td>
+    </tr>
+    <tr>
+      <td>Partisi komunitas</td>
+      <td>bobot=count</td>
+      <td>NMI vs utama</td>
+      <td>0.86414</td>
+      <td>stabil</td>
+    </tr>
+    <tr>
+      <td>Partisi komunitas</td>
+      <td>resolusi=0.5</td>
+      <td>NMI vs utama</td>
+      <td>0.80971</td>
+      <td>stabil</td>
+    </tr>
+    <tr>
+      <td>Partisi komunitas</td>
+      <td>resolusi=1.5</td>
+      <td>NMI vs utama</td>
+      <td>0.87165</td>
+      <td>stabil</td>
+    </tr>
+    <tr>
+      <td>Partisi komunitas</td>
+      <td>resolusi=2.0</td>
+      <td>NMI vs utama</td>
+      <td>0.85964</td>
+      <td>stabil</td>
+    </tr>
+    <tr>
+      <td>Partisi komunitas</td>
+      <td>count&gt;=3</td>
+      <td>NMI vs utama</td>
+      <td>0.8277</td>
+      <td>stabil</td>
+    </tr>
+    <tr>
+      <td>Partisi komunitas</td>
+      <td>dedup edisi</td>
+      <td>NMI vs utama</td>
+      <td>0.8789</td>
+      <td>stabil</td>
+    </tr>
+    <tr>
+      <td>Partisi komunitas</td>
+      <td>max_artists=50</td>
+      <td>NMI vs utama</td>
+      <td>0.81783</td>
+      <td>stabil</td>
+    </tr>
+    <tr>
+      <td>Partisi komunitas</td>
+      <td>max_artists=120</td>
+      <td>NMI vs utama</td>
+      <td>0.8635</td>
+      <td>stabil</td>
+    </tr>
+    <tr>
+      <td>Peringkat penghubung</td>
+      <td>bobot=cosine</td>
+      <td>Spearman P</td>
+      <td>0.90924</td>
+      <td>stabil</td>
+    </tr>
+    <tr>
+      <td>Peringkat penghubung</td>
+      <td>bobot=count</td>
+      <td>Spearman P</td>
+      <td>0.88212</td>
+      <td>stabil</td>
+    </tr>
+    <tr>
+      <td>Peringkat penghubung</td>
+      <td>resolusi=0.5</td>
+      <td>Spearman P</td>
+      <td>0.81733</td>
+      <td>stabil</td>
+    </tr>
+    <tr>
+      <td>Peringkat penghubung</td>
+      <td>resolusi=1.5</td>
+      <td>Spearman P</td>
+      <td>0.88155</td>
+      <td>stabil</td>
+    </tr>
+    <tr>
+      <td>Peringkat penghubung</td>
+      <td>resolusi=2.0</td>
+      <td>Spearman P</td>
+      <td>0.8742</td>
+      <td>stabil</td>
+    </tr>
+    <tr>
+      <td>Artis sentral</td>
+      <td>PageRank ppmi vs count</td>
+      <td>Spearman</td>
+      <td>0.97904</td>
+      <td>stabil</td>
+    </tr>
+    <tr>
+      <td>Artis sentral</td>
+      <td>PageRank ppmi vs degree</td>
+      <td>Spearman</td>
+      <td>0.73948</td>
+      <td>sedang</td>
+    </tr>
+    <tr>
+      <td>Tren asortativitas genre</td>
+      <td>count&gt;=2 vs count&gt;=3</td>
+      <td>kesesuaian arah tren</td>
+      <td>1</td>
+      <td>arah konsisten</td>
+    </tr>
+    <tr>
+      <td>Porsi komunitas berlanjut</td>
+      <td>theta [0.1, 0.2, 0.3]</td>
+      <td>rentang porsi lanjut</td>
+      <td>0.26697</td>
+      <td>bergantung ambang (laporkan rentangnya)</td>
+    </tr>
+  </tbody>
+</table></div>
+
+<h2>Evaluasi rekomendasi</h2>
+<p>Model dipilih menggunakan NDCG@10 pada
+200 kueri validation.
+Metode terpilih adalah <strong>ItemCF</strong>.
+Evaluasi test menggunakan 500 kueri.</p>
+<p>Recall@10 metode terpilih sebesar
+13.40%, NDCG@10 sebesar
+0.0698, dan Recall@20 sebesar
+18.80%.
+Proporsi target yang tersedia dalam katalog train sebesar
+71.20%.</p>
+<p>Setiap kueri menyembunyikan satu artis. Recall@K menyatakan
+proporsi kueri yang targetnya ditemukan dalam K hasil.
+Evaluasi ini bukan pengukuran kepuasan pendengar.</p>
+
+<h2>Validation final</h2>
+<div class="table"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>method</th>
+      <th>recall@5</th>
+      <th>ndcg@5</th>
+      <th>recall@10</th>
+      <th>ndcg@10</th>
+      <th>recall@20</th>
+      <th>ndcg@20</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>ItemCF</td>
+      <td>0.1</td>
+      <td>0.066976</td>
+      <td>0.16</td>
+      <td>0.08626</td>
+      <td>0.205</td>
+      <td>0.097602</td>
+    </tr>
+    <tr>
+      <td>PersonalizedPageRank</td>
+      <td>0.09</td>
+      <td>0.062669</td>
+      <td>0.13</td>
+      <td>0.075508</td>
+      <td>0.185</td>
+      <td>0.089311</td>
+    </tr>
+    <tr>
+      <td>Embedding</td>
+      <td>0.02</td>
+      <td>0.010308</td>
+      <td>0.04</td>
+      <td>0.016089</td>
+      <td>0.075</td>
+      <td>0.025007</td>
+    </tr>
+    <tr>
+      <td>Popularity</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0.01</td>
+      <td>0.0030825</td>
+      <td>0.015</td>
+      <td>0.0042595</td>
+    </tr>
+  </tbody>
+</table></div>
+<h2>Test final, seluruh kueri</h2>
+<div class="table"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>method</th>
+      <th>recall@5</th>
+      <th>ndcg@5</th>
+      <th>recall@10</th>
+      <th>ndcg@10</th>
+      <th>recall@20</th>
+      <th>ndcg@20</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>PersonalizedPageRank</td>
+      <td>0.088</td>
+      <td>0.061731</td>
+      <td>0.116</td>
+      <td>0.070649</td>
+      <td>0.154</td>
+      <td>0.080207</td>
+    </tr>
+    <tr>
+      <td>ItemCF</td>
+      <td>0.082</td>
+      <td>0.052915</td>
+      <td>0.134</td>
+      <td>0.069816</td>
+      <td>0.188</td>
+      <td>0.083436</td>
+    </tr>
+    <tr>
+      <td>Embedding</td>
+      <td>0.038</td>
+      <td>0.023464</td>
+      <td>0.064</td>
+      <td>0.032008</td>
+      <td>0.096</td>
+      <td>0.040091</td>
+    </tr>
+    <tr>
+      <td>Popularity</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0.004</td>
+      <td>0.0013791</td>
+      <td>0.008</td>
+      <td>0.002314</td>
+    </tr>
+  </tbody>
+</table></div>
+<h2>Test final, warm-query</h2>
+<div class="table"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>method</th>
+      <th>recall@5</th>
+      <th>ndcg@5</th>
+      <th>recall@10</th>
+      <th>ndcg@10</th>
+      <th>recall@20</th>
+      <th>ndcg@20</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Embedding</td>
+      <td>0.053672</td>
+      <td>0.033142</td>
+      <td>0.090395</td>
+      <td>0.045209</td>
+      <td>0.13559</td>
+      <td>0.056625</td>
+    </tr>
+    <tr>
+      <td>ItemCF</td>
+      <td>0.11582</td>
+      <td>0.074738</td>
+      <td>0.18927</td>
+      <td>0.09861</td>
+      <td>0.26554</td>
+      <td>0.11785</td>
+    </tr>
+    <tr>
+      <td>PersonalizedPageRank</td>
+      <td>0.12429</td>
+      <td>0.087191</td>
+      <td>0.16384</td>
+      <td>0.099787</td>
+      <td>0.21751</td>
+      <td>0.11329</td>
+    </tr>
+    <tr>
+      <td>Popularity</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0.0056497</td>
+      <td>0.0019479</td>
+      <td>0.011299</td>
+      <td>0.0032684</td>
+    </tr>
+  </tbody>
+</table></div>
+<h2>Cakupan rekomendasi</h2>
+<div class="table"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>method</th>
+      <th>n_queries</th>
+      <th>target_catalog_coverage</th>
+      <th>warm_query_fraction</th>
+      <th>fallback_fraction</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Embedding</td>
+      <td>500</td>
+      <td>0.712</td>
+      <td>0.708</td>
+      <td>0.036</td>
+    </tr>
+    <tr>
+      <td>ItemCF</td>
+      <td>500</td>
+      <td>0.712</td>
+      <td>0.708</td>
+      <td>0.036</td>
+    </tr>
+    <tr>
+      <td>PersonalizedPageRank</td>
+      <td>500</td>
+      <td>0.712</td>
+      <td>0.708</td>
+      <td>0.036</td>
+    </tr>
+    <tr>
+      <td>Popularity</td>
+      <td>500</td>
+      <td>0.712</td>
+      <td>0.708</td>
+      <td>0</td>
+    </tr>
+  </tbody>
+</table></div>
+<h2>Interval bootstrap per metode</h2>
+<div class="table"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>method</th>
+      <th>metric</th>
+      <th>estimate</th>
+      <th>ci95_lower</th>
+      <th>ci95_upper</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Embedding</td>
+      <td>recall@10</td>
+      <td>0.064</td>
+      <td>0.043738</td>
+      <td>0.087649</td>
+    </tr>
+    <tr>
+      <td>Embedding</td>
+      <td>ndcg@10</td>
+      <td>0.032008</td>
+      <td>0.020628</td>
+      <td>0.044646</td>
+    </tr>
+    <tr>
+      <td>ItemCF</td>
+      <td>recall@10</td>
+      <td>0.134</td>
+      <td>0.10579</td>
+      <td>0.16466</td>
+    </tr>
+    <tr>
+      <td>ItemCF</td>
+      <td>ndcg@10</td>
+      <td>0.069816</td>
+      <td>0.053068</td>
+      <td>0.087419</td>
+    </tr>
+    <tr>
+      <td>PersonalizedPageRank</td>
+      <td>recall@10</td>
+      <td>0.116</td>
+      <td>0.088353</td>
+      <td>0.14488</td>
+    </tr>
+    <tr>
+      <td>PersonalizedPageRank</td>
+      <td>ndcg@10</td>
+      <td>0.070649</td>
+      <td>0.052421</td>
+      <td>0.09024</td>
+    </tr>
+    <tr>
+      <td>Popularity</td>
+      <td>recall@10</td>
+      <td>0.004</td>
+      <td>0</td>
+      <td>0.01004</td>
+    </tr>
+    <tr>
+      <td>Popularity</td>
+      <td>ndcg@10</td>
+      <td>0.0013791</td>
+      <td>0</td>
+      <td>0.0035163</td>
+    </tr>
+  </tbody>
+</table></div>
+<h2>Perbandingan berpasangan final</h2>
+<div class="table"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>comparison</th>
+      <th>metric</th>
+      <th>mean_difference</th>
+      <th>ci95_lower</th>
+      <th>ci95_upper</th>
+      <th>interval_contains_zero</th>
+      <th>n_queries</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>ItemCF minus PersonalizedPageRank</td>
+      <td>recall@10</td>
+      <td>0.018</td>
+      <td>-0.01</td>
+      <td>0.046092</td>
+      <td>True</td>
+      <td>500</td>
+    </tr>
+    <tr>
+      <td>ItemCF minus PersonalizedPageRank</td>
+      <td>ndcg@10</td>
+      <td>-0.00083348</td>
+      <td>-0.017829</td>
+      <td>0.01581</td>
+      <td>True</td>
+      <td>500</td>
+    </tr>
+  </tbody>
+</table></div>
+
+<h2>Keterbatasan dan pembahasan yang perlu dilengkapi</h2>
+<ul>
+<li>Sampel pengambilan Discogs tidak mewakili seluruh populasi musik.</li>
+<li>Label genre berasal dari rilisan dan dapat bersifat multigenre.</li>
+<li>Penyaringan graf mengurangi cakupan artis; analisis komunitas
+memakai LCC sesuai eksperimen.</li>
+<li>Rekomendasi memakai satu pembagian kelompok train/validation/test.
+Bootstrap tidak mengukur variasi akibat pelatihan pada pembagian baru.</li>
+<li>Evaluasi diperluas mempertahankan kueri awal, sehingga bukan
+replikasi independen.</li>
+<li>Mode genre dan campuran merupakan fitur eksplorasi yang belum
+memiliki evaluasi tersendiri.</li>
+<li>Graf 3D menampilkan subset; koordinatnya bukan ukuran jarak musikal.</li>
+</ul>
+<p>Kelompok perlu menjelaskan kesesuaian temuan dengan pertanyaan
+penelitian, contoh komunitas yang relevan, dampak bias sampel,
+dan perbandingan dengan penelitian terdahulu. Tambahkan identitas
+penulis, sitasi metode, serta format laporan sesuai ketentuan kampus.</p>
+</body></html>

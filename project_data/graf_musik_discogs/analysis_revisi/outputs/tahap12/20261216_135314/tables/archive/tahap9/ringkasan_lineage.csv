@@ -1,0 +1,207 @@
+﻿lineage,mulai,akhir,jumlah_snapshot,ukuran_rata2,genre_berurutan,jumlah_genre_dominan_berbeda,artis_sentral_awal,genre_bergeser
+2,2000,2024,9,349.6666666666667,Reggae → Reggae → Reggae → Reggae → Reggae → Reggae → Reggae → Reggae → Reggae,1,Ken Boothe; The Maytals; Derrick Morgan,False
+5,2000,2018,7,137.57142857142858,Classical → Classical → Classical → Classical → Classical → Classical → Classical,1,Moby; Clannad; Groove Armada,False
+76,2009,2024,6,449.5,Pop → Pop → Pop → Pop → Rock → Pop,2,The Human League; David Bowie; Simple Minds,True
+98,2012,2024,5,717.4,Pop → Pop → Pop → Electronic → Pop,2,Pitbull; Avicii; Calvin Harris,True
+8,2000,2006,3,252.33333333333334,Hip Hop → Hip Hop → Hip Hop,1,Snoop Dogg; A Tribe Called Quest; The 2 Live Crew,False
+107,2012,2018,3,54.0,Pop → Pop → Pop,1,Serge Gainsbourg; Art Blakey & The Jazz Messengers; Juliette Gréco,False
+45,2006,2009,2,808.5,Pop → Pop,1,Bob Sinclar; Rihanna; Timbaland,False
+72,2009,2012,2,654.5,Pop → Pop,1,Elvis Presley; Johnny Cash; Chuck Berry,False
+28,2003,2006,2,592.5,Pop → Pop,1,Kylie Minogue; Oasis; Queen,False
+29,2003,2006,2,489.5,Blues → Funk / Soul,2,Muddy Waters; Big Joe Turner; Leadbelly,True
+174,2021,2024,2,357.0,Funk / Soul → Rock,2,Elvis Presley; Nina Simone; Aretha Franklin,True
+30,2003,2006,2,348.5,"Folk, World, & Country → Folk, World, & Country",1,Nat King Cole; Dean Martin; Bing Crosby,False
+1,2000,2003,2,335.5,Funk / Soul → Funk / Soul,1,Marvin Gaye; Luther Vandross; Kool & The Gang,False
+31,2003,2006,2,325.0,Latin → Electronic,2,Zuco 103; Jorge Ben; Astrud Gilberto,True
+4,2000,2003,2,295.0,Jazz → Jazz,1,Ella Fitzgerald; Miles Davis; Sarah Vaughan,False
+102,2012,2015,2,218.5,Hip Hop → Hip Hop,1,Run-DMC; Jay-Z; Soul II Soul,False
+47,2006,2009,2,212.0,Jazz → Jazz,1,Nina Simone; Cannonball Adderley; Stan Getz,False
+152,2018,2021,2,206.0,Hip Hop → Hip Hop,1,ASO; Philanthrope; g mills,False
+15,2000,2003,2,130.5,Pop → Pop,1,Boudewijn de Groot; Liesbeth List; Ramses Shaffy,False
+14,2000,2003,2,119.5,Pop → Pop,1,Cliff Richard; ABBA; Lenny Kuhr,False
+16,2000,2003,2,101.0,Reggae → Reggae,1,Capleton; Elephant Man; Beenie Man,False
+94,2009,2012,2,37.0,"Folk, World, & Country → Folk, World, & Country",1,Keith Urban; George Strait; Kenny Chesney,False
+125,2015,2015,1,686.0,Pop,1,Johnny Cash; The Beach Boys; Elvis Presley,False
+0,2000,2000,1,639.0,Pop,1,Robbie Williams; Britney Spears; Destiny's Child,False
+73,2009,2009,1,478.0,Funk / Soul,1,"Aretha Franklin; Earth, Wind & Fire; The O'Jays",False
+74,2009,2009,1,419.0,Pop,1,Cyndi Lauper; Daryl Hall & John Oates; Whitney Houston,False
+126,2015,2015,1,418.0,Pop,1,Aretha Franklin; Fleetwood Mac; Cyndi Lauper,False
+99,2012,2012,1,402.0,Blues,1,John Lee Hooker; Fats Domino; Howlin' Wolf,False
+75,2009,2009,1,395.0,Blues,1,Bo Diddley; Howlin' Wolf; John Lee Hooker,False
+149,2018,2018,1,392.0,Jazz,1,Elvis Presley; Ella Fitzgerald; Nina Simone,False
+100,2012,2012,1,347.0,Rock,1,The Byrds; Bob Dylan; Electric Light Orchestra,False
+46,2006,2006,1,343.0,Electronic,1,Cascada; DJ Tiësto; Scooter,False
+3,2000,2000,1,342.0,"Folk, World, & Country",1,Muddy Waters; John Lee Hooker; B.B. King,False
+77,2009,2009,1,328.0,Hip Hop,1,Faithless; Groove Armada; R. Kelly,False
+6,2000,2000,1,311.0,Pop,1,Aretha Franklin; Dusty Springfield; Nat King Cole,False
+7,2000,2000,1,300.0,Electronic,1,Push; Darude; Moloko,False
+150,2018,2018,1,294.0,Electronic,1,Robert Miles; Sash!; Boney M.,False
+192,2024,2024,1,291.0,Funk / Soul,1,Elvis Presley; The Drifters; Frank Sinatra,False
+175,2021,2021,1,290.0,Jazz,1,Ella Fitzgerald; Peggy Lee; Louis Armstrong,False
+193,2024,2024,1,278.0,Pop,1,Pet Shop Boys; Whitney Houston; Robbie Williams,False
+101,2012,2012,1,273.0,Jazz,1,Duke Ellington; Stan Getz; Antonio Carlos Jobim,False
+151,2018,2018,1,267.0,Blues,1,Chuck Berry; Howlin' Wolf; Lightnin' Hopkins,False
+78,2009,2009,1,263.0,Electronic,1,José González; Wax Tailor; Grizzly Bear,False
+48,2006,2006,1,262.0,Pop,1,Elvis Presley; Ella Fitzgerald; Bing Crosby,False
+32,2003,2003,1,259.0,Rock,1,Anthrax; Green Day; Franz Ferdinand,False
+49,2006,2006,1,241.0,Pop,1,Rob De Nijs; Marianne Rosenberg; André Hazes,False
+33,2003,2003,1,236.0,Electronic,1,Late Night Alumni; Kaskade; StoneBridge,False
+79,2009,2009,1,233.0,Electronic,1,Crookers; Freemasons; Chromeo,False
+127,2015,2015,1,232.0,Funk / Soul,1,Otis Redding; Ray Charles; The Drifters,False
+80,2009,2009,1,204.0,Electronic,1,Armin van Buuren; R.I.O; ATB,False
+194,2024,2024,1,203.0,Blues,1,Johnny Cash; Chuck Berry; Memphis Minnie,False
+9,2000,2000,1,194.0,Latin,1,Antonio Carlos Jobim; Quincy Jones; Elza Soares,False
+34,2003,2003,1,192.0,Latin,1,Celia Cruz; Tito Puente; Ray Barretto,False
+10,2000,2000,1,175.0,Rock,1,Queen; David Bowie; Billy Idol,False
+195,2024,2024,1,171.0,Rock,1,The Byrds; The Monkees; Love,False
+11,2000,2000,1,169.0,"Folk, World, & Country",1,Johnny Cash; Roy Orbison; Willie Nelson,False
+176,2021,2021,1,169.0,Rock,1,The Boys; UK Subs; Angelic Upstarts,False
+153,2018,2018,1,168.0,Funk / Soul,1,James Brown; Marvin Gaye; Al Green,False
+177,2021,2021,1,168.0,Blues,1,Chuck Berry; Howlin' Wolf; Blind Lemon Jefferson,False
+12,2000,2000,1,167.0,Electronic,1,Mo' Horizons; De-Phazz; Trüby Trio,False
+50,2006,2006,1,162.0,Hip Hop,1,Manuellsen; Ghostface Killah; Pitbull,False
+128,2015,2015,1,161.0,Blues,1,Bo Diddley; Charley Patton; Howlin' Wolf,False
+178,2021,2021,1,161.0,Hip Hop,1,OutKast; 50 Cent; Public Enemy,False
+179,2021,2021,1,159.0,Rock,1,Kylie Minogue; Cher; Saint Etienne,False
+13,2000,2000,1,158.0,Latin,1,Celia Cruz; Ray Barretto; Tito Puente,False
+51,2006,2006,1,158.0,"Folk, World, & Country",1,Ali Farka Touré; Tinariwen; Toumani Diabaté,False
+52,2006,2006,1,153.0,Rock,1,Avenged Sevenfold; Trivium; As I Lay Dying,False
+180,2021,2021,1,145.0,Rock,1,The Spencer Davis Group; Kevin Coyne; Hawkwind,False
+154,2018,2018,1,135.0,Electronic,1,Fred Ventura; Linda Jo Rizzo; Ken Laszlo,False
+129,2015,2015,1,133.0,Electronic,1,Faithless; Armin van Buuren; Urban Cookie Collective,False
+130,2015,2015,1,130.0,Classical,1,Max Richter; Alessandro Alessandroni; Flume,False
+155,2018,2018,1,129.0,Rock,1,Elton John; Santana; Queen,False
+103,2012,2012,1,127.0,Rock,1,Alt-J; Editors; Tame Impala,False
+181,2021,2021,1,123.0,Electronic,1,Quantic; Os Brazões; Honshu Lo fi,False
+131,2015,2015,1,116.0,Electronic,1,Fatboy Slim; Orbital; The Beloved,False
+156,2018,2018,1,115.0,Rock,1,Fontaines D.C.; Courtney Barnett; Bill Callahan,False
+81,2009,2009,1,112.0,"Folk, World, & Country",1,Orchestra Baobab; Ali Farka Touré; Orchestre T.P.O.K. Jazz,False
+132,2015,2015,1,107.0,Electronic,1,Scotch; Ken Laszlo; Digitalo,False
+157,2018,2018,1,107.0,Rock,1,Status Quo; The Hollies; The Move,False
+104,2012,2012,1,106.0,Rock,1,Supergrass; Yellowcard; The Dandy Warhols,False
+53,2006,2006,1,104.0,Latin,1,Ray Barretto; Tito Puente; Mongo Santamaria,False
+17,2000,2000,1,103.0,Rock,1,Papa Roach; Linkin Park; Incubus,False
+54,2006,2006,1,103.0,Pop,1,The Beach Boys; Manfred Mann; Fairport Convention,False
+133,2015,2015,1,102.0,Rock,1,Father John Misty; Ryley Walker; Angel Olsen,False
+105,2012,2012,1,101.0,Latin,1,Roberto Roena; Quantic; Louie Ramirez,False
+18,2000,2000,1,100.0,Jazz,1,Richard Elliot; Patti Austin; Peter White,False
+82,2009,2009,1,96.0,Latin,1,Celia Cruz; Beny Moré; Omara Portuondo,False
+182,2021,2021,1,95.0,Electronic,1,Disciples; Bicep; Robert Miles,False
+35,2003,2003,1,93.0,Electronic,1,DJ Tiësto; Novaspace; Rank 1,False
+83,2009,2009,1,93.0,Pop,1,Cliff Richard; France Gall; Françoise Hardy,False
+106,2012,2012,1,93.0,Electronic,1,Moby; Danny Byrd; Nero,False
+183,2021,2021,1,90.0,Latin,1,"Titus Turner; Don & Dewey; Huey ""Piano"" Smith & His Clowns",False
+108,2012,2012,1,89.0,Rock,1,Screamin' Jay Hawkins; The Coasters; Kip Tyler,False
+158,2018,2018,1,89.0,Pop,1,J-AX; The Kolors; Shaggy,False
+19,2000,2000,1,86.0,Rock,1,Therion; To/Die/For; Krisiun,False
+36,2003,2003,1,86.0,Latin,1,Don Omar; Nicky Jam; Zion y Lennox,False
+37,2003,2003,1,86.0,"Folk, World, & Country",1,Donovan; Bert Jansch; Clannad,False
+109,2012,2012,1,86.0,Classical,1,Katherine Jenkins; Kiri Te Kanawa; London Philharmonic Orchestra,False
+20,2000,2000,1,81.0,"Folk, World, & Country",1,Youssou N'Dour; Nahawa Doumbia; Mr. Hermano,False
+21,2000,2000,1,79.0,Hip Hop,1,Curse; Tefla & Jaleel; Spax,False
+196,2024,2024,1,78.0,Electronic,1,Linda Jo Rizzo; Brian Ice; Italove,False
+197,2024,2024,1,77.0,Electronic,1,Stan Getz; John Coltrane; Maysa Matarazzo,False
+84,2009,2009,1,75.0,"Folk, World, & Country",1,Gnonnas Pedro; Kyeremateng Atwede & The Kyeremateng Stars; The Uhuru Dance Band,False
+85,2009,2009,1,73.0,Rock,1,Vangelis; Mike Oldfield; Ennio Morricone,False
+134,2015,2015,1,73.0,Funk / Soul,1,Golden Earring; Johnny Kendall & The Heralds; Het,False
+86,2009,2009,1,72.0,Classical,1,Placido Domingo; Wiener Philharmoniker; Lesley Garrett,False
+87,2009,2009,1,71.0,Latin,1,Elizeth Cardoso; Elza Soares; Francisco Alves,False
+55,2006,2006,1,67.0,Electronic,1,Joey Negro; Reel People; Danny Clark & Jay Benham,False
+159,2018,2018,1,66.0,Rock,1,The Stone Roses; Ocean Colour Scene; The La's,False
+160,2018,2018,1,65.0,"Folk, World, & Country",1,The Sunshine Boys Quartet; The Swanee River Boys; Hank Williams Jr.,False
+135,2015,2015,1,64.0,Latin,1,Elis Regina; La Sonora Matancera; Luiz Bonfá,False
+136,2015,2015,1,64.0,Blues,1,Malcolm Dodds; Chance Halladay; Jimmy Scott,False
+137,2015,2015,1,63.0,Hip Hop,1,Philanthrope; ASO; Suff Daddy,False
+38,2003,2003,1,61.0,Pop,1,Coldplay; Backstreet Boys; Alcazar,False
+88,2009,2009,1,60.0,Latin,1,Los Destellos; Compay Quinto; Manzanita Y Su Conjunto,False
+56,2006,2006,1,58.0,Jazz,1,Tanghetto; Federico Aubele; Freedom Dub,False
+198,2024,2024,1,58.0,Pop,1,Imagine Dragons; Stray Kids; Mako,False
+89,2009,2009,1,57.0,Rock,1,Peter Broderick; Alessi's Ark; The Union,False
+184,2021,2021,1,57.0,"Folk, World, & Country",1,Bobbie Gentry; Dolly Parton; Kenny Rogers & The First Edition,False
+22,2000,2000,1,56.0,Electronic,1,John Cage; Gordon Mumma; Pauline Oliveros,False
+57,2006,2006,1,56.0,Electronic,1,Gui Boratto; Justice; Jürgen Paape,False
+110,2012,2012,1,56.0,Electronic,1,Chicane; Above & Beyond; Cosmic Gate,False
+138,2015,2015,1,54.0,Rock,1,Lamb Of God; Sum 41; New Found Glory,False
+199,2024,2024,1,53.0,Rock,1,Elvis Costello; Rancid; Tom Morello,False
+185,2021,2021,1,52.0,Funk / Soul,1,Ebo Taylor; Manu Dibango; Marumo,False
+111,2012,2012,1,50.0,Pop,1,Nada; Gianna Nannini; Raffaella Carrà,False
+58,2006,2006,1,49.0,Classical,1,Il Divo; Luciano Pavarotti; Bryn Terfel,False
+139,2015,2015,1,49.0,Jazz,1,Ronnie Foster; The Blackbyrds; Bobbi Humphrey,False
+23,2000,2000,1,48.0,"Folk, World, & Country",1,Capercaillie; Mary Black; Wolfstone,False
+140,2015,2015,1,48.0,Electronic,1,Pierre Schaeffer; Vladimir Ussachevsky; Edgard Varèse,False
+39,2003,2003,1,47.0,"Folk, World, & Country",1,Katia Guerreiro; Amália Rodrigues; Maria Da Fé,False
+200,2024,2024,1,47.0,"Folk, World, & Country",1,Piero Piccioni; Carter Burwell; Nico Fidenco,False
+90,2009,2009,1,46.0,Electronic,1,Eisenfunk; Tyske Ludder; The House Of Usher,False
+112,2012,2012,1,46.0,"Folk, World, & Country",1,Mahmoud Ahmed; Getachew Mekuria; Alemayehu Eshete,False
+141,2015,2015,1,46.0,Pop,1,Reg Owen; Edmundo Ros; Lucille Mapp,False
+201,2024,2024,1,46.0,Electronic,1,Burna Boy; Don Toliver; Playboi Carti,False
+59,2006,2006,1,45.0,Pop,1,Juliette Gréco; Brigitte Bardot; Yves Montand,False
+60,2006,2006,1,45.0,Funk / Soul,1,Lee Dorsey; The Meters; Curtis Mayfield,False
+113,2012,2012,1,45.0,Rock,1,Bee Gees; Skyhooks; The La De Das,False
+114,2012,2012,1,44.0,Blues,1,Lee Hazlewood; Sanford Clark; Ann Margret,False
+186,2021,2021,1,43.0,Funk / Soul,1,Bill Withers; The Impressions; Brenton Wood,False
+91,2009,2009,1,42.0,Funk / Soul,1,Tunji Oyelana & The Benders; Voices Of Darkness; Peacocks Guitar Band,False
+40,2003,2003,1,41.0,Jazz,1,Archie Shepp; Yusef Lateef; Hank Crawford,False
+24,2000,2000,1,40.0,Electronic,1,Technotronic; Black Box; Deee-Lite,False
+115,2012,2012,1,40.0,"Folk, World, & Country",1,Celia Cruz; The Duke Of Iron; Sara Tavares,False
+161,2018,2018,1,39.0,Funk / Soul,1,Alessandro Alessandroni; Franco Micalizzi; Sandro Brugnolini,False
+187,2021,2021,1,39.0,Latin,1,Conjunto Tipico Vallenato; Rodolfo Y Su Típica RA 7; Los Corraleros De Majagual,False
+142,2015,2015,1,37.0,"Folk, World, & Country",1,Jimmy Minor; Johnny Tyler; The Sunshine Boys Quartet,False
+143,2015,2015,1,37.0,Electronic,1,Cluster; Popol Vuh; John Barry,False
+41,2003,2003,1,36.0,Pop,1,Youssou N'Dour; Okna Tsahan Zam; Kate Yanai,False
+61,2006,2006,1,36.0,"Folk, World, & Country",1,Fanfare Ciocărlia; Amsterdam Klezmer Band; Shantel,False
+116,2012,2012,1,36.0,Electronic,1,Hipnosis; Laserdance; Fun Fun,False
+188,2021,2021,1,36.0,Pop,1,Sandie Shaw; Loreen; Dana,False
+189,2021,2021,1,36.0,Rock,1,Wilco; Low; Razorlight,False
+202,2024,2024,1,36.0,Pop,1,Primal Scream; The Soup Dragons; The Nivens,False
+92,2009,2009,1,35.0,Electronic,1,Benga; DJ Distance; Untold,False
+117,2012,2012,1,35.0,Rock,1,Van Der Graaf Generator; It Bites; Marillion,False
+25,2000,2000,1,34.0,Pop,1,M-Clan; Café Quijano; Tam Tam Go!,False
+62,2006,2006,1,34.0,"Folk, World, & Country",1,Son House; Dennis McGee; John Doe,False
+118,2012,2012,1,34.0,Pop,1,First Aid Kit; Liz Green; The Jezabels,False
+119,2012,2012,1,34.0,Rock,1,Joe Bonamassa; Beth Hart; Von Hertzen Brothers,False
+120,2012,2012,1,33.0,Electronic,1,Michael Mayer; Superpitcher; Marsen Jules,False
+121,2012,2012,1,33.0,Rock,1,Julia Holter; Jonathan Wilson; John Grant,False
+162,2018,2018,1,33.0,Rock,1,Angie McMahon; Mallrat; Hayden James,False
+26,2000,2000,1,31.0,Hip Hop,1,Aesop Rock; Vast Aire; Mr. Lif,False
+63,2006,2006,1,31.0,Rock,1,Patti Smith; The Heartbreakers; The Damned,False
+163,2018,2018,1,31.0,Rock,1,Soundgarden; 30 Seconds To Mars; Sum 41,False
+93,2009,2009,1,30.0,Electronic,1,Ryan Paris; Koto; Max-Him,False
+144,2015,2015,1,30.0,Jazz,1,Claire Martin; Allan Taylor; David Munyon,False
+203,2024,2024,1,30.0,Rock,1,The Telescopes; Lush; Blind Mr. Jones,False
+42,2003,2003,1,29.0,Jazz,1,Buddy Guy; Charles Earland; Lalo Schifrin,False
+122,2012,2012,1,29.0,"Folk, World, & Country",1,Lord Kitchener; Lord Invader; Mighty Terror,False
+27,2000,2000,1,28.0,Jazz,1,Piero Piccioni; Bruno Nicolai; Edda Dell'Orso,False
+145,2015,2015,1,28.0,Jazz,1,Koko Taylor; Charlie Musselwhite; Michael Burks,False
+164,2018,2018,1,28.0,Electronic,1,Offaiah; David Penn; Ferreck Dawn,False
+165,2018,2018,1,28.0,Hip Hop,1,Ice Cube; Method Man & Redman; Gang Starr,False
+190,2021,2021,1,28.0,Pop,1,CKay; Stormzy; DBN Gogo,False
+64,2006,2006,1,27.0,Funk / Soul,1,Johnny Williams; The Radiants; The Notations,False
+123,2012,2012,1,27.0,"Folk, World, & Country",1,Ali Farka Touré; Tamikrest; Temples,False
+146,2015,2015,1,27.0,Rock,1,Vance Joy; Peking Duk; Jarryd James,False
+65,2006,2006,1,26.0,Latin,1,Omara Portuondo; Rubén González; Estrellas De Areito,False
+66,2006,2006,1,26.0,Hip Hop,1,Roots Manuva; Ty; Papa Levi,False
+67,2006,2006,1,26.0,Pop,1,Toto Cutugno; Rita Pavone; Ornella Vanoni,False
+204,2024,2024,1,26.0,Electronic,1,Disco Volante; The Goo-Q; Billy London,False
+43,2003,2003,1,25.0,Funk / Soul,1,Imagination; Heatwave; The Real Thing,False
+68,2006,2006,1,25.0,Jazz,1,Sara K.; Valerie Joyce; Larry Coryell,False
+69,2006,2006,1,24.0,Hip Hop,1,Boogie Down Productions; Busy Boys; Kay Gee The All,False
+147,2015,2015,1,24.0,Electronic,1,Singers & Players; Neneh Cherry; Creation Rebel,False
+166,2018,2018,1,24.0,Rock,1,Earl Haynes; Percy Mayfield; Frances Faye,False
+205,2024,2024,1,24.0,"Folk, World, & Country",1,Anne Briggs; Bridget St. John; Roy Harper,False
+124,2012,2012,1,23.0,Blues,1,Warren Storm; Rocket Morgan; Peto Marlow & The Rhythm Kings,False
+167,2018,2018,1,23.0,Electronic,1,Jürgen Paape; Jörg Burger; DJ Anna,False
+168,2018,2018,1,23.0,Latin,1,Perez Prado And His Orchestra; Ray Conniff And The Singers; Javier Batiz,False
+44,2003,2003,1,22.0,Hip Hop,1,Azra; Sido; Harris,False
+95,2009,2009,1,22.0,Pop,1,Domenico Modugno; Ferruccio Tagliavini; Alessandro Ziliani,False
+96,2009,2009,1,22.0,Latin,1,Tito Paris; Marcin Kydryński; Anna Maria Jopek,False
+97,2009,2009,1,22.0,Funk / Soul,1,Joe Bataan; Monguito Santamaria; 125th Street Candy Store,False
+169,2018,2018,1,22.0,Rock,1,Piero Umiliani; Amon Düül II; Jan Hammer Group,False
+170,2018,2018,1,22.0,Rock,1,Nirvana; Bill Kenwright; Tandem,False
+191,2021,2021,1,22.0,Rock,1,Mad Caddies; Ballyhoo!; RAS 1,False
+70,2006,2006,1,21.0,"Folk, World, & Country",1,Dieter Süverkrüp; Hannes Wader; Gerhard Schöne,False
+171,2018,2018,1,21.0,Rock,1,Bosse; Rio Reiser; Wir Sind Helden,False
+172,2018,2018,1,21.0,Electronic,1,Dubfire; Enrico Cacace; Minus Sign,False
+173,2018,2018,1,21.0,"Folk, World, & Country",1,Galt MacDermot; Marumo; Luther Davis Group,False
+71,2006,2006,1,20.0,"Folk, World, & Country",1,Martin Simpson; Bellowhead; Spiers & Boden,False
+148,2015,2015,1,20.0,Pop,1,John Farnham; Wa Wa Nee; The Reels,False

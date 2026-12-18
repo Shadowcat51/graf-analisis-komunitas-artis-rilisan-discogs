@@ -1,0 +1,6 @@
+﻿cakupan,jumlah_artis,persen_dari_kandidat
+Artis kandidat,152060,100.0
+Artis dalam graf global,44778,29.44758647902144
+Artis dalam LCC eksperimen,40753,26.8006050243325
+Kandidat tanpa edge yang lolos,107282,70.55241352097856
+Node graf di luar LCC,4025,2.6469814546889388

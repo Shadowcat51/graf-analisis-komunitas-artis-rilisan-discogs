@@ -1,0 +1,17 @@
+﻿pemeriksaan,lulus
+validation: ID kueri unik,True
+validation: seluruh pasangan kueri-metode tersedia,True
+"validation: metrik finite dan dalam [0,1]",True
+validation: ranking tanpa duplikasi artis,True
+validation: rekomendasi berasal dari katalog train,True
+validation: kelompok ranking lengkap,True
+"validation: ranking, metrik, dan status katalog konsisten",True
+test: ID kueri unik,True
+test: seluruh pasangan kueri-metode tersedia,True
+"test: metrik finite dan dalam [0,1]",True
+test: ranking tanpa duplikasi artis,True
+test: rekomendasi berasal dari katalog train,True
+test: kelompok ranking lengkap,True
+"test: ranking, metrik, dan status katalog konsisten",True
+Metode final sesuai pemenang validation,True
+"Kelompok train, validation, dan test terpisah",True

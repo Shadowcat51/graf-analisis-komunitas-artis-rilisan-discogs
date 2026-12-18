@@ -1,0 +1,5 @@
+﻿metode,n_komunitas,n_komunitas,modularitas,modularitas,coverage,coverage,NMI_genre,NMI_genre,ARI_genre,ARI_genre,persen_terbesar,persen_terbesar,persen_5_terbesar,persen_5_terbesar,detik,detik
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+Infomap,1184.0,8.8882,0.7189,0.0044,0.7462,0.0076,0.4515,0.0022,0.0921,0.0029,0.0534,0.012,0.1682,0.0109,6.3667,0.2082
+Leiden,117.4,5.1284,0.7942,0.001,0.8602,0.0044,0.4712,0.0055,0.2141,0.0048,0.1014,0.0127,0.3952,0.0159,5.44,1.6025
+Louvain,104.2,5.0695,0.789,0.0019,0.8606,0.0058,0.4639,0.0062,0.2086,0.0109,0.1064,0.0145,0.4159,0.0253,2.76,0.7021

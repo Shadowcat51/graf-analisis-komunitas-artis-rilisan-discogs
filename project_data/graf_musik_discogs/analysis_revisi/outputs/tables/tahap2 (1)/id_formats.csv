@@ -1,0 +1,5 @@
+﻿tabel,kolom,kosong,invalid,format_berubah
+nodes,artist_id,0,0,0
+releases,release_id,0,0,0
+relations,release_id,0,0,0
+relations,artist_id,0,0,0

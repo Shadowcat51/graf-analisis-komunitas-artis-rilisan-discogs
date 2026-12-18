@@ -1,0 +1,11 @@
+﻿pemeriksaan,lulus
+Semua node graf eksperimen punya baris,True
+"Participation dalam [0, 1)",True
+Kekuatan per komunitas = kekuatan node,True
+"Porsi eksternal dalam [0, 1]",True
+"Genre participation dalam [0, 1)",True
+Porsi genre tetangga berjumlah 1,True
+Pasangan komunitas tidak berisi self-pair,True
+Bobot lintas komunitas + dalam = total bobot,True
+Penghubung kuat memenuhi kedua ambang,True
+Semua metode mencakup node yang sama,True

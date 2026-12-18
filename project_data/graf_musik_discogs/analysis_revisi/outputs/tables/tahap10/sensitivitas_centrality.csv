@@ -1,0 +1,3 @@
+﻿pembanding,spearman,jaccard_top50
+PageRank ppmi vs count,0.9790388782980894,0.5625
+PageRank ppmi vs degree,0.739476856238273,0.4084507042253521

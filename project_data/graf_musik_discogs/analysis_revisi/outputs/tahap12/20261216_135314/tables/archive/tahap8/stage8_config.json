@@ -1,0 +1,13 @@
+{
+  "emb_dim": 64,
+  "dmon_k": 128,
+  "epochs": 300,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "collapse_reg": 1.0,
+  "best_seed": 43,
+  "device": "cpu"
+}

@@ -1,0 +1,12 @@
+﻿pemeriksaan,lulus
+Tidak ada self-loop,True
+Tidak ada pasangan source-target berulang,True
+Semua count >= min global,True
+Semua count snapshot >= min snapshot,True
+Bobot utama > 0,True
+"Cosine dalam (0, 1]",True
+Node global ada di artists_clean,True
+Tidak ada ID generik terlarang di graf,True
+Jumlah edge graf = jumlah baris edge,True
+Node graf snapshot ada pada profil snapshot,True
+Semua snapshot memiliki graf,True

@@ -1,0 +1,16 @@
+﻿pemeriksaan,lulus
+ID artis unik,True
+ID rilisan unik,True
+Pasangan relasi unik,True
+Tidak ada ID generik terlarang,True
+Relasi memiliki artis valid,True
+Relasi memiliki rilisan valid,True
+Snapshot sesuai tahun,True
+Bobot genre per artis-rilisan berjumlah satu,True
+Proporsi genre global berjumlah satu,True
+Proporsi genre temporal berjumlah satu,True
+Bukti genre global tidak melebihi rilisan,True
+Total bobot sesuai jumlah rilisan berlabel,True
+Kandidat graf tersedia,True
+Genre seri tidak dipaksa tunggal,True
+Label di luar cakupan tidak masuk profil,True

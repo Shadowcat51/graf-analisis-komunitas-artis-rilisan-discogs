@@ -1,0 +1,8 @@
+{
+  "main_method": "Leiden",
+  "min_degree": 10,
+  "weight": "ppmi",
+  "p_cut_95": 0.5897995227291526,
+  "betweenness_cut_90": 0.0002070940681430689,
+  "genre_p_cut_95": 0.6631793064404641
+}

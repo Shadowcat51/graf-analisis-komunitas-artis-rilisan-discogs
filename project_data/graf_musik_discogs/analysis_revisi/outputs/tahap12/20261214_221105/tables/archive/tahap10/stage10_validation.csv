@@ -1,0 +1,9 @@
+﻿pemeriksaan,lulus
+Skenario acuan tersedia,True
+Semua NMI terhadap acuan valid,True
+Semua partisi alternatif tanpa NaN,True
+Partisi bobot dan resolusi mencakup node acuan,True
+Rilisan agregasi edisi merupakan subset kandidat,True
+Spearman valid jika dapat dihitung,True
+Jaccard penghubung dalam rentang,True
+Porsi peristiwa per theta berjumlah satu,True
